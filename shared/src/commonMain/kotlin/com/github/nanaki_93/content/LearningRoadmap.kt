@@ -185,8 +185,8 @@ fun projectZeroToJapanRoadmap(
         buildPracticePhase(
             id = RoadmapPhaseId.VOCABULARY_GRAMMAR_BRIDGE,
             stepNumber = 2,
-            title = "Stage 2: Core Vocabulary, Grammar & Kanji Bridge",
-            subtitle = "Build essential daily, survival, and engineering word readings and sentence particles before full dialogues.",
+            title = "Stage 2: Grammar from Zero, First Kanji & Core Words",
+            subtitle = "Twelve polite-grammar units, sixty first kanji words and essential daily, survival and engineering vocabulary before full dialogues.",
             sets = bridgeSets,
         ),
         buildLessonPhase(
@@ -221,6 +221,8 @@ fun projectZeroToJapanRoadmap(
                 "Recommended next step in Stage 1 (Hiragana foundations) for learners starting from zero."
             !isPracticeCompleted(set, snapshot) && set.topicId == "katakana-foundations" ->
                 "Recommended next step in Stage 1 (Katakana foundations) for reading technical loanwords and signs."
+            !isPracticeCompleted(set, snapshot) && set.grammarNotes.isNotEmpty() ->
+                "Recommended next step in Stage 2 ($topicTitle): read the short explanation, then practise."
             !isPracticeCompleted(set, snapshot) ->
                 "Recommended next step in Stage 2 ($topicTitle) to bridge into full workplace and life lessons."
             else -> "All practice sets completed; revisit to keep foundational reading sharp."

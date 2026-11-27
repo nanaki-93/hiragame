@@ -1,0 +1,457 @@
+{
+  "formatVersion": 1,
+  "contentVersion": 13,
+  "id": "practice-grammar-02-kore-no",
+  "topicId": "beginner-grammar",
+  "title": "Grammar 2 · これ・それ・あれ and の: this, that, whose",
+  "description": "Point at things with これ / それ / あれ / どれ and この / その / あの, and link nouns with の (my computer, company email).",
+  "review": {
+    "status": "reviewed",
+    "reviewerType": "agent",
+    "reviewDate": "2026-11-27",
+    "reviewNote": "beginner-course.md",
+    "provenance": "Independently authored beginner (JLPT N5-range) explanations, examples, prompts, options and feedback; basic Japanese grammar patterns, kanji readings and word meanings are linguistic facts.",
+    "rights": "publishable",
+    "rightsBasis": "Original agent-written prompts, examples, translations and explanations; no copied text, audio or third-party assets."
+  },
+  "reviewItems": [
+    {
+      "id": "review-g02-kore",
+      "targetKind": "exercise",
+      "targetId": "exercise-g02-kore",
+      "skill": "これ for things near the speaker",
+      "direction": "situation-to-form"
+    },
+    {
+      "id": "review-g02-ano",
+      "targetKind": "exercise",
+      "targetId": "exercise-g02-ano",
+      "skill": "あの before a noun, far from both",
+      "direction": "situation-to-form"
+    },
+    {
+      "id": "review-g02-no",
+      "targetKind": "exercise",
+      "targetId": "exercise-g02-no",
+      "skill": "Link nouns with の",
+      "direction": "cue-to-fill"
+    },
+    {
+      "id": "review-g02-whose",
+      "targetKind": "exercise",
+      "targetId": "exercise-g02-whose",
+      "skill": "Owner の thing",
+      "direction": "situation-to-form"
+    },
+    {
+      "id": "review-g02-dore",
+      "targetKind": "exercise",
+      "targetId": "exercise-g02-dore",
+      "skill": "どれ means which one",
+      "direction": "word-to-meaning"
+    },
+    {
+      "id": "review-g02-nan",
+      "targetKind": "exercise",
+      "targetId": "exercise-g02-nan",
+      "skill": "Ask what with なん / 何",
+      "direction": "cue-to-fill"
+    },
+    {
+      "id": "review-g02-sore",
+      "targetKind": "exercise",
+      "targetId": "exercise-g02-sore",
+      "skill": "それ for things near the listener",
+      "direction": "situation-to-form"
+    },
+    {
+      "id": "review-g02-mine",
+      "targetKind": "exercise",
+      "targetId": "exercise-g02-mine",
+      "skill": "Say mine with わたしの",
+      "direction": "cue-to-fill"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "exercise-g02-kore",
+      "type": "choice",
+      "prompt": "A colleague points at the laptop on YOUR desk and asks what it is. You talk about the thing near you: \"＿はわたしのパソコンです。\"",
+      "options": [
+        {
+          "id": "option-g02-kore-a",
+          "text": {
+            "surface": "これ",
+            "reading": "これ",
+            "translation": "this (near me)",
+            "romaji": "kore"
+          }
+        },
+        {
+          "id": "option-g02-kore-b",
+          "text": {
+            "surface": "それ",
+            "reading": "それ",
+            "translation": "that (near you)",
+            "romaji": "sore"
+          }
+        },
+        {
+          "id": "option-g02-kore-c",
+          "text": {
+            "surface": "あれ",
+            "reading": "あれ",
+            "translation": "that over there",
+            "romaji": "are"
+          }
+        }
+      ],
+      "correctOptionId": "option-g02-kore-a",
+      "explanation": "The laptop is near you, the speaker, so it is これ."
+    },
+    {
+      "id": "exercise-g02-ano",
+      "type": "choice",
+      "prompt": "Ask about a building far from both of you: \"＿ビルはなんですか。\" (What is that building over there?)",
+      "options": [
+        {
+          "id": "option-g02-ano-c",
+          "text": {
+            "surface": "この",
+            "reading": "この",
+            "translation": "this … (before a noun)",
+            "romaji": "kono"
+          }
+        },
+        {
+          "id": "option-g02-ano-a",
+          "text": {
+            "surface": "あの",
+            "reading": "あの",
+            "translation": "that … over there (before a noun)",
+            "romaji": "ano"
+          }
+        },
+        {
+          "id": "option-g02-ano-b",
+          "text": {
+            "surface": "あれ",
+            "reading": "あれ",
+            "translation": "that over there (stands alone)",
+            "romaji": "are"
+          }
+        }
+      ],
+      "correctOptionId": "option-g02-ano-a",
+      "explanation": "Right before a noun, use あの; あれ stands alone without a noun."
+    },
+    {
+      "id": "exercise-g02-no",
+      "type": "completion",
+      "prompt": "Link the two nouns: \"my computer\".",
+      "template": "わたし{blank}パソコン",
+      "acceptedAnswers": [
+        {
+          "surface": "の",
+          "reading": "の",
+          "translation": "possessive / linking particle",
+          "romaji": "no"
+        }
+      ],
+      "expectedCompletedExample": {
+        "surface": "わたしのパソコン",
+        "reading": "わたしのぱそこん",
+        "translation": "my computer",
+        "romaji": "watashi no pasokon"
+      },
+      "explanation": "の links nouns: わたしのパソコン = my computer."
+    },
+    {
+      "id": "exercise-g02-whose",
+      "type": "choice",
+      "prompt": "Which one means \"Tanaka-san's umbrella\"?",
+      "options": [
+        {
+          "id": "option-g02-whose-a",
+          "text": {
+            "surface": "たなかさんのかさ",
+            "reading": "たなかさんのかさ",
+            "translation": "Tanaka-san's umbrella",
+            "romaji": "tanaka-san no kasa"
+          }
+        },
+        {
+          "id": "option-g02-whose-b",
+          "text": {
+            "surface": "かさのたなかさん",
+            "reading": "かさのたなかさん",
+            "translation": "Tanaka-san of the umbrella",
+            "romaji": "kasa no tanaka-san"
+          }
+        },
+        {
+          "id": "option-g02-whose-c",
+          "text": {
+            "surface": "たなかさんはかさ",
+            "reading": "たなかさんわかさ",
+            "translation": "Tanaka-san is (the) umbrella",
+            "segments": [
+              {
+                "surface": "たなかさん"
+              },
+              {
+                "surface": "は",
+                "reading": "わ"
+              },
+              {
+                "surface": "かさ"
+              }
+            ],
+            "romaji": "tanaka-san wa kasa"
+          }
+        }
+      ],
+      "correctOptionId": "option-g02-whose-a",
+      "explanation": "The owner comes first, then の, then the thing: たなかさんのかさ."
+    },
+    {
+      "id": "exercise-g02-dore",
+      "type": "choice",
+      "prompt": "What does \"どれですか。\" mean?",
+      "options": [
+        {
+          "id": "option-g02-dore-c",
+          "label": "Who is it?"
+        },
+        {
+          "id": "option-g02-dore-a",
+          "label": "Which one is it?"
+        },
+        {
+          "id": "option-g02-dore-b",
+          "label": "Where is it?"
+        }
+      ],
+      "correctOptionId": "option-g02-dore-a",
+      "explanation": "どれ = which one (of several). Where is どこ; who is だれ."
+    },
+    {
+      "id": "exercise-g02-nan",
+      "type": "completion",
+      "prompt": "Ask \"What is this?\" (Before です, 何 is read なん.)",
+      "template": "これは{blank}ですか。",
+      "acceptedAnswers": [
+        {
+          "surface": "なん",
+          "reading": "なん",
+          "translation": "what",
+          "romaji": "nan"
+        },
+        {
+          "surface": "何",
+          "reading": "なん",
+          "translation": "what",
+          "segments": [
+            {
+              "surface": "何",
+              "reading": "なん"
+            }
+          ],
+          "romaji": "nan"
+        }
+      ],
+      "expectedCompletedExample": {
+        "surface": "これはなんですか。",
+        "reading": "これわなんですか。",
+        "translation": "What is this?",
+        "segments": [
+          {
+            "surface": "これ"
+          },
+          {
+            "surface": "は",
+            "reading": "わ"
+          },
+          {
+            "surface": "なんですか。"
+          }
+        ],
+        "romaji": "kore wa nan desu ka."
+      },
+      "explanation": "なん (何) means what. You can type it in hiragana or kanji."
+    },
+    {
+      "id": "exercise-g02-sore",
+      "type": "choice",
+      "prompt": "Your colleague is holding a pen. You ask whose pen it is: \"＿はだれのペンですか。\"",
+      "options": [
+        {
+          "id": "option-g02-sore-a",
+          "text": {
+            "surface": "それ",
+            "reading": "それ",
+            "translation": "that (near you)",
+            "romaji": "sore"
+          }
+        },
+        {
+          "id": "option-g02-sore-b",
+          "text": {
+            "surface": "これ",
+            "reading": "これ",
+            "translation": "this (near me)",
+            "romaji": "kore"
+          }
+        },
+        {
+          "id": "option-g02-sore-c",
+          "text": {
+            "surface": "どれ",
+            "reading": "どれ",
+            "translation": "which one",
+            "romaji": "dore"
+          }
+        }
+      ],
+      "correctOptionId": "option-g02-sore-a",
+      "explanation": "The pen is near the listener, so it is それ."
+    },
+    {
+      "id": "exercise-g02-mine",
+      "type": "completion",
+      "prompt": "Answer \"It is mine.\" without repeating the noun.",
+      "template": "わたし{blank}です。",
+      "acceptedAnswers": [
+        {
+          "surface": "の",
+          "reading": "の",
+          "translation": "possessive particle (one's own)",
+          "romaji": "no"
+        }
+      ],
+      "expectedCompletedExample": {
+        "surface": "わたしのです。",
+        "reading": "わたしのです。",
+        "translation": "It is mine.",
+        "romaji": "watashi no desu."
+      },
+      "explanation": "わたしのです = it is mine; the noun after の is understood."
+    }
+  ],
+  "grammarNotes": [
+    {
+      "id": "note-g02-kosoado",
+      "explanation": "これ / それ / あれ / どれ point at things.\nこれ = this (near me) · それ = that (near you) · あれ = that over there (far from both of us) · どれ = which one?\nDirectly before a noun, use この / その / あの / どの instead: このパソコン (this computer), あのビル (that building over there).",
+      "examples": [
+        {
+          "surface": "これは何ですか。",
+          "reading": "これわなんですか。",
+          "translation": "What is this?",
+          "segments": [
+            {
+              "surface": "これ"
+            },
+            {
+              "surface": "は",
+              "reading": "わ"
+            },
+            {
+              "surface": "何",
+              "reading": "なん"
+            },
+            {
+              "surface": "ですか。"
+            }
+          ],
+          "romaji": "kore wa nan desu ka."
+        },
+        {
+          "surface": "それは私のパソコンです。",
+          "reading": "それわわたしのぱそこんです。",
+          "translation": "That (near you) is my computer.",
+          "segments": [
+            {
+              "surface": "それ"
+            },
+            {
+              "surface": "は",
+              "reading": "わ"
+            },
+            {
+              "surface": "私",
+              "reading": "わたし"
+            },
+            {
+              "surface": "のパソコンです。"
+            }
+          ],
+          "romaji": "sore wa watashi no pasokon desu."
+        },
+        {
+          "surface": "あのビルは駅です。",
+          "reading": "あのびるわえきです。",
+          "translation": "That building over there is the station.",
+          "segments": [
+            {
+              "surface": "あのビル"
+            },
+            {
+              "surface": "は",
+              "reading": "わ"
+            },
+            {
+              "surface": "駅",
+              "reading": "えき"
+            },
+            {
+              "surface": "です。"
+            }
+          ],
+          "romaji": "ano biru wa eki desu."
+        }
+      ]
+    },
+    {
+      "id": "note-g02-no",
+      "explanation": "の links two nouns: A の B = \"A's B\" or \"B of A\".\nわたしのパソコン = my computer · かいしゃのメール = company email · にほんごのほん = a Japanese-language book. わたしのです = \"it is mine\" (the second noun can be left out).",
+      "examples": [
+        {
+          "surface": "田中さんのかさです。",
+          "reading": "たなかさんのかさです。",
+          "translation": "It is Tanaka-san's umbrella.",
+          "segments": [
+            {
+              "surface": "田中",
+              "reading": "たなか"
+            },
+            {
+              "surface": "さんのかさです。"
+            }
+          ],
+          "romaji": "tanaka-san no kasa desu."
+        },
+        {
+          "surface": "会社のパソコンです。",
+          "reading": "かいしゃのぱそこんです。",
+          "translation": "It is a company computer.",
+          "segments": [
+            {
+              "surface": "会社",
+              "reading": "かいしゃ"
+            },
+            {
+              "surface": "のパソコンです。"
+            }
+          ],
+          "romaji": "kaisha no pasokon desu."
+        },
+        {
+          "surface": "だれのですか。",
+          "reading": "だれのですか。",
+          "translation": "Whose is it?",
+          "romaji": "dare no desu ka."
+        }
+      ]
+    }
+  ]
+}

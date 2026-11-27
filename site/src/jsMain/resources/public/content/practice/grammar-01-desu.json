@@ -1,0 +1,552 @@
+{
+  "formatVersion": 1,
+  "contentVersion": 13,
+  "id": "practice-grammar-01-desu",
+  "topicId": "beginner-grammar",
+  "title": "Grammar 1 · X は Y です: say who and what",
+  "description": "The first sentence pattern: A は B です (A is B), its negative and yes/no questions, plus a self-introduction.",
+  "review": {
+    "status": "reviewed",
+    "reviewerType": "agent",
+    "reviewDate": "2026-11-27",
+    "reviewNote": "beginner-course.md",
+    "provenance": "Independently authored beginner (JLPT N5-range) explanations, examples, prompts, options and feedback; basic Japanese grammar patterns, kanji readings and word meanings are linguistic facts.",
+    "rights": "publishable",
+    "rightsBasis": "Original agent-written prompts, examples, translations and explanations; no copied text, audio or third-party assets."
+  },
+  "reviewItems": [
+    {
+      "id": "review-g01-topic",
+      "targetKind": "exercise",
+      "targetId": "exercise-g01-topic",
+      "skill": "Topic particle は in A は B です",
+      "direction": "situation-to-form"
+    },
+    {
+      "id": "review-g01-desu",
+      "targetKind": "exercise",
+      "targetId": "exercise-g01-desu",
+      "skill": "Polite copula です",
+      "direction": "cue-to-fill"
+    },
+    {
+      "id": "review-g01-negative",
+      "targetKind": "exercise",
+      "targetId": "exercise-g01-negative",
+      "skill": "Polite negative じゃありません",
+      "direction": "situation-to-form"
+    },
+    {
+      "id": "review-g01-question",
+      "targetKind": "exercise",
+      "targetId": "exercise-g01-question",
+      "skill": "Question particle か",
+      "direction": "situation-to-form"
+    },
+    {
+      "id": "review-g01-hai",
+      "targetKind": "exercise",
+      "targetId": "exercise-g01-hai",
+      "skill": "Answer yes with はい",
+      "direction": "cue-to-fill"
+    },
+    {
+      "id": "review-g01-yoroshiku",
+      "targetKind": "exercise",
+      "targetId": "exercise-g01-yoroshiku",
+      "skill": "Close a self-introduction with よろしくおねがいします",
+      "direction": "situation-to-form"
+    },
+    {
+      "id": "review-g01-wa-sound",
+      "targetKind": "exercise",
+      "targetId": "exercise-g01-wa-sound",
+      "skill": "Topic は is pronounced wa",
+      "direction": "particle-to-sound"
+    },
+    {
+      "id": "review-g01-ja-arimasen",
+      "targetKind": "exercise",
+      "targetId": "exercise-g01-ja-arimasen",
+      "skill": "Type the polite negative of です",
+      "direction": "cue-to-fill"
+    },
+    {
+      "id": "review-g01-introduce",
+      "targetKind": "exercise",
+      "targetId": "exercise-g01-introduce",
+      "skill": "Say your self-introduction aloud",
+      "direction": "task-to-speech"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "exercise-g01-topic",
+      "type": "choice",
+      "prompt": "Which particle marks the topic in \"わたし＿エンジニアです。\" (I am an engineer.)?",
+      "options": [
+        {
+          "id": "option-g01-topic-a",
+          "text": {
+            "surface": "は",
+            "reading": "わ",
+            "translation": "topic particle (written ha, said \"wa\")",
+            "segments": [
+              {
+                "surface": "は",
+                "reading": "わ"
+              }
+            ],
+            "romaji": "wa"
+          }
+        },
+        {
+          "id": "option-g01-topic-b",
+          "text": {
+            "surface": "を",
+            "reading": "を",
+            "translation": "object particle",
+            "romaji": "o"
+          }
+        },
+        {
+          "id": "option-g01-topic-c",
+          "text": {
+            "surface": "か",
+            "reading": "か",
+            "translation": "question particle",
+            "romaji": "ka"
+          }
+        }
+      ],
+      "correctOptionId": "option-g01-topic-a",
+      "explanation": "は (said \"wa\") marks the topic: わたしはエンジニアです。 を marks an object; か turns a sentence into a question."
+    },
+    {
+      "id": "exercise-g01-desu",
+      "type": "completion",
+      "prompt": "Finish the polite sentence \"Sara is an engineer.\" with the word for \"is\".",
+      "template": "サラさんはエンジニア{blank}。",
+      "acceptedAnswers": [
+        {
+          "surface": "です",
+          "reading": "です",
+          "translation": "is (polite)",
+          "romaji": "desu"
+        }
+      ],
+      "expectedCompletedExample": {
+        "surface": "サラさんはエンジニアです。",
+        "reading": "さらさんわえんじにあです。",
+        "translation": "Sara is an engineer.",
+        "segments": [
+          {
+            "surface": "サラさん"
+          },
+          {
+            "surface": "は",
+            "reading": "わ"
+          },
+          {
+            "surface": "エンジニアです。"
+          }
+        ],
+        "romaji": "sara-san wa enjinia desu."
+      },
+      "explanation": "です ends a polite statement: サラさんはエンジニアです。"
+    },
+    {
+      "id": "exercise-g01-negative",
+      "type": "choice",
+      "prompt": "How do you say \"I am not a student.\" (がくせい = student)?",
+      "options": [
+        {
+          "id": "option-g01-negative-b",
+          "text": {
+            "surface": "わたしはがくせいです。",
+            "reading": "わたしわがくせいです。",
+            "translation": "I am a student.",
+            "segments": [
+              {
+                "surface": "わたし"
+              },
+              {
+                "surface": "は",
+                "reading": "わ"
+              },
+              {
+                "surface": "がくせいです。"
+              }
+            ],
+            "romaji": "watashi wa gakusei desu."
+          }
+        },
+        {
+          "id": "option-g01-negative-c",
+          "text": {
+            "surface": "わたしはがくせいですか。",
+            "reading": "わたしわがくせいですか。",
+            "translation": "Am I a student?",
+            "segments": [
+              {
+                "surface": "わたし"
+              },
+              {
+                "surface": "は",
+                "reading": "わ"
+              },
+              {
+                "surface": "がくせいですか。"
+              }
+            ],
+            "romaji": "watashi wa gakusei desu ka."
+          }
+        },
+        {
+          "id": "option-g01-negative-a",
+          "text": {
+            "surface": "わたしはがくせいじゃありません。",
+            "reading": "わたしわがくせいじゃありません。",
+            "translation": "I am not a student.",
+            "segments": [
+              {
+                "surface": "わたし"
+              },
+              {
+                "surface": "は",
+                "reading": "わ"
+              },
+              {
+                "surface": "がくせいじゃありません。"
+              }
+            ],
+            "romaji": "watashi wa gakusei ja arimasen."
+          }
+        }
+      ],
+      "correctOptionId": "option-g01-negative-a",
+      "explanation": "じゃありません is the polite negative of です. です is \"am\"; ですか asks a question."
+    },
+    {
+      "id": "exercise-g01-question",
+      "type": "choice",
+      "prompt": "Turn \"たなかさんはにほんじんです。\" (Tanaka-san is Japanese.) into a question. What do you add at the end?",
+      "options": [
+        {
+          "id": "option-g01-question-a",
+          "text": {
+            "surface": "か",
+            "reading": "か",
+            "translation": "question particle",
+            "romaji": "ka"
+          }
+        },
+        {
+          "id": "option-g01-question-b",
+          "text": {
+            "surface": "は",
+            "reading": "わ",
+            "translation": "topic particle (written ha, said \"wa\")",
+            "segments": [
+              {
+                "surface": "は",
+                "reading": "わ"
+              }
+            ],
+            "romaji": "wa"
+          }
+        },
+        {
+          "id": "option-g01-question-c",
+          "text": {
+            "surface": "を",
+            "reading": "を",
+            "translation": "object particle",
+            "romaji": "o"
+          }
+        }
+      ],
+      "correctOptionId": "option-g01-question-a",
+      "explanation": "Adding か after です makes a yes/no question: たなかさんはにほんじんですか。"
+    },
+    {
+      "id": "exercise-g01-hai",
+      "type": "completion",
+      "prompt": "Someone asks \"エンジニアですか。\" Answer \"Yes, I am an engineer.\"",
+      "template": "{blank}、エンジニアです。",
+      "acceptedAnswers": [
+        {
+          "surface": "はい",
+          "reading": "はい",
+          "translation": "yes",
+          "romaji": "hai"
+        }
+      ],
+      "expectedCompletedExample": {
+        "surface": "はい、エンジニアです。",
+        "reading": "はい、えんじにあです。",
+        "translation": "Yes, I am an engineer.",
+        "romaji": "hai, enjinia desu."
+      },
+      "explanation": "はい means yes; いいえ means no."
+    },
+    {
+      "id": "exercise-g01-yoroshiku",
+      "type": "choice",
+      "prompt": "You have just said your name to a new team. What do you say to close your self-introduction?",
+      "options": [
+        {
+          "id": "option-g01-yoroshiku-b",
+          "text": {
+            "surface": "おやすみなさい。",
+            "reading": "おやすみなさい。",
+            "translation": "Good night.",
+            "romaji": "oyasuminasai."
+          }
+        },
+        {
+          "id": "option-g01-yoroshiku-c",
+          "text": {
+            "surface": "いただきます。",
+            "reading": "いただきます。",
+            "translation": "Said before eating.",
+            "romaji": "itadakimasu."
+          }
+        },
+        {
+          "id": "option-g01-yoroshiku-a",
+          "text": {
+            "surface": "よろしくおねがいします。",
+            "reading": "よろしくおねがいします。",
+            "translation": "I look forward to working with you.",
+            "romaji": "yoroshiku onegaishimasu."
+          }
+        }
+      ],
+      "correctOptionId": "option-g01-yoroshiku-a",
+      "explanation": "よろしくおねがいします closes a self-introduction: it asks for a good relationship from now on."
+    },
+    {
+      "id": "exercise-g01-wa-sound",
+      "type": "choice",
+      "prompt": "In \"サラさんはエンジニアですか。\", how is the は pronounced?",
+      "options": [
+        {
+          "id": "option-g01-wa-sound-a",
+          "label": "\"wa\""
+        },
+        {
+          "id": "option-g01-wa-sound-b",
+          "label": "\"ha\""
+        },
+        {
+          "id": "option-g01-wa-sound-c",
+          "label": "\"o\""
+        }
+      ],
+      "correctOptionId": "option-g01-wa-sound-a",
+      "explanation": "As the topic particle, は is always said \"wa\". In other words, like はい (hai), it is said \"ha\"."
+    },
+    {
+      "id": "exercise-g01-ja-arimasen",
+      "type": "completion",
+      "prompt": "Make it negative in everyday polite speech: \"I am not a student.\" (がくせい = student)",
+      "template": "わたしはがくせい{blank}。",
+      "acceptedAnswers": [
+        {
+          "surface": "じゃありません",
+          "reading": "じゃありません",
+          "translation": "is not (polite, everyday)",
+          "romaji": "ja arimasen"
+        },
+        {
+          "surface": "ではありません",
+          "reading": "でわありません",
+          "translation": "is not (polite, more formal)",
+          "segments": [
+            {
+              "surface": "で"
+            },
+            {
+              "surface": "は",
+              "reading": "わ"
+            },
+            {
+              "surface": "ありません"
+            }
+          ],
+          "romaji": "de wa arimasen"
+        }
+      ],
+      "expectedCompletedExample": {
+        "surface": "わたしはがくせいじゃありません。",
+        "reading": "わたしわがくせいじゃありません。",
+        "translation": "I am not a student.",
+        "segments": [
+          {
+            "surface": "わたし"
+          },
+          {
+            "surface": "は",
+            "reading": "わ"
+          },
+          {
+            "surface": "がくせいじゃありません。"
+          }
+        ],
+        "romaji": "watashi wa gakusei ja arimasen."
+      },
+      "explanation": "じゃありません and the more formal ではありません both mean \"is not\"."
+    },
+    {
+      "id": "exercise-g01-introduce",
+      "type": "production",
+      "prompt": "Introduce yourself to a new team: greet them, say your name and your job, and close politely. Say it aloud first, then type it.",
+      "exampleResponses": [
+        {
+          "surface": "はじめまして。サラです。エンジニアです。よろしくおねがいします。",
+          "reading": "はじめまして。さらです。えんじにあです。よろしくおねがいします。",
+          "translation": "Nice to meet you. I am Sara. I am an engineer. I look forward to working with you.",
+          "romaji": "hajimemashite. sara desu. enjinia desu. yoroshiku onegaishimasu."
+        }
+      ],
+      "criteria": [
+        "I started with はじめまして。",
+        "I said my name + です (without さん).",
+        "I said my job + です.",
+        "I closed with よろしくおねがいします。"
+      ]
+    }
+  ],
+  "grammarNotes": [
+    {
+      "id": "note-g01-pattern",
+      "explanation": "A は B です means \"A is B\".\nは marks the topic: what you are talking about. It is written with the hiragana は (ha) but said \"wa\". です ends a polite sentence, like \"is / am / are\". Japanese has no \"a\" or \"the\", and nouns have no plural.\nWhen the topic is obvious, it is left out: \"エンジニアです。\" alone means \"I am an engineer.\"",
+      "examples": [
+        {
+          "surface": "私はサラです。",
+          "reading": "わたしわさらです。",
+          "translation": "I am Sara.",
+          "segments": [
+            {
+              "surface": "私",
+              "reading": "わたし"
+            },
+            {
+              "surface": "は",
+              "reading": "わ"
+            },
+            {
+              "surface": "サラです。"
+            }
+          ],
+          "romaji": "watashi wa sara desu."
+        },
+        {
+          "surface": "私はエンジニアです。",
+          "reading": "わたしわえんじにあです。",
+          "translation": "I am an engineer.",
+          "segments": [
+            {
+              "surface": "私",
+              "reading": "わたし"
+            },
+            {
+              "surface": "は",
+              "reading": "わ"
+            },
+            {
+              "surface": "エンジニアです。"
+            }
+          ],
+          "romaji": "watashi wa enjinia desu."
+        },
+        {
+          "surface": "田中さんは日本人です。",
+          "reading": "たなかさんわにほんじんです。",
+          "translation": "Tanaka-san is Japanese.",
+          "segments": [
+            {
+              "surface": "田中",
+              "reading": "たなか"
+            },
+            {
+              "surface": "さん"
+            },
+            {
+              "surface": "は",
+              "reading": "わ"
+            },
+            {
+              "surface": "日本人",
+              "reading": "にほんじん"
+            },
+            {
+              "surface": "です。"
+            }
+          ],
+          "romaji": "tanaka-san wa nihonjin desu."
+        }
+      ]
+    },
+    {
+      "id": "note-g01-negative-question",
+      "explanation": "Not, and questions.\nThe polite \"is not\" is じゃありません (everyday speech) or ではありません (more formal). Add か at the end to ask a yes/no question. Answer with はい (yes) or いいえ (no).\nInstead of \"you\", Japanese uses the person's name + さん: \"サラさんはエンジニアですか。\" = \"Are you an engineer, Sara?\" Never add さん to your own name.",
+      "examples": [
+        {
+          "surface": "私は学生じゃありません。",
+          "reading": "わたしわがくせいじゃありません。",
+          "translation": "I am not a student.",
+          "segments": [
+            {
+              "surface": "私",
+              "reading": "わたし"
+            },
+            {
+              "surface": "は",
+              "reading": "わ"
+            },
+            {
+              "surface": "学生",
+              "reading": "がくせい"
+            },
+            {
+              "surface": "じゃありません。"
+            }
+          ],
+          "romaji": "watashi wa gakusei ja arimasen."
+        },
+        {
+          "surface": "サラさんはエンジニアですか。",
+          "reading": "さらさんわえんじにあですか。",
+          "translation": "Are you an engineer, Sara?",
+          "segments": [
+            {
+              "surface": "サラさん"
+            },
+            {
+              "surface": "は",
+              "reading": "わ"
+            },
+            {
+              "surface": "エンジニアですか。"
+            }
+          ],
+          "romaji": "sara-san wa enjinia desu ka."
+        },
+        {
+          "surface": "はい、エンジニアです。",
+          "reading": "はい、えんじにあです。",
+          "translation": "Yes, I am an engineer.",
+          "romaji": "hai, enjinia desu."
+        },
+        {
+          "surface": "はじめまして。サラです。よろしくおねがいします。",
+          "reading": "はじめまして。さらです。よろしくおねがいします。",
+          "translation": "Nice to meet you. I am Sara. I look forward to working with you.",
+          "romaji": "hajimemashite. sara desu. yoroshiku onegaishimasu."
+        }
+      ]
+    }
+  ]
+}

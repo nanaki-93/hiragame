@@ -1,0 +1,364 @@
+{
+  "formatVersion": 1,
+  "contentVersion": 13,
+  "id": "practice-grammar-08-want-invite",
+  "topicId": "beginner-grammar",
+  "title": "Grammar 8 · Want and invite: 〜たいです, 〜ませんか, 〜ましょう",
+  "description": "Say what you want to do, invite people politely, accept, and offer help.",
+  "review": {
+    "status": "reviewed",
+    "reviewerType": "agent",
+    "reviewDate": "2026-11-27",
+    "reviewNote": "beginner-course.md",
+    "provenance": "Independently authored beginner (JLPT N5-range) explanations, examples, prompts, options and feedback; basic Japanese grammar patterns, kanji readings and word meanings are linguistic facts.",
+    "rights": "publishable",
+    "rightsBasis": "Original agent-written prompts, examples, translations and explanations; no copied text, audio or third-party assets."
+  },
+  "reviewItems": [
+    {
+      "id": "review-g08-tai",
+      "targetKind": "exercise",
+      "targetId": "exercise-g08-tai",
+      "skill": "Want to: 〜たいです",
+      "direction": "cue-to-fill"
+    },
+    {
+      "id": "review-g08-work-japan",
+      "targetKind": "exercise",
+      "targetId": "exercise-g08-work-japan",
+      "skill": "Express a wish with 〜たい",
+      "direction": "situation-to-form"
+    },
+    {
+      "id": "review-g08-invite",
+      "targetKind": "exercise",
+      "targetId": "exercise-g08-invite",
+      "skill": "Invite with 〜ませんか",
+      "direction": "situation-to-form"
+    },
+    {
+      "id": "review-g08-accept",
+      "targetKind": "exercise",
+      "targetId": "exercise-g08-accept",
+      "skill": "Accept with 〜ましょう",
+      "direction": "situation-to-form"
+    },
+    {
+      "id": "review-g08-offer",
+      "targetKind": "exercise",
+      "targetId": "exercise-g08-offer",
+      "skill": "Offer with 〜ましょうか",
+      "direction": "cue-to-fill"
+    },
+    {
+      "id": "review-g08-takunai",
+      "targetKind": "exercise",
+      "targetId": "exercise-g08-takunai",
+      "skill": "〜たくない means not want",
+      "direction": "form-to-meaning"
+    },
+    {
+      "id": "review-g08-hajimemashou",
+      "targetKind": "exercise",
+      "targetId": "exercise-g08-hajimemashou",
+      "skill": "Let's: 〜ましょう",
+      "direction": "cue-to-fill"
+    },
+    {
+      "id": "review-g08-coffee",
+      "targetKind": "exercise",
+      "targetId": "exercise-g08-coffee",
+      "skill": "Invite a teammate and say what you want",
+      "direction": "task-to-speech"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "exercise-g08-tai",
+      "type": "completion",
+      "prompt": "Say \"I want to eat ramen.\"",
+      "template": "ラーメンをたべ{blank}です。",
+      "acceptedAnswers": [
+        {
+          "surface": "たい",
+          "reading": "たい",
+          "translation": "want to",
+          "romaji": "tai"
+        }
+      ],
+      "expectedCompletedExample": {
+        "surface": "ラーメンをたべたいです。",
+        "reading": "らーめんをたべたいです。",
+        "translation": "I want to eat ramen.",
+        "romaji": "raamen o tabetai desu."
+      },
+      "explanation": "ます form minus ます, plus たいです: たべたいです."
+    },
+    {
+      "id": "exercise-g08-work-japan",
+      "type": "choice",
+      "prompt": "Which sentence means \"I want to work in Japan.\"?",
+      "options": [
+        {
+          "id": "option-g08-work-japan-c",
+          "text": {
+            "surface": "にほんではたらきませんか。",
+            "reading": "にほんではたらきませんか。",
+            "translation": "Won't you work in Japan?",
+            "romaji": "nihon de hatarakimasen ka."
+          }
+        },
+        {
+          "id": "option-g08-work-japan-a",
+          "text": {
+            "surface": "にほんではたらきたいです。",
+            "reading": "にほんではたらきたいです。",
+            "translation": "I want to work in Japan.",
+            "romaji": "nihon de hatarakitai desu."
+          }
+        },
+        {
+          "id": "option-g08-work-japan-b",
+          "text": {
+            "surface": "にほんではたらきます。",
+            "reading": "にほんではたらきます。",
+            "translation": "I work in Japan.",
+            "romaji": "nihon de hatarakimasu."
+          }
+        }
+      ],
+      "correctOptionId": "option-g08-work-japan-a",
+      "explanation": "〜たいです expresses your wish: はたらきたいです."
+    },
+    {
+      "id": "exercise-g08-invite",
+      "type": "choice",
+      "prompt": "Invite a colleague to lunch politely.",
+      "options": [
+        {
+          "id": "option-g08-invite-b",
+          "text": {
+            "surface": "いっしょにランチにいきたいです。",
+            "reading": "いっしょにらんちにいきたいです。",
+            "translation": "I want to go to lunch together.",
+            "romaji": "isshoni ranchi ni ikitai desu."
+          }
+        },
+        {
+          "id": "option-g08-invite-c",
+          "text": {
+            "surface": "いっしょにランチにいきました。",
+            "reading": "いっしょにらんちにいきました。",
+            "translation": "We went to lunch together.",
+            "romaji": "isshoni ranchi ni ikimashita."
+          }
+        },
+        {
+          "id": "option-g08-invite-a",
+          "text": {
+            "surface": "いっしょにランチにいきませんか。",
+            "reading": "いっしょにらんちにいきませんか。",
+            "translation": "Would you like to go to lunch together?",
+            "romaji": "isshoni ranchi ni ikimasen ka."
+          }
+        }
+      ],
+      "correctOptionId": "option-g08-invite-a",
+      "explanation": "〜ませんか is the polite invitation; it leaves the choice to the other person."
+    },
+    {
+      "id": "exercise-g08-accept",
+      "type": "choice",
+      "prompt": "A colleague invites you to lunch. Accept: \"Yes, let's go.\"",
+      "options": [
+        {
+          "id": "option-g08-accept-a",
+          "text": {
+            "surface": "ええ、いきましょう。",
+            "reading": "ええ、いきましょう。",
+            "translation": "Yes, let's go.",
+            "romaji": "ee, ikimashou."
+          }
+        },
+        {
+          "id": "option-g08-accept-b",
+          "text": {
+            "surface": "いいえ、いきません。",
+            "reading": "いいえ、いきません。",
+            "translation": "No, I won't go.",
+            "romaji": "iie, ikimasen."
+          }
+        },
+        {
+          "id": "option-g08-accept-c",
+          "text": {
+            "surface": "いきたくないです。",
+            "reading": "いきたくないです。",
+            "translation": "I don't want to go.",
+            "romaji": "ikitakunai desu."
+          }
+        }
+      ],
+      "correctOptionId": "option-g08-accept-a",
+      "explanation": "〜ましょう = let's: ええ、いきましょう。"
+    },
+    {
+      "id": "exercise-g08-offer",
+      "type": "completion",
+      "prompt": "Offer help: \"Shall I help?\" (てつだいます = help)",
+      "template": "てつだい{blank}。",
+      "acceptedAnswers": [
+        {
+          "surface": "ましょうか",
+          "reading": "ましょうか",
+          "translation": "shall I …?",
+          "romaji": "mashou ka"
+        }
+      ],
+      "expectedCompletedExample": {
+        "surface": "てつだいましょうか。",
+        "reading": "てつだいましょうか。",
+        "translation": "Shall I help?",
+        "romaji": "tetsudaimashou ka."
+      },
+      "explanation": "〜ましょうか offers to do something: てつだいましょうか。"
+    },
+    {
+      "id": "exercise-g08-takunai",
+      "type": "choice",
+      "prompt": "What does たべたくないです mean?",
+      "options": [
+        {
+          "id": "option-g08-takunai-b",
+          "label": "I didn't eat."
+        },
+        {
+          "id": "option-g08-takunai-c",
+          "label": "Let's not eat."
+        },
+        {
+          "id": "option-g08-takunai-a",
+          "label": "I don't want to eat."
+        }
+      ],
+      "correctOptionId": "option-g08-takunai-a",
+      "explanation": "〜たくないです is the negative of 〜たいです."
+    },
+    {
+      "id": "exercise-g08-hajimemashou",
+      "type": "completion",
+      "prompt": "Open the meeting: \"Let's start.\" (はじめます = start)",
+      "template": "はじめ{blank}。",
+      "acceptedAnswers": [
+        {
+          "surface": "ましょう",
+          "reading": "ましょう",
+          "translation": "let's",
+          "romaji": "mashou"
+        }
+      ],
+      "expectedCompletedExample": {
+        "surface": "はじめましょう。",
+        "reading": "はじめましょう。",
+        "translation": "Let's start.",
+        "romaji": "hajimemashou."
+      },
+      "explanation": "はじめましょう is a common way to start a meeting."
+    },
+    {
+      "id": "exercise-g08-coffee",
+      "type": "production",
+      "prompt": "Invite a teammate for coffee later, and say that you want to talk about the project (プロジェクトの はなし).",
+      "exampleResponses": [
+        {
+          "surface": "あとで、いっしょにコーヒーをのみませんか。プロジェクトのはなしをしたいです。",
+          "reading": "あとで、いっしょにこーひーをのみませんか。ぷろじぇくとのはなしをしたいです。",
+          "translation": "Would you like to have coffee together later? I want to talk about the project.",
+          "romaji": "atode, isshoni koohii o nomimasen ka. purojekuto no hanashi o shitai desu."
+        }
+      ],
+      "criteria": [
+        "I invited with 〜ませんか。",
+        "I said what I want with 〜たいです。",
+        "Every sentence ended politely in です / ます."
+      ]
+    }
+  ],
+  "grammarNotes": [
+    {
+      "id": "note-g08-tai",
+      "explanation": "〜たいです = \"I want to …\".\nTake the ます form, drop ます, add たいです: たべます → たべたいです (I want to eat), いきます → いきたいです. Not want: 〜たくないです. Use it about yourself: asking a manager or a client \"〜たいですか\" sounds too direct, so ask with 〜ますか instead (コーヒーをのみますか).",
+      "examples": [
+        {
+          "surface": "日本ではたらきたいです。",
+          "reading": "にほんではたらきたいです。",
+          "translation": "I want to work in Japan.",
+          "segments": [
+            {
+              "surface": "日本",
+              "reading": "にほん"
+            },
+            {
+              "surface": "ではたらきたいです。"
+            }
+          ],
+          "romaji": "nihon de hatarakitai desu."
+        },
+        {
+          "surface": "ラーメンをたべたいです。",
+          "reading": "らーめんをたべたいです。",
+          "translation": "I want to eat ramen.",
+          "romaji": "raamen o tabetai desu."
+        },
+        {
+          "surface": "日本語をもっとべんきょうしたいです。",
+          "reading": "にほんごをもっとべんきょうしたいです。",
+          "translation": "I want to study Japanese more.",
+          "segments": [
+            {
+              "surface": "日本語",
+              "reading": "にほんご"
+            },
+            {
+              "surface": "をもっとべんきょうしたいです。"
+            }
+          ],
+          "romaji": "nihongo o motto benkyou shitai desu."
+        }
+      ]
+    },
+    {
+      "id": "note-g08-invite",
+      "explanation": "Invite, accept, offer.\n〜ませんか = \"won't you …?\" (a polite invitation) · 〜ましょう = \"let's …\" · 〜ましょうか = \"shall I / shall we …?\" (an offer).",
+      "examples": [
+        {
+          "surface": "いっしょにランチにいきませんか。",
+          "reading": "いっしょにらんちにいきませんか。",
+          "translation": "Would you like to go to lunch together?",
+          "romaji": "isshoni ranchi ni ikimasen ka."
+        },
+        {
+          "surface": "ええ、いきましょう。",
+          "reading": "ええ、いきましょう。",
+          "translation": "Yes, let's go.",
+          "romaji": "ee, ikimashou."
+        },
+        {
+          "surface": "手伝いましょうか。",
+          "reading": "てつだいましょうか。",
+          "translation": "Shall I help?",
+          "segments": [
+            {
+              "surface": "手伝",
+              "reading": "てつだ"
+            },
+            {
+              "surface": "いましょうか。"
+            }
+          ],
+          "romaji": "tetsudaimashou ka."
+        }
+      ]
+    }
+  ]
+}

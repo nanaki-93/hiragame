@@ -1,0 +1,415 @@
+{
+  "formatVersion": 1,
+  "contentVersion": 13,
+  "id": "practice-grammar-07-arimasu-imasu",
+  "topicId": "beginner-grammar",
+  "title": "Grammar 7 · There is: あります・います",
+  "description": "Say what is where with あります (things) and います (people, animals), が, and position words like near, on and next to.",
+  "review": {
+    "status": "reviewed",
+    "reviewerType": "agent",
+    "reviewDate": "2026-11-27",
+    "reviewNote": "beginner-course.md",
+    "provenance": "Independently authored beginner (JLPT N5-range) explanations, examples, prompts, options and feedback; basic Japanese grammar patterns, kanji readings and word meanings are linguistic facts.",
+    "rights": "publishable",
+    "rightsBasis": "Original agent-written prompts, examples, translations and explanations; no copied text, audio or third-party assets."
+  },
+  "reviewItems": [
+    {
+      "id": "review-g07-arimasu",
+      "targetKind": "exercise",
+      "targetId": "exercise-g07-arimasu",
+      "skill": "あります for things",
+      "direction": "situation-to-form"
+    },
+    {
+      "id": "review-g07-imasu",
+      "targetKind": "exercise",
+      "targetId": "exercise-g07-imasu",
+      "skill": "います for people",
+      "direction": "situation-to-form"
+    },
+    {
+      "id": "review-g07-ga",
+      "targetKind": "exercise",
+      "targetId": "exercise-g07-ga",
+      "skill": "が with あります",
+      "direction": "cue-to-fill"
+    },
+    {
+      "id": "review-g07-ni-place",
+      "targetKind": "exercise",
+      "targetId": "exercise-g07-ni-place",
+      "skill": "に for where something is",
+      "direction": "cue-to-fill"
+    },
+    {
+      "id": "review-g07-no-time",
+      "targetKind": "exercise",
+      "targetId": "exercise-g07-no-time",
+      "skill": "ありません for not having",
+      "direction": "situation-to-form"
+    },
+    {
+      "id": "review-g07-tonari",
+      "targetKind": "exercise",
+      "targetId": "exercise-g07-tonari",
+      "skill": "となり means next to",
+      "direction": "word-to-meaning"
+    },
+    {
+      "id": "review-g07-pharmacy",
+      "targetKind": "exercise",
+      "targetId": "exercise-g07-pharmacy",
+      "skill": "Ask if something exists",
+      "direction": "situation-to-form"
+    },
+    {
+      "id": "review-g07-bank",
+      "targetKind": "exercise",
+      "targetId": "exercise-g07-bank",
+      "skill": "Say where a place is",
+      "direction": "situation-to-form"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "exercise-g07-arimasu",
+      "type": "choice",
+      "prompt": "Say \"There is a convenience store near the station.\": \"えきのちかくにコンビニが＿。\"",
+      "options": [
+        {
+          "id": "option-g07-arimasu-a",
+          "text": {
+            "surface": "あります",
+            "reading": "あります",
+            "translation": "there is (things)",
+            "romaji": "arimasu"
+          }
+        },
+        {
+          "id": "option-g07-arimasu-b",
+          "text": {
+            "surface": "います",
+            "reading": "います",
+            "translation": "there is (people, animals)",
+            "romaji": "imasu"
+          }
+        },
+        {
+          "id": "option-g07-arimasu-c",
+          "text": {
+            "surface": "です",
+            "reading": "です",
+            "translation": "is",
+            "romaji": "desu"
+          }
+        }
+      ],
+      "correctOptionId": "option-g07-arimasu-a",
+      "explanation": "A shop is a thing, so あります."
+    },
+    {
+      "id": "exercise-g07-imasu",
+      "type": "choice",
+      "prompt": "Say \"Tanaka-san is in the meeting room.\": \"かいぎしつにたなかさんが＿。\"",
+      "options": [
+        {
+          "id": "option-g07-imasu-c",
+          "text": {
+            "surface": "です",
+            "reading": "です",
+            "translation": "is",
+            "romaji": "desu"
+          }
+        },
+        {
+          "id": "option-g07-imasu-a",
+          "text": {
+            "surface": "います",
+            "reading": "います",
+            "translation": "there is (people, animals)",
+            "romaji": "imasu"
+          }
+        },
+        {
+          "id": "option-g07-imasu-b",
+          "text": {
+            "surface": "あります",
+            "reading": "あります",
+            "translation": "there is (things)",
+            "romaji": "arimasu"
+          }
+        }
+      ],
+      "correctOptionId": "option-g07-imasu-a",
+      "explanation": "A person takes います."
+    },
+    {
+      "id": "exercise-g07-ga",
+      "type": "completion",
+      "prompt": "Mark what exists: \"There is a convenience store.\"",
+      "template": "コンビニ{blank}あります。",
+      "acceptedAnswers": [
+        {
+          "surface": "が",
+          "reading": "が",
+          "translation": "subject particle",
+          "romaji": "ga"
+        }
+      ],
+      "expectedCompletedExample": {
+        "surface": "コンビニがあります。",
+        "reading": "こんびにがあります。",
+        "translation": "There is a convenience store.",
+        "romaji": "konbini ga arimasu."
+      },
+      "explanation": "が marks the thing that exists: コンビニがあります."
+    },
+    {
+      "id": "exercise-g07-ni-place",
+      "type": "completion",
+      "prompt": "Mark where it is: \"There is a computer on the desk.\"",
+      "template": "つくえのうえ{blank}パソコンがあります。",
+      "acceptedAnswers": [
+        {
+          "surface": "に",
+          "reading": "に",
+          "translation": "location of existence",
+          "romaji": "ni"
+        }
+      ],
+      "expectedCompletedExample": {
+        "surface": "つくえのうえにパソコンがあります。",
+        "reading": "つくえのうえにぱそこんがあります。",
+        "translation": "There is a computer on the desk.",
+        "romaji": "tsukue no ue ni pasokon ga arimasu."
+      },
+      "explanation": "The place where something exists takes に."
+    },
+    {
+      "id": "exercise-g07-no-time",
+      "type": "choice",
+      "prompt": "Say \"I don't have time today.\": \"きょうはじかんが＿。\"",
+      "options": [
+        {
+          "id": "option-g07-no-time-c",
+          "text": {
+            "surface": "じゃありません",
+            "reading": "じゃありません",
+            "translation": "is not",
+            "romaji": "ja arimasen"
+          }
+        },
+        {
+          "id": "option-g07-no-time-a",
+          "text": {
+            "surface": "ありません",
+            "reading": "ありません",
+            "translation": "there is not (things)",
+            "romaji": "arimasen"
+          }
+        },
+        {
+          "id": "option-g07-no-time-b",
+          "text": {
+            "surface": "いません",
+            "reading": "いません",
+            "translation": "there is not (people)",
+            "romaji": "imasen"
+          }
+        }
+      ],
+      "correctOptionId": "option-g07-no-time-a",
+      "explanation": "Time is a thing: ありません = there is none / I don't have."
+    },
+    {
+      "id": "exercise-g07-tonari",
+      "type": "choice",
+      "prompt": "What does となり mean?",
+      "options": [
+        {
+          "id": "option-g07-tonari-b",
+          "label": "behind"
+        },
+        {
+          "id": "option-g07-tonari-c",
+          "label": "inside"
+        },
+        {
+          "id": "option-g07-tonari-a",
+          "label": "next to"
+        }
+      ],
+      "correctOptionId": "option-g07-tonari-a",
+      "explanation": "となり = next to. Behind is うしろ; inside is なか."
+    },
+    {
+      "id": "exercise-g07-pharmacy",
+      "type": "choice",
+      "prompt": "Ask if there is a pharmacy near here (やっきょく = pharmacy): \"このちかくにやっきょくが＿か。\"",
+      "options": [
+        {
+          "id": "option-g07-pharmacy-a",
+          "text": {
+            "surface": "あります",
+            "reading": "あります",
+            "translation": "there is (things)",
+            "romaji": "arimasu"
+          }
+        },
+        {
+          "id": "option-g07-pharmacy-b",
+          "text": {
+            "surface": "います",
+            "reading": "います",
+            "translation": "there is (people)",
+            "romaji": "imasu"
+          }
+        },
+        {
+          "id": "option-g07-pharmacy-c",
+          "text": {
+            "surface": "です",
+            "reading": "です",
+            "translation": "is",
+            "romaji": "desu"
+          }
+        }
+      ],
+      "correctOptionId": "option-g07-pharmacy-a",
+      "explanation": "このちかくにやっきょくがありますか。 = Is there a pharmacy near here?"
+    },
+    {
+      "id": "exercise-g07-bank",
+      "type": "choice",
+      "prompt": "Someone asks \"ぎんこうはどこですか。\" (Where is the bank?) Choose the natural answer.",
+      "options": [
+        {
+          "id": "option-g07-bank-c",
+          "text": {
+            "surface": "えきのまえをあります。",
+            "reading": "えきのまえをあります。",
+            "translation": "(wrong particle)",
+            "romaji": "eki no mae o arimasu."
+          }
+        },
+        {
+          "id": "option-g07-bank-a",
+          "text": {
+            "surface": "えきのまえにあります。",
+            "reading": "えきのまえにあります。",
+            "translation": "It is in front of the station.",
+            "romaji": "eki no mae ni arimasu."
+          }
+        },
+        {
+          "id": "option-g07-bank-b",
+          "text": {
+            "surface": "えきのまえにいます。",
+            "reading": "えきのまえにいます。",
+            "translation": "(wrong: います is for people)",
+            "romaji": "eki no mae ni imasu."
+          }
+        }
+      ],
+      "correctOptionId": "option-g07-bank-a",
+      "explanation": "A bank is a thing, and its place takes に: えきのまえにあります."
+    }
+  ],
+  "grammarNotes": [
+    {
+      "id": "note-g07-exist",
+      "explanation": "あります for things, います for people and animals.\nX が あります = there is X / I have X (things). X が います = there is X (people, animals). Mark the place with に: えきのちかくにコンビニがあります (there is a convenience store near the station). Negative: ありません / いません.",
+      "examples": [
+        {
+          "surface": "駅のちかくにコンビニがあります。",
+          "reading": "えきのちかくにこんびにがあります。",
+          "translation": "There is a convenience store near the station.",
+          "segments": [
+            {
+              "surface": "駅",
+              "reading": "えき"
+            },
+            {
+              "surface": "のちかくにコンビニがあります。"
+            }
+          ],
+          "romaji": "eki no chikaku ni konbini ga arimasu."
+        },
+        {
+          "surface": "会議室に田中さんがいます。",
+          "reading": "かいぎしつにたなかさんがいます。",
+          "translation": "Tanaka-san is in the meeting room.",
+          "segments": [
+            {
+              "surface": "会議室",
+              "reading": "かいぎしつ"
+            },
+            {
+              "surface": "に"
+            },
+            {
+              "surface": "田中",
+              "reading": "たなか"
+            },
+            {
+              "surface": "さんがいます。"
+            }
+          ],
+          "romaji": "kaigishitsu ni tanaka-san ga imasu."
+        },
+        {
+          "surface": "今日は時間がありません。",
+          "reading": "きょうわじかんがありません。",
+          "translation": "I don't have time today.",
+          "segments": [
+            {
+              "surface": "今日",
+              "reading": "きょう"
+            },
+            {
+              "surface": "は",
+              "reading": "わ"
+            },
+            {
+              "surface": "時間",
+              "reading": "じかん"
+            },
+            {
+              "surface": "がありません。"
+            }
+          ],
+          "romaji": "kyou wa jikan ga arimasen."
+        }
+      ]
+    },
+    {
+      "id": "note-g07-position",
+      "explanation": "Position words.\nうえ on, above · した under · なか inside · まえ in front · うしろ behind · となり next to · ちかく near. Pattern: [thing] の [position] に.",
+      "examples": [
+        {
+          "surface": "つくえのうえにパソコンがあります。",
+          "reading": "つくえのうえにぱそこんがあります。",
+          "translation": "There is a computer on the desk.",
+          "romaji": "tsukue no ue ni pasokon ga arimasu."
+        },
+        {
+          "surface": "会社のとなりにカフェがあります。",
+          "reading": "かいしゃのとなりにかふぇがあります。",
+          "translation": "There is a café next to the office.",
+          "segments": [
+            {
+              "surface": "会社",
+              "reading": "かいしゃ"
+            },
+            {
+              "surface": "のとなりにカフェがあります。"
+            }
+          ],
+          "romaji": "kaisha no tonari ni kafe ga arimasu."
+        }
+      ]
+    }
+  ]
+}

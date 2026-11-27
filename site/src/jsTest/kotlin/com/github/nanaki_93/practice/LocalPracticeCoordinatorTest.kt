@@ -226,9 +226,15 @@ class LocalPracticeCoordinatorTest {
         val ready = assertIs<LocalPracticeState.Ready>(coordinator.state.value)
         assertTrue(progress.state.value.snapshot.practiceProgress.isEmpty())
         val groups = practiceTopicGroups(ready.content)
-        assertEquals(listOf("kana-foundations", "katakana-foundations", "foundational-vocabulary"),
+        assertEquals(listOf("kana-foundations", "katakana-foundations", "beginner-grammar", "kanji-starter", "foundational-vocabulary"),
             groups.map { it.topic.id }) // lesson-only topic has no practice disclosure
-        assertEquals(ready.availablePracticeSets.keys.toList(), groups.flatMap { it.sets }.map { it.id })
+        // Every set appears once; within a topic, catalog (path) order is kept even when the path interleaves topics.
+        assertEquals(ready.availablePracticeSets.keys, groups.flatMap { it.sets }.map { it.id }.toSet())
+        assertEquals(ready.availablePracticeSets.size, groups.sumOf { it.sets.size })
+        for (group in groups) assertEquals(
+            ready.availablePracticeSets.values.filter { it.topicId == group.topic.id }.map { it.id },
+            group.sets.map { it.id },
+        )
         assertEquals("practice-kana-a-i", groups.first().sets.first().id)
         assertTrue("Romaji beginner option" in groups.first().sets.first().title)
         assertTrue(groups.flatMap { it.sets }.all { it.exercises.size in 1..10 })

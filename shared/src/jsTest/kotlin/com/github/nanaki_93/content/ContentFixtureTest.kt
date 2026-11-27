@@ -68,8 +68,16 @@ class ContentFixtureTest {
         assertTrue(catalog.audioAssets.isEmpty())
         val practiceEntries = catalog.entries.filter { it.kind == DocumentKind.PRACTICE }
         assertTrue(practiceEntries.size > 11) // seed, both scripts, and introductory vocabulary
-        assertEquals(setOf("kana-foundations", "katakana-foundations", "foundational-vocabulary"),
+        assertEquals(setOf("kana-foundations", "katakana-foundations", "beginner-grammar", "kanji-starter", "foundational-vocabulary"),
             practiceEntries.map { it.topicId }.toSet())
+        // The beginner course: every grammar unit and kanji set decodes and opens with learn-first notes.
+        val course = practiceEntries.filter { it.topicId == "beginner-grammar" || it.topicId == "kanji-starter" }
+        assertEquals(18, course.size)
+        for (unit in course) {
+            val set = ContentCodec.decodePracticeSet(fs.readFileSync(path.join(root, unit.path), "utf8") as String)
+            assertTrue(set.grammarNotes.isNotEmpty(), unit.id)
+            assertTrue(set.exercises.size in 1..10, unit.id)
+        }
         assertEquals(13, catalog.contentVersion)
         val entry = practiceEntries.single { it.id == "practice-kana-a-i" }
         assertEquals(DocumentKind.PRACTICE, entry.kind)
@@ -108,7 +116,8 @@ class ContentFixtureTest {
             assertEquals(ReviewStatus.REVIEWED, micro.review.status)
             assertEquals(ReviewerType.AGENT, micro.review.reviewerType)
             assertEquals(RightsStatus.PUBLISHABLE, micro.review.rights)
-            assertEquals("f05-foundations.md", micro.review.reviewNote)
+            val beginnerCourse = microEntry.topicId == "beginner-grammar" || microEntry.topicId == "kanji-starter"
+            assertEquals(if (beginnerCourse) "beginner-course.md" else "f05-foundations.md", micro.review.reviewNote)
             assertEquals(micro.exercises.map { it.id }.toSet(), micro.reviewItems.map { it.targetId }.toSet())
             assertEquals(micro, ContentCodec.decodePracticeSet(Json.encodeToString(micro)))
         }

@@ -1,0 +1,440 @@
+{
+  "formatVersion": 1,
+  "contentVersion": 13,
+  "id": "practice-grammar-09-te-form",
+  "topicId": "beginner-grammar",
+  "title": "Grammar 9 · The て-form: how to make it",
+  "description": "Build the て-form of any verb from its ます form: the key to requests, \"is doing\" and linking actions.",
+  "review": {
+    "status": "reviewed",
+    "reviewerType": "agent",
+    "reviewDate": "2026-11-27",
+    "reviewNote": "beginner-course.md",
+    "provenance": "Independently authored beginner (JLPT N5-range) explanations, examples, prompts, options and feedback; basic Japanese grammar patterns, kanji readings and word meanings are linguistic facts.",
+    "rights": "publishable",
+    "rightsBasis": "Original agent-written prompts, examples, translations and explanations; no copied text, audio or third-party assets."
+  },
+  "reviewItems": [
+    {
+      "id": "review-g09-taberu",
+      "targetKind": "exercise",
+      "targetId": "exercise-g09-taberu",
+      "skill": "て-form of たべます",
+      "direction": "situation-to-form"
+    },
+    {
+      "id": "review-g09-yomu",
+      "targetKind": "exercise",
+      "targetId": "exercise-g09-yomu",
+      "skill": "て-form of よみます",
+      "direction": "situation-to-form"
+    },
+    {
+      "id": "review-g09-kaku",
+      "targetKind": "exercise",
+      "targetId": "exercise-g09-kaku",
+      "skill": "て-form of かきます",
+      "direction": "situation-to-form"
+    },
+    {
+      "id": "review-g09-suru",
+      "targetKind": "exercise",
+      "targetId": "exercise-g09-suru",
+      "skill": "て-form of します",
+      "direction": "cue-to-fill"
+    },
+    {
+      "id": "review-g09-matsu",
+      "targetKind": "exercise",
+      "targetId": "exercise-g09-matsu",
+      "skill": "て-form of まちます",
+      "direction": "situation-to-form"
+    },
+    {
+      "id": "review-g09-iku",
+      "targetKind": "exercise",
+      "targetId": "exercise-g09-iku",
+      "skill": "て-form of いきます",
+      "direction": "situation-to-form"
+    },
+    {
+      "id": "review-g09-kaeru",
+      "targetKind": "exercise",
+      "targetId": "exercise-g09-kaeru",
+      "skill": "て-form of かえります",
+      "direction": "cue-to-fill"
+    },
+    {
+      "id": "review-g09-hanasu",
+      "targetKind": "exercise",
+      "targetId": "exercise-g09-hanasu",
+      "skill": "て-form of はなします",
+      "direction": "situation-to-form"
+    },
+    {
+      "id": "review-g09-kuru",
+      "targetKind": "exercise",
+      "targetId": "exercise-g09-kuru",
+      "skill": "て-form of きます",
+      "direction": "situation-to-form"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "exercise-g09-taberu",
+      "type": "choice",
+      "prompt": "What is the て-form of たべます (eat)?",
+      "options": [
+        {
+          "id": "option-g09-taberu-a",
+          "text": {
+            "surface": "たべて",
+            "reading": "たべて",
+            "translation": "eat (て-form)",
+            "romaji": "tabete"
+          }
+        },
+        {
+          "id": "option-g09-taberu-b",
+          "text": {
+            "surface": "たべって",
+            "reading": "たべって",
+            "translation": "(wrong form)",
+            "romaji": "tabette"
+          }
+        },
+        {
+          "id": "option-g09-taberu-c",
+          "text": {
+            "surface": "たべんで",
+            "reading": "たべんで",
+            "translation": "(wrong form)",
+            "romaji": "tabende"
+          }
+        }
+      ],
+      "correctOptionId": "option-g09-taberu-a",
+      "explanation": "Replace ます with て: たべて."
+    },
+    {
+      "id": "exercise-g09-yomu",
+      "type": "choice",
+      "prompt": "What is the て-form of よみます (read)?",
+      "options": [
+        {
+          "id": "option-g09-yomu-c",
+          "text": {
+            "surface": "よって",
+            "reading": "よって",
+            "translation": "(wrong form)",
+            "romaji": "yotte"
+          }
+        },
+        {
+          "id": "option-g09-yomu-a",
+          "text": {
+            "surface": "よんで",
+            "reading": "よんで",
+            "translation": "read (て-form)",
+            "romaji": "yonde"
+          }
+        },
+        {
+          "id": "option-g09-yomu-b",
+          "text": {
+            "surface": "よみて",
+            "reading": "よみて",
+            "translation": "(wrong form)",
+            "romaji": "yomite"
+          }
+        }
+      ],
+      "correctOptionId": "option-g09-yomu-a",
+      "explanation": "み before ます becomes んで: よんで."
+    },
+    {
+      "id": "exercise-g09-kaku",
+      "type": "choice",
+      "prompt": "What is the て-form of かきます (write)?",
+      "options": [
+        {
+          "id": "option-g09-kaku-b",
+          "text": {
+            "surface": "かって",
+            "reading": "かって",
+            "translation": "buy (て-form)",
+            "romaji": "katte"
+          }
+        },
+        {
+          "id": "option-g09-kaku-c",
+          "text": {
+            "surface": "かきて",
+            "reading": "かきて",
+            "translation": "(wrong form)",
+            "romaji": "kakite"
+          }
+        },
+        {
+          "id": "option-g09-kaku-a",
+          "text": {
+            "surface": "かいて",
+            "reading": "かいて",
+            "translation": "write (て-form)",
+            "romaji": "kaite"
+          }
+        }
+      ],
+      "correctOptionId": "option-g09-kaku-a",
+      "explanation": "き before ます becomes いて: かいて. (かって is the て-form of かいます, buy.)"
+    },
+    {
+      "id": "exercise-g09-suru",
+      "type": "completion",
+      "prompt": "Write the て-form of します (do).",
+      "template": "します→{blank}",
+      "acceptedAnswers": [
+        {
+          "surface": "して",
+          "reading": "して",
+          "translation": "do (て-form)",
+          "romaji": "shite"
+        }
+      ],
+      "expectedCompletedExample": {
+        "surface": "します→して",
+        "reading": "します→して",
+        "translation": "do → (て-form)",
+        "romaji": "shimasu → shite"
+      },
+      "explanation": "します is irregular: して."
+    },
+    {
+      "id": "exercise-g09-matsu",
+      "type": "choice",
+      "prompt": "What is the て-form of まちます (wait)?",
+      "options": [
+        {
+          "id": "option-g09-matsu-c",
+          "text": {
+            "surface": "まんで",
+            "reading": "まんで",
+            "translation": "(wrong form)",
+            "romaji": "mande"
+          }
+        },
+        {
+          "id": "option-g09-matsu-a",
+          "text": {
+            "surface": "まって",
+            "reading": "まって",
+            "translation": "wait (て-form)",
+            "romaji": "matte"
+          }
+        },
+        {
+          "id": "option-g09-matsu-b",
+          "text": {
+            "surface": "まちて",
+            "reading": "まちて",
+            "translation": "(wrong form)",
+            "romaji": "machite"
+          }
+        }
+      ],
+      "correctOptionId": "option-g09-matsu-a",
+      "explanation": "ち before ます becomes って: まって."
+    },
+    {
+      "id": "exercise-g09-iku",
+      "type": "choice",
+      "prompt": "What is the て-form of いきます (go)? It is the one special case.",
+      "options": [
+        {
+          "id": "option-g09-iku-b",
+          "text": {
+            "surface": "いいて",
+            "reading": "いいて",
+            "translation": "(wrong form)",
+            "romaji": "iite"
+          }
+        },
+        {
+          "id": "option-g09-iku-c",
+          "text": {
+            "surface": "いきて",
+            "reading": "いきて",
+            "translation": "(wrong form)",
+            "romaji": "ikite"
+          }
+        },
+        {
+          "id": "option-g09-iku-a",
+          "text": {
+            "surface": "いって",
+            "reading": "いって",
+            "translation": "go (て-form)",
+            "romaji": "itte"
+          }
+        }
+      ],
+      "correctOptionId": "option-g09-iku-a",
+      "explanation": "いきます would follow the き → いて rule, but it is special: いって."
+    },
+    {
+      "id": "exercise-g09-kaeru",
+      "type": "completion",
+      "prompt": "Write the て-form of かえります (go home).",
+      "template": "かえります→{blank}",
+      "acceptedAnswers": [
+        {
+          "surface": "かえって",
+          "reading": "かえって",
+          "translation": "go home (て-form)",
+          "romaji": "kaette"
+        }
+      ],
+      "expectedCompletedExample": {
+        "surface": "かえります→かえって",
+        "reading": "かえります→かえって",
+        "translation": "go home → (て-form)",
+        "romaji": "kaerimasu → kaette"
+      },
+      "explanation": "り before ます becomes って: かえって. It looks like たべます-type verbs, but it is not."
+    },
+    {
+      "id": "exercise-g09-hanasu",
+      "type": "choice",
+      "prompt": "What is the て-form of はなします (speak)?",
+      "options": [
+        {
+          "id": "option-g09-hanasu-c",
+          "text": {
+            "surface": "はないて",
+            "reading": "はないて",
+            "translation": "(wrong form)",
+            "romaji": "hanaite"
+          }
+        },
+        {
+          "id": "option-g09-hanasu-a",
+          "text": {
+            "surface": "はなして",
+            "reading": "はなして",
+            "translation": "speak (て-form)",
+            "romaji": "hanashite"
+          }
+        },
+        {
+          "id": "option-g09-hanasu-b",
+          "text": {
+            "surface": "はなって",
+            "reading": "はなって",
+            "translation": "(wrong form)",
+            "romaji": "hanatte"
+          }
+        }
+      ],
+      "correctOptionId": "option-g09-hanasu-a",
+      "explanation": "し before ます stays して: はなして."
+    },
+    {
+      "id": "exercise-g09-kuru",
+      "type": "choice",
+      "prompt": "What is the て-form of きます (come)?",
+      "options": [
+        {
+          "id": "option-g09-kuru-b",
+          "text": {
+            "surface": "きって",
+            "reading": "きって",
+            "translation": "(wrong form)",
+            "romaji": "kitte"
+          }
+        },
+        {
+          "id": "option-g09-kuru-c",
+          "text": {
+            "surface": "こって",
+            "reading": "こって",
+            "translation": "(wrong form)",
+            "romaji": "kotte"
+          }
+        },
+        {
+          "id": "option-g09-kuru-a",
+          "text": {
+            "surface": "きて",
+            "reading": "きて",
+            "translation": "come (て-form)",
+            "romaji": "kite"
+          }
+        }
+      ],
+      "correctOptionId": "option-g09-kuru-a",
+      "explanation": "きます is irregular: きて."
+    }
+  ],
+  "grammarNotes": [
+    {
+      "id": "note-g09-ru-irregular",
+      "explanation": "The て-form joins actions and builds requests (\"please …\", \"is …ing\").\nる-verbs such as たべます, みます, おきます, ねます, おしえます (usually an e- or i-sound before ます): replace ます with て → たべて, みて. Irregular: します → して, きます → きて. Special: いきます → いって.",
+      "examples": [
+        {
+          "surface": "たべます→たべて",
+          "reading": "たべます→たべて",
+          "translation": "eat → (て-form)",
+          "romaji": "tabemasu → tabete"
+        },
+        {
+          "surface": "します→して",
+          "reading": "します→して",
+          "translation": "do → (て-form)",
+          "romaji": "shimasu → shite"
+        },
+        {
+          "surface": "きます→きて",
+          "reading": "きます→きて",
+          "translation": "come → (て-form)",
+          "romaji": "kimasu → kite"
+        },
+        {
+          "surface": "いきます→いって",
+          "reading": "いきます→いって",
+          "translation": "go → (て-form)",
+          "romaji": "ikimasu → itte"
+        }
+      ]
+    },
+    {
+      "id": "note-g09-u-verbs",
+      "explanation": "Other verbs change with the sound before ます.\nい・ち・り → って (かいます → かって, まちます → まって, かえります → かえって) · み・び・に → んで (よみます → よんで, あそびます → あそんで) · き → いて (かきます → かいて) · ぎ → いで (いそぎます → いそいで) · し → して (はなします → はなして). Careful: some verbs look like る-verbs but follow these rules: かえります (go home) → かえって, はいります (enter) → はいって, しります (know) → しって.",
+      "examples": [
+        {
+          "surface": "よみます→よんで",
+          "reading": "よみます→よんで",
+          "translation": "read → (て-form)",
+          "romaji": "yomimasu → yonde"
+        },
+        {
+          "surface": "かきます→かいて",
+          "reading": "かきます→かいて",
+          "translation": "write → (て-form)",
+          "romaji": "kakimasu → kaite"
+        },
+        {
+          "surface": "まちます→まって",
+          "reading": "まちます→まって",
+          "translation": "wait → (て-form)",
+          "romaji": "machimasu → matte"
+        },
+        {
+          "surface": "はなします→はなして",
+          "reading": "はなします→はなして",
+          "translation": "speak → (て-form)",
+          "romaji": "hanashimasu → hanashite"
+        }
+      ]
+    }
+  ]
+}

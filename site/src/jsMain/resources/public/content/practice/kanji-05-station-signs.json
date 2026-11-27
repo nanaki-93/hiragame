@@ -1,0 +1,467 @@
+{
+  "formatVersion": 1,
+  "contentVersion": 13,
+  "id": "practice-kanji-05-station-signs",
+  "topicId": "kanji-starter",
+  "title": "Kanji 5 · Station exits and everyday signs",
+  "description": "Read station exits (東口, 西口 …), the ticket gate, left and right, toilet signs and floors.",
+  "review": {
+    "status": "reviewed",
+    "reviewerType": "agent",
+    "reviewDate": "2026-11-27",
+    "reviewNote": "beginner-course.md",
+    "provenance": "Independently authored beginner (JLPT N5-range) explanations, examples, prompts, options and feedback; basic Japanese grammar patterns, kanji readings and word meanings are linguistic facts.",
+    "rights": "publishable",
+    "rightsBasis": "Original agent-written prompts, examples, translations and explanations; no copied text, audio or third-party assets."
+  },
+  "reviewItems": [
+    {
+      "id": "review-k05-higashiguchi",
+      "targetKind": "exercise",
+      "targetId": "exercise-k05-higashiguchi",
+      "skill": "Read 東口 (east exit)",
+      "direction": "kanji-to-reading"
+    },
+    {
+      "id": "review-k05-nishiguchi",
+      "targetKind": "exercise",
+      "targetId": "exercise-k05-nishiguchi",
+      "skill": "Read 西口 (west exit)",
+      "direction": "kanji-to-reading"
+    },
+    {
+      "id": "review-k05-minamiguchi",
+      "targetKind": "exercise",
+      "targetId": "exercise-k05-minamiguchi",
+      "skill": "Read 南口 (south exit)",
+      "direction": "kanji-to-reading"
+    },
+    {
+      "id": "review-k05-kitaguchi",
+      "targetKind": "exercise",
+      "targetId": "exercise-k05-kitaguchi",
+      "skill": "Read 北口 (north exit)",
+      "direction": "kanji-to-reading"
+    },
+    {
+      "id": "review-k05-kaisatsu",
+      "targetKind": "exercise",
+      "targetId": "exercise-k05-kaisatsu",
+      "skill": "Read 改札 (ticket gate)",
+      "direction": "kanji-to-reading"
+    },
+    {
+      "id": "review-k05-migi",
+      "targetKind": "exercise",
+      "targetId": "exercise-k05-migi",
+      "skill": "Read 右 (right)",
+      "direction": "kanji-to-reading"
+    },
+    {
+      "id": "review-k05-hidari",
+      "targetKind": "exercise",
+      "targetId": "exercise-k05-hidari",
+      "skill": "Read 左 (left)",
+      "direction": "kanji-to-reading"
+    },
+    {
+      "id": "review-k05-otoko",
+      "targetKind": "exercise",
+      "targetId": "exercise-k05-otoko",
+      "skill": "Read 男 (man, men (sign))",
+      "direction": "kanji-to-reading"
+    },
+    {
+      "id": "review-k05-onna",
+      "targetKind": "exercise",
+      "targetId": "exercise-k05-onna",
+      "skill": "Read 女 (woman, women (sign))",
+      "direction": "kanji-to-reading"
+    },
+    {
+      "id": "review-k05-nikai",
+      "targetKind": "exercise",
+      "targetId": "exercise-k05-nikai",
+      "skill": "Read 二階 (2nd floor)",
+      "direction": "kanji-to-reading"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "exercise-k05-higashiguchi",
+      "type": "reading",
+      "prompt": "Read the sign and type it in hiragana.",
+      "stimulus": {
+        "surface": "東口",
+        "reading": "ひがしぐち",
+        "translation": "east exit",
+        "segments": [
+          {
+            "surface": "東口",
+            "reading": "ひがしぐち"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "ひがしぐち",
+            "reading": "ひがしぐち",
+            "translation": "east exit",
+            "romaji": "higashiguchi"
+          }
+        }
+      ],
+      "explanation": "東 (ひがし) + 口 (ぐち)."
+    },
+    {
+      "id": "exercise-k05-nishiguchi",
+      "type": "reading",
+      "prompt": "Read the sign and type it in hiragana.",
+      "stimulus": {
+        "surface": "西口",
+        "reading": "にしぐち",
+        "translation": "west exit",
+        "segments": [
+          {
+            "surface": "西口",
+            "reading": "にしぐち"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "にしぐち",
+            "reading": "にしぐち",
+            "translation": "west exit",
+            "romaji": "nishiguchi"
+          }
+        }
+      ],
+      "explanation": "西 (にし) + 口 (ぐち)."
+    },
+    {
+      "id": "exercise-k05-minamiguchi",
+      "type": "reading",
+      "prompt": "Read the sign and type it in hiragana.",
+      "stimulus": {
+        "surface": "南口",
+        "reading": "みなみぐち",
+        "translation": "south exit",
+        "segments": [
+          {
+            "surface": "南口",
+            "reading": "みなみぐち"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "みなみぐち",
+            "reading": "みなみぐち",
+            "translation": "south exit",
+            "romaji": "minamiguchi"
+          }
+        }
+      ],
+      "explanation": "南 (みなみ) + 口 (ぐち)."
+    },
+    {
+      "id": "exercise-k05-kitaguchi",
+      "type": "reading",
+      "prompt": "Read the sign and type it in hiragana.",
+      "stimulus": {
+        "surface": "北口",
+        "reading": "きたぐち",
+        "translation": "north exit",
+        "segments": [
+          {
+            "surface": "北口",
+            "reading": "きたぐち"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "きたぐち",
+            "reading": "きたぐち",
+            "translation": "north exit",
+            "romaji": "kitaguchi"
+          }
+        }
+      ],
+      "explanation": "北 (きた) + 口 (ぐち)."
+    },
+    {
+      "id": "exercise-k05-kaisatsu",
+      "type": "reading",
+      "prompt": "Read the sign and type it in hiragana.",
+      "stimulus": {
+        "surface": "改札",
+        "reading": "かいさつ",
+        "translation": "ticket gate",
+        "segments": [
+          {
+            "surface": "改札",
+            "reading": "かいさつ"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "かいさつ",
+            "reading": "かいさつ",
+            "translation": "ticket gate",
+            "romaji": "kaisatsu"
+          }
+        }
+      ],
+      "explanation": "改札 = かいさつ; 改札口 is also common."
+    },
+    {
+      "id": "exercise-k05-migi",
+      "type": "reading",
+      "prompt": "Read the sign and type it in hiragana.",
+      "stimulus": {
+        "surface": "右",
+        "reading": "みぎ",
+        "translation": "right",
+        "segments": [
+          {
+            "surface": "右",
+            "reading": "みぎ"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "みぎ",
+            "reading": "みぎ",
+            "translation": "right",
+            "romaji": "migi"
+          }
+        }
+      ],
+      "explanation": "右 = みぎ."
+    },
+    {
+      "id": "exercise-k05-hidari",
+      "type": "reading",
+      "prompt": "Read the sign and type it in hiragana.",
+      "stimulus": {
+        "surface": "左",
+        "reading": "ひだり",
+        "translation": "left",
+        "segments": [
+          {
+            "surface": "左",
+            "reading": "ひだり"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "ひだり",
+            "reading": "ひだり",
+            "translation": "left",
+            "romaji": "hidari"
+          }
+        }
+      ],
+      "explanation": "左 = ひだり."
+    },
+    {
+      "id": "exercise-k05-otoko",
+      "type": "reading",
+      "prompt": "Read the sign and type it in hiragana.",
+      "stimulus": {
+        "surface": "男",
+        "reading": "おとこ",
+        "translation": "man, men (sign)",
+        "segments": [
+          {
+            "surface": "男",
+            "reading": "おとこ"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "おとこ",
+            "reading": "おとこ",
+            "translation": "man, men (sign)",
+            "romaji": "otoko"
+          }
+        }
+      ],
+      "explanation": "男 = おとこ; on toilet signs it means men."
+    },
+    {
+      "id": "exercise-k05-onna",
+      "type": "reading",
+      "prompt": "Read the sign and type it in hiragana.",
+      "stimulus": {
+        "surface": "女",
+        "reading": "おんな",
+        "translation": "woman, women (sign)",
+        "segments": [
+          {
+            "surface": "女",
+            "reading": "おんな"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "おんな",
+            "reading": "おんな",
+            "translation": "woman, women (sign)",
+            "romaji": "onna"
+          }
+        }
+      ],
+      "explanation": "女 = おんな; on toilet signs it means women."
+    },
+    {
+      "id": "exercise-k05-nikai",
+      "type": "reading",
+      "prompt": "Read the sign and type it in hiragana.",
+      "stimulus": {
+        "surface": "二階",
+        "reading": "にかい",
+        "translation": "2nd floor",
+        "segments": [
+          {
+            "surface": "二階",
+            "reading": "にかい"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "にかい",
+            "reading": "にかい",
+            "translation": "2nd floor",
+            "romaji": "nikai"
+          }
+        }
+      ],
+      "explanation": "階 = floor: 二階 = にかい. (三階 is さんがい.)"
+    }
+  ],
+  "grammarNotes": [
+    {
+      "id": "note-k05-exits",
+      "explanation": "Station exits are named by direction.\n東 east · 西 west · 南 south · 北 north, + 口 (opening, read ぐち here): 東口 ひがしぐち = east exit. 改札 (かいさつ) is the ticket gate; meeting \"at the east exit gate\" is very common.",
+      "examples": [
+        {
+          "surface": "東口",
+          "reading": "ひがしぐち",
+          "translation": "east exit",
+          "segments": [
+            {
+              "surface": "東口",
+              "reading": "ひがしぐち"
+            }
+          ],
+          "romaji": "higashiguchi"
+        },
+        {
+          "surface": "北口",
+          "reading": "きたぐち",
+          "translation": "north exit",
+          "segments": [
+            {
+              "surface": "北口",
+              "reading": "きたぐち"
+            }
+          ],
+          "romaji": "kitaguchi"
+        },
+        {
+          "surface": "改札",
+          "reading": "かいさつ",
+          "translation": "ticket gate",
+          "segments": [
+            {
+              "surface": "改札",
+              "reading": "かいさつ"
+            }
+          ],
+          "romaji": "kaisatsu"
+        }
+      ]
+    },
+    {
+      "id": "note-k05-signs",
+      "explanation": "Small signs, big help.\n右 (みぎ) right · 左 (ひだり) left · 男 (おとこ) men · 女 (おんな) women (toilets, baths) · 階 (かい) floor: 二階 (にかい) 2nd floor.",
+      "examples": [
+        {
+          "surface": "右",
+          "reading": "みぎ",
+          "translation": "right",
+          "segments": [
+            {
+              "surface": "右",
+              "reading": "みぎ"
+            }
+          ],
+          "romaji": "migi"
+        },
+        {
+          "surface": "女",
+          "reading": "おんな",
+          "translation": "women",
+          "segments": [
+            {
+              "surface": "女",
+              "reading": "おんな"
+            }
+          ],
+          "romaji": "onna"
+        },
+        {
+          "surface": "二階",
+          "reading": "にかい",
+          "translation": "2nd floor",
+          "segments": [
+            {
+              "surface": "二階",
+              "reading": "にかい"
+            }
+          ],
+          "romaji": "nikai"
+        }
+      ]
+    }
+  ]
+}

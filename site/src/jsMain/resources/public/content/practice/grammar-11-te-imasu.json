@@ -1,0 +1,412 @@
+{
+  "formatVersion": 1,
+  "contentVersion": 13,
+  "id": "practice-grammar-11-te-imasu",
+  "topicId": "beginner-grammar",
+  "title": "Grammar 11 · Now and ongoing: 〜ています",
+  "description": "Say what you are doing now, where you live and work, what you know, and what is not done yet: the grammar of every standup.",
+  "review": {
+    "status": "reviewed",
+    "reviewerType": "agent",
+    "reviewDate": "2026-11-27",
+    "reviewNote": "beginner-course.md",
+    "provenance": "Independently authored beginner (JLPT N5-range) explanations, examples, prompts, options and feedback; basic Japanese grammar patterns, kanji readings and word meanings are linguistic facts.",
+    "rights": "publishable",
+    "rightsBasis": "Original agent-written prompts, examples, translations and explanations; no copied text, audio or third-party assets."
+  },
+  "reviewItems": [
+    {
+      "id": "review-g11-fixing",
+      "targetKind": "exercise",
+      "targetId": "exercise-g11-fixing",
+      "skill": "In progress: 〜ています",
+      "direction": "situation-to-form"
+    },
+    {
+      "id": "review-g11-live",
+      "targetKind": "exercise",
+      "targetId": "exercise-g11-live",
+      "skill": "State: すんでいます",
+      "direction": "cue-to-fill"
+    },
+    {
+      "id": "review-g11-not-yet",
+      "targetKind": "exercise",
+      "targetId": "exercise-g11-not-yet",
+      "skill": "まだ〜ていません means not yet",
+      "direction": "form-to-meaning"
+    },
+    {
+      "id": "review-g11-writing",
+      "targetKind": "exercise",
+      "targetId": "exercise-g11-writing",
+      "skill": "In progress: 〜ています",
+      "direction": "cue-to-fill"
+    },
+    {
+      "id": "review-g11-know",
+      "targetKind": "exercise",
+      "targetId": "exercise-g11-know",
+      "skill": "Know: しっています",
+      "direction": "situation-to-form"
+    },
+    {
+      "id": "review-g11-was-waiting",
+      "targetKind": "exercise",
+      "targetId": "exercise-g11-was-waiting",
+      "skill": "Was …ing: 〜ていました",
+      "direction": "situation-to-form"
+    },
+    {
+      "id": "review-g11-review",
+      "targetKind": "exercise",
+      "targetId": "exercise-g11-review",
+      "skill": "Report work in progress",
+      "direction": "situation-to-form"
+    },
+    {
+      "id": "review-g11-not-eaten",
+      "targetKind": "exercise",
+      "targetId": "exercise-g11-not-eaten",
+      "skill": "Not yet: まだ〜ていません",
+      "direction": "cue-to-fill"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "exercise-g11-fixing",
+      "type": "choice",
+      "prompt": "In the standup, say \"I am fixing the bug now.\": \"いま、バグをなおして＿。\"",
+      "options": [
+        {
+          "id": "option-g11-fixing-a",
+          "text": {
+            "surface": "います",
+            "reading": "います",
+            "translation": "am …ing",
+            "romaji": "imasu"
+          }
+        },
+        {
+          "id": "option-g11-fixing-b",
+          "text": {
+            "surface": "いました",
+            "reading": "いました",
+            "translation": "was …ing",
+            "romaji": "imashita"
+          }
+        },
+        {
+          "id": "option-g11-fixing-c",
+          "text": {
+            "surface": "いません",
+            "reading": "いません",
+            "translation": "am not …ing",
+            "romaji": "imasen"
+          }
+        }
+      ],
+      "correctOptionId": "option-g11-fixing-a",
+      "explanation": "て-form + います = in progress now."
+    },
+    {
+      "id": "exercise-g11-live",
+      "type": "completion",
+      "prompt": "Say \"I live in Tokyo.\" (すみます = live)",
+      "template": "とうきょうにすんで{blank}。",
+      "acceptedAnswers": [
+        {
+          "surface": "います",
+          "reading": "います",
+          "translation": "(state) is …ing",
+          "romaji": "imasu"
+        }
+      ],
+      "expectedCompletedExample": {
+        "surface": "とうきょうにすんでいます。",
+        "reading": "とうきょうにすんでいます。",
+        "translation": "I live in Tokyo.",
+        "romaji": "toukyou ni sunde imasu."
+      },
+      "explanation": "Where you live is a state: すんでいます."
+    },
+    {
+      "id": "exercise-g11-not-yet",
+      "type": "choice",
+      "prompt": "What does \"まだおわっていません。\" mean?",
+      "options": [
+        {
+          "id": "option-g11-not-yet-b",
+          "label": "It has finished."
+        },
+        {
+          "id": "option-g11-not-yet-c",
+          "label": "It will finish soon."
+        },
+        {
+          "id": "option-g11-not-yet-a",
+          "label": "It isn't finished yet."
+        }
+      ],
+      "correctOptionId": "option-g11-not-yet-a",
+      "explanation": "まだ + 〜ていません = not yet."
+    },
+    {
+      "id": "exercise-g11-writing",
+      "type": "completion",
+      "prompt": "Say \"I am writing a test now.\"",
+      "template": "いま、テストをかいて{blank}。",
+      "acceptedAnswers": [
+        {
+          "surface": "います",
+          "reading": "います",
+          "translation": "am …ing",
+          "romaji": "imasu"
+        }
+      ],
+      "expectedCompletedExample": {
+        "surface": "いま、テストをかいています。",
+        "reading": "いま、てすとをかいています。",
+        "translation": "I am writing a test now.",
+        "romaji": "ima, tesuto o kaite imasu."
+      },
+      "explanation": "かいて (て-form of かきます) + います."
+    },
+    {
+      "id": "exercise-g11-know",
+      "type": "choice",
+      "prompt": "Someone asks \"たなかさんをしっていますか。\" (Do you know Tanaka-san?) Answer \"Yes, I know them.\"",
+      "options": [
+        {
+          "id": "option-g11-know-c",
+          "text": {
+            "surface": "はい、しりました。",
+            "reading": "はい、しりました。",
+            "translation": "Yes, I found out.",
+            "romaji": "hai, shirimashita."
+          }
+        },
+        {
+          "id": "option-g11-know-a",
+          "text": {
+            "surface": "はい、しっています。",
+            "reading": "はい、しっています。",
+            "translation": "Yes, I know them.",
+            "romaji": "hai, shitte imasu."
+          }
+        },
+        {
+          "id": "option-g11-know-b",
+          "text": {
+            "surface": "はい、しります。",
+            "reading": "はい、しります。",
+            "translation": "(wrong: not used for \"know\")",
+            "romaji": "hai, shirimasu."
+          }
+        }
+      ],
+      "correctOptionId": "option-g11-know-a",
+      "explanation": "Knowing is a state: しっています. \"I don't know\" is the exception: しりません."
+    },
+    {
+      "id": "exercise-g11-was-waiting",
+      "type": "choice",
+      "prompt": "Say \"I was waiting.\" (まちます = wait)",
+      "options": [
+        {
+          "id": "option-g11-was-waiting-b",
+          "text": {
+            "surface": "まっています。",
+            "reading": "まっています。",
+            "translation": "I am waiting.",
+            "romaji": "matte imasu."
+          }
+        },
+        {
+          "id": "option-g11-was-waiting-c",
+          "text": {
+            "surface": "まちました。",
+            "reading": "まちました。",
+            "translation": "I waited.",
+            "romaji": "machimashita."
+          }
+        },
+        {
+          "id": "option-g11-was-waiting-a",
+          "text": {
+            "surface": "まっていました。",
+            "reading": "まっていました。",
+            "translation": "I was waiting.",
+            "romaji": "matte imashita."
+          }
+        }
+      ],
+      "correctOptionId": "option-g11-was-waiting-a",
+      "explanation": "〜ていました is the past of 〜ています: was …ing."
+    },
+    {
+      "id": "exercise-g11-review",
+      "type": "choice",
+      "prompt": "Your manager asks if the review is done. You are doing it right now. Choose the answer.",
+      "options": [
+        {
+          "id": "option-g11-review-a",
+          "text": {
+            "surface": "いま、レビューしています。",
+            "reading": "いま、れびゅーしています。",
+            "translation": "I am reviewing it now.",
+            "romaji": "ima, rebyuu shite imasu."
+          }
+        },
+        {
+          "id": "option-g11-review-b",
+          "text": {
+            "surface": "レビューしました。",
+            "reading": "れびゅーしました。",
+            "translation": "I reviewed it.",
+            "romaji": "rebyuu shimashita."
+          }
+        },
+        {
+          "id": "option-g11-review-c",
+          "text": {
+            "surface": "レビューしたいです。",
+            "reading": "れびゅーしたいです。",
+            "translation": "I want to review it.",
+            "romaji": "rebyuu shitai desu."
+          }
+        }
+      ],
+      "correctOptionId": "option-g11-review-a",
+      "explanation": "It is in progress, so 〜ています."
+    },
+    {
+      "id": "exercise-g11-not-eaten",
+      "type": "completion",
+      "prompt": "Say \"I haven't eaten yet.\"",
+      "template": "まだたべて{blank}。",
+      "acceptedAnswers": [
+        {
+          "surface": "いません",
+          "reading": "いません",
+          "translation": "not (yet) …",
+          "romaji": "imasen"
+        }
+      ],
+      "expectedCompletedExample": {
+        "surface": "まだたべていません。",
+        "reading": "まだたべていません。",
+        "translation": "I haven't eaten yet.",
+        "romaji": "mada tabete imasen."
+      },
+      "explanation": "まだ + 〜ていません = not yet."
+    }
+  ],
+  "grammarNotes": [
+    {
+      "id": "note-g11-progress",
+      "explanation": "て-form + います = an action in progress.\nいまコードをかいています (I am writing code now). Past: 〜ていました (was doing). Negative: 〜ていません.",
+      "examples": [
+        {
+          "surface": "いま、バグをなおしています。",
+          "reading": "いま、ばぐをなおしています。",
+          "translation": "I am fixing a bug now.",
+          "romaji": "ima, bagu o naoshite imasu."
+        },
+        {
+          "surface": "田中さんは電話をしています。",
+          "reading": "たなかさんわでんわをしています。",
+          "translation": "Tanaka-san is on the phone.",
+          "segments": [
+            {
+              "surface": "田中",
+              "reading": "たなか"
+            },
+            {
+              "surface": "さん"
+            },
+            {
+              "surface": "は",
+              "reading": "わ"
+            },
+            {
+              "surface": "電話",
+              "reading": "でんわ"
+            },
+            {
+              "surface": "をしています。"
+            }
+          ],
+          "romaji": "tanaka-san wa denwa o shite imasu."
+        },
+        {
+          "surface": "きのう一日中テストをしていました。",
+          "reading": "きのういちにちじゅうてすとをしていました。",
+          "translation": "Yesterday I was testing all day.",
+          "segments": [
+            {
+              "surface": "きのう"
+            },
+            {
+              "surface": "一日中",
+              "reading": "いちにちじゅう"
+            },
+            {
+              "surface": "テストをしていました。"
+            }
+          ],
+          "romaji": "kinou ichinichijuu tesuto o shite imashita."
+        }
+      ]
+    },
+    {
+      "id": "note-g11-state",
+      "explanation": "〜ています also describes a state or a longer situation.\nすんでいます (live) · はたらいています (work at) · しっています (know) · けっこんしています (be married). \"Not yet\": まだ〜ていません → まだおわっていません (it is not finished yet). Careful: \"I don't know\" is しりません, not しっていません.",
+      "examples": [
+        {
+          "surface": "東京にすんでいます。",
+          "reading": "とうきょうにすんでいます。",
+          "translation": "I live in Tokyo.",
+          "segments": [
+            {
+              "surface": "東京",
+              "reading": "とうきょう"
+            },
+            {
+              "surface": "にすんでいます。"
+            }
+          ],
+          "romaji": "toukyou ni sunde imasu."
+        },
+        {
+          "surface": "東京の会社ではたらいています。",
+          "reading": "とうきょうのかいしゃではたらいています。",
+          "translation": "I work at a company in Tokyo.",
+          "segments": [
+            {
+              "surface": "東京",
+              "reading": "とうきょう"
+            },
+            {
+              "surface": "の"
+            },
+            {
+              "surface": "会社",
+              "reading": "かいしゃ"
+            },
+            {
+              "surface": "ではたらいています。"
+            }
+          ],
+          "romaji": "toukyou no kaisha de hataraite imasu."
+        },
+        {
+          "surface": "まだおわっていません。",
+          "reading": "まだおわっていません。",
+          "translation": "It is not finished yet.",
+          "romaji": "mada owatte imasen."
+        }
+      ]
+    }
+  ]
+}

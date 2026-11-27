@@ -1,0 +1,487 @@
+{
+  "formatVersion": 1,
+  "contentVersion": 13,
+  "id": "practice-kanji-06-engineering",
+  "topicId": "kanji-starter",
+  "title": "Kanji 6 · Engineering tickets and status",
+  "description": "Read ten kanji words from specs, tickets and incident chats: design, specification, production, outage, defect, deadline …",
+  "review": {
+    "status": "reviewed",
+    "reviewerType": "agent",
+    "reviewDate": "2026-11-27",
+    "reviewNote": "beginner-course.md",
+    "provenance": "Independently authored beginner (JLPT N5-range) explanations, examples, prompts, options and feedback; basic Japanese grammar patterns, kanji readings and word meanings are linguistic facts.",
+    "rights": "publishable",
+    "rightsBasis": "Original agent-written prompts, examples, translations and explanations; no copied text, audio or third-party assets."
+  },
+  "reviewItems": [
+    {
+      "id": "review-k06-sekkei",
+      "targetKind": "exercise",
+      "targetId": "exercise-k06-sekkei",
+      "skill": "Read 設計 (design)",
+      "direction": "kanji-to-reading"
+    },
+    {
+      "id": "review-k06-shiyou",
+      "targetKind": "exercise",
+      "targetId": "exercise-k06-shiyou",
+      "skill": "Read 仕様 (specification)",
+      "direction": "kanji-to-reading"
+    },
+    {
+      "id": "review-k06-honban",
+      "targetKind": "exercise",
+      "targetId": "exercise-k06-honban",
+      "skill": "Read 本番 (production (live environment))",
+      "direction": "kanji-to-reading"
+    },
+    {
+      "id": "review-k06-shougai",
+      "targetKind": "exercise",
+      "targetId": "exercise-k06-shougai",
+      "skill": "Read 障害 (outage, system failure)",
+      "direction": "kanji-to-reading"
+    },
+    {
+      "id": "review-k06-fuguai",
+      "targetKind": "exercise",
+      "targetId": "exercise-k06-fuguai",
+      "skill": "Read 不具合 (defect, bug)",
+      "direction": "kanji-to-reading"
+    },
+    {
+      "id": "review-k06-kenshou",
+      "targetKind": "exercise",
+      "targetId": "exercise-k06-kenshou",
+      "skill": "Read 検証 (verification, testing)",
+      "direction": "kanji-to-reading"
+    },
+    {
+      "id": "review-k06-tantou",
+      "targetKind": "exercise",
+      "targetId": "exercise-k06-tantou",
+      "skill": "Read 担当 (person in charge)",
+      "direction": "kanji-to-reading"
+    },
+    {
+      "id": "review-k06-taiou",
+      "targetKind": "exercise",
+      "targetId": "exercise-k06-taiou",
+      "skill": "Read 対応 (handling, response)",
+      "direction": "kanji-to-reading"
+    },
+    {
+      "id": "review-k06-kanryou",
+      "targetKind": "exercise",
+      "targetId": "exercise-k06-kanryou",
+      "skill": "Read 完了 (completion, done)",
+      "direction": "kanji-to-reading"
+    },
+    {
+      "id": "review-k06-shimekiri",
+      "targetKind": "exercise",
+      "targetId": "exercise-k06-shimekiri",
+      "skill": "Read 締め切り (deadline)",
+      "direction": "kanji-to-reading"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "exercise-k06-sekkei",
+      "type": "reading",
+      "prompt": "Read this word from a ticket or chat and type it in hiragana.",
+      "stimulus": {
+        "surface": "設計",
+        "reading": "せっけい",
+        "translation": "design",
+        "segments": [
+          {
+            "surface": "設計",
+            "reading": "せっけい"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "せっけい",
+            "reading": "せっけい",
+            "translation": "design",
+            "romaji": "sekkei"
+          }
+        }
+      ],
+      "explanation": "設計 = せっけい: 設計書 is a design document."
+    },
+    {
+      "id": "exercise-k06-shiyou",
+      "type": "reading",
+      "prompt": "Read this word from a ticket or chat and type it in hiragana.",
+      "stimulus": {
+        "surface": "仕様",
+        "reading": "しよう",
+        "translation": "specification",
+        "segments": [
+          {
+            "surface": "仕様",
+            "reading": "しよう"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "しよう",
+            "reading": "しよう",
+            "translation": "specification",
+            "romaji": "shiyou"
+          }
+        }
+      ],
+      "explanation": "仕様 = しよう; 仕様書 is a specification document."
+    },
+    {
+      "id": "exercise-k06-honban",
+      "type": "reading",
+      "prompt": "Read this word from a ticket or chat and type it in hiragana.",
+      "stimulus": {
+        "surface": "本番",
+        "reading": "ほんばん",
+        "translation": "production (live environment)",
+        "segments": [
+          {
+            "surface": "本番",
+            "reading": "ほんばん"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "ほんばん",
+            "reading": "ほんばん",
+            "translation": "production (live environment)",
+            "romaji": "honban"
+          }
+        }
+      ],
+      "explanation": "本番 = ほんばん; 本番環境 = production environment."
+    },
+    {
+      "id": "exercise-k06-shougai",
+      "type": "reading",
+      "prompt": "Read this word from a ticket or chat and type it in hiragana.",
+      "stimulus": {
+        "surface": "障害",
+        "reading": "しょうがい",
+        "translation": "outage, system failure",
+        "segments": [
+          {
+            "surface": "障害",
+            "reading": "しょうがい"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "しょうがい",
+            "reading": "しょうがい",
+            "translation": "outage, system failure",
+            "romaji": "shougai"
+          }
+        }
+      ],
+      "explanation": "障害 = しょうがい: in IT it means an outage or failure."
+    },
+    {
+      "id": "exercise-k06-fuguai",
+      "type": "reading",
+      "prompt": "Read this word from a ticket or chat and type it in hiragana.",
+      "stimulus": {
+        "surface": "不具合",
+        "reading": "ふぐあい",
+        "translation": "defect, bug",
+        "segments": [
+          {
+            "surface": "不具合",
+            "reading": "ふぐあい"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "ふぐあい",
+            "reading": "ふぐあい",
+            "translation": "defect, bug",
+            "romaji": "fuguai"
+          }
+        }
+      ],
+      "explanation": "不具合 = ふぐあい, the usual word for a bug in tickets."
+    },
+    {
+      "id": "exercise-k06-kenshou",
+      "type": "reading",
+      "prompt": "Read this word from a ticket or chat and type it in hiragana.",
+      "stimulus": {
+        "surface": "検証",
+        "reading": "けんしょう",
+        "translation": "verification, testing",
+        "segments": [
+          {
+            "surface": "検証",
+            "reading": "けんしょう"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "けんしょう",
+            "reading": "けんしょう",
+            "translation": "verification, testing",
+            "romaji": "kenshou"
+          }
+        }
+      ],
+      "explanation": "検証 = けんしょう; 検証環境 is staging."
+    },
+    {
+      "id": "exercise-k06-tantou",
+      "type": "reading",
+      "prompt": "Read this word from a ticket or chat and type it in hiragana.",
+      "stimulus": {
+        "surface": "担当",
+        "reading": "たんとう",
+        "translation": "person in charge",
+        "segments": [
+          {
+            "surface": "担当",
+            "reading": "たんとう"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "たんとう",
+            "reading": "たんとう",
+            "translation": "person in charge",
+            "romaji": "tantou"
+          }
+        }
+      ],
+      "explanation": "担当 = たんとう; 担当者 is the person in charge."
+    },
+    {
+      "id": "exercise-k06-taiou",
+      "type": "reading",
+      "prompt": "Read this word from a ticket or chat and type it in hiragana.",
+      "stimulus": {
+        "surface": "対応",
+        "reading": "たいおう",
+        "translation": "handling, response",
+        "segments": [
+          {
+            "surface": "対応",
+            "reading": "たいおう"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "たいおう",
+            "reading": "たいおう",
+            "translation": "handling, response",
+            "romaji": "taiou"
+          }
+        }
+      ],
+      "explanation": "対応 = たいおう: 対応中 means being handled."
+    },
+    {
+      "id": "exercise-k06-kanryou",
+      "type": "reading",
+      "prompt": "Read this word from a ticket or chat and type it in hiragana.",
+      "stimulus": {
+        "surface": "完了",
+        "reading": "かんりょう",
+        "translation": "completion, done",
+        "segments": [
+          {
+            "surface": "完了",
+            "reading": "かんりょう"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "かんりょう",
+            "reading": "かんりょう",
+            "translation": "completion, done",
+            "romaji": "kanryou"
+          }
+        }
+      ],
+      "explanation": "完了 = かんりょう: a ticket marked 完了 is done."
+    },
+    {
+      "id": "exercise-k06-shimekiri",
+      "type": "reading",
+      "prompt": "Read this word from a ticket or chat and type it in hiragana.",
+      "stimulus": {
+        "surface": "締め切り",
+        "reading": "しめきり",
+        "translation": "deadline",
+        "segments": [
+          {
+            "surface": "締",
+            "reading": "し"
+          },
+          {
+            "surface": "め"
+          },
+          {
+            "surface": "切",
+            "reading": "き"
+          },
+          {
+            "surface": "り"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "しめきり",
+            "reading": "しめきり",
+            "translation": "deadline",
+            "romaji": "shimekiri"
+          }
+        }
+      ],
+      "explanation": "締め切り = しめきり; also written 締切."
+    }
+  ],
+  "grammarNotes": [
+    {
+      "id": "note-k06-specs",
+      "explanation": "Words from specs and tickets.\nMost work words are two kanji read the Chinese-derived way: 設計 (せっけい) design · 仕様 (しよう) specification · 本番 (ほんばん) production, the live environment · 検証 (けんしょう) verification; 検証環境 is the staging environment.",
+      "examples": [
+        {
+          "surface": "設計",
+          "reading": "せっけい",
+          "translation": "design",
+          "segments": [
+            {
+              "surface": "設計",
+              "reading": "せっけい"
+            }
+          ],
+          "romaji": "sekkei"
+        },
+        {
+          "surface": "仕様",
+          "reading": "しよう",
+          "translation": "specification",
+          "segments": [
+            {
+              "surface": "仕様",
+              "reading": "しよう"
+            }
+          ],
+          "romaji": "shiyou"
+        },
+        {
+          "surface": "本番",
+          "reading": "ほんばん",
+          "translation": "production (live environment)",
+          "segments": [
+            {
+              "surface": "本番",
+              "reading": "ほんばん"
+            }
+          ],
+          "romaji": "honban"
+        }
+      ]
+    },
+    {
+      "id": "note-k06-status",
+      "explanation": "Words for problems and status.\n障害 (しょうがい) outage, system failure · 不具合 (ふぐあい) defect, bug · 担当 (たんとう) person in charge · 対応 (たいおう) handling, response: 障害対応 = incident response · 完了 (かんりょう) done · 締め切り (しめきり) deadline.",
+      "examples": [
+        {
+          "surface": "障害",
+          "reading": "しょうがい",
+          "translation": "outage, failure",
+          "segments": [
+            {
+              "surface": "障害",
+              "reading": "しょうがい"
+            }
+          ],
+          "romaji": "shougai"
+        },
+        {
+          "surface": "担当",
+          "reading": "たんとう",
+          "translation": "person in charge",
+          "segments": [
+            {
+              "surface": "担当",
+              "reading": "たんとう"
+            }
+          ],
+          "romaji": "tantou"
+        },
+        {
+          "surface": "締め切り",
+          "reading": "しめきり",
+          "translation": "deadline",
+          "segments": [
+            {
+              "surface": "締",
+              "reading": "し"
+            },
+            {
+              "surface": "め"
+            },
+            {
+              "surface": "切",
+              "reading": "き"
+            },
+            {
+              "surface": "り"
+            }
+          ],
+          "romaji": "shimekiri"
+        }
+      ]
+    }
+  ]
+}

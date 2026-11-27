@@ -1,0 +1,519 @@
+{
+  "formatVersion": 1,
+  "contentVersion": 13,
+  "id": "practice-kanji-03-days-time",
+  "topicId": "kanji-starter",
+  "title": "Kanji 3 · Days of the week and clock times",
+  "description": "Read the seven weekdays and clock words (午前, 午後, 半) you see on calendars and meeting invites.",
+  "review": {
+    "status": "reviewed",
+    "reviewerType": "agent",
+    "reviewDate": "2026-11-27",
+    "reviewNote": "beginner-course.md",
+    "provenance": "Independently authored beginner (JLPT N5-range) explanations, examples, prompts, options and feedback; basic Japanese grammar patterns, kanji readings and word meanings are linguistic facts.",
+    "rights": "publishable",
+    "rightsBasis": "Original agent-written prompts, examples, translations and explanations; no copied text, audio or third-party assets."
+  },
+  "reviewItems": [
+    {
+      "id": "review-k03-getsu",
+      "targetKind": "exercise",
+      "targetId": "exercise-k03-getsu",
+      "skill": "Read 月曜日 (Monday)",
+      "direction": "kanji-to-reading"
+    },
+    {
+      "id": "review-k03-ka",
+      "targetKind": "exercise",
+      "targetId": "exercise-k03-ka",
+      "skill": "Read 火曜日 (Tuesday)",
+      "direction": "kanji-to-reading"
+    },
+    {
+      "id": "review-k03-sui",
+      "targetKind": "exercise",
+      "targetId": "exercise-k03-sui",
+      "skill": "Read 水曜日 (Wednesday)",
+      "direction": "kanji-to-reading"
+    },
+    {
+      "id": "review-k03-moku",
+      "targetKind": "exercise",
+      "targetId": "exercise-k03-moku",
+      "skill": "Read 木曜日 (Thursday)",
+      "direction": "kanji-to-reading"
+    },
+    {
+      "id": "review-k03-kin",
+      "targetKind": "exercise",
+      "targetId": "exercise-k03-kin",
+      "skill": "Read 金曜日 (Friday)",
+      "direction": "kanji-to-reading"
+    },
+    {
+      "id": "review-k03-do",
+      "targetKind": "exercise",
+      "targetId": "exercise-k03-do",
+      "skill": "Read 土曜日 (Saturday)",
+      "direction": "kanji-to-reading"
+    },
+    {
+      "id": "review-k03-nichi",
+      "targetKind": "exercise",
+      "targetId": "exercise-k03-nichi",
+      "skill": "Read 日曜日 (Sunday)",
+      "direction": "kanji-to-reading"
+    },
+    {
+      "id": "review-k03-gozen",
+      "targetKind": "exercise",
+      "targetId": "exercise-k03-gozen",
+      "skill": "Read 午前 (a.m., morning)",
+      "direction": "kanji-to-reading"
+    },
+    {
+      "id": "review-k03-gogo",
+      "targetKind": "exercise",
+      "targetId": "exercise-k03-gogo",
+      "skill": "Read 午後 (p.m., afternoon)",
+      "direction": "kanji-to-reading"
+    },
+    {
+      "id": "review-k03-sanjihan",
+      "targetKind": "exercise",
+      "targetId": "exercise-k03-sanjihan",
+      "skill": "Read 三時半 (half past three)",
+      "direction": "kanji-to-reading"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "exercise-k03-getsu",
+      "type": "reading",
+      "prompt": "Read this calendar or clock word and type it in hiragana.",
+      "stimulus": {
+        "surface": "月曜日",
+        "reading": "げつようび",
+        "translation": "Monday",
+        "segments": [
+          {
+            "surface": "月曜日",
+            "reading": "げつようび"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "げつようび",
+            "reading": "げつようび",
+            "translation": "Monday",
+            "romaji": "getsuyoubi"
+          }
+        }
+      ],
+      "explanation": "月曜日 = げつようび: Monday."
+    },
+    {
+      "id": "exercise-k03-ka",
+      "type": "reading",
+      "prompt": "Read this calendar or clock word and type it in hiragana.",
+      "stimulus": {
+        "surface": "火曜日",
+        "reading": "かようび",
+        "translation": "Tuesday",
+        "segments": [
+          {
+            "surface": "火曜日",
+            "reading": "かようび"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "かようび",
+            "reading": "かようび",
+            "translation": "Tuesday",
+            "romaji": "kayoubi"
+          }
+        }
+      ],
+      "explanation": "火曜日 = かようび: Tuesday."
+    },
+    {
+      "id": "exercise-k03-sui",
+      "type": "reading",
+      "prompt": "Read this calendar or clock word and type it in hiragana.",
+      "stimulus": {
+        "surface": "水曜日",
+        "reading": "すいようび",
+        "translation": "Wednesday",
+        "segments": [
+          {
+            "surface": "水曜日",
+            "reading": "すいようび"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "すいようび",
+            "reading": "すいようび",
+            "translation": "Wednesday",
+            "romaji": "suiyoubi"
+          }
+        }
+      ],
+      "explanation": "水曜日 = すいようび: Wednesday."
+    },
+    {
+      "id": "exercise-k03-moku",
+      "type": "reading",
+      "prompt": "Read this calendar or clock word and type it in hiragana.",
+      "stimulus": {
+        "surface": "木曜日",
+        "reading": "もくようび",
+        "translation": "Thursday",
+        "segments": [
+          {
+            "surface": "木曜日",
+            "reading": "もくようび"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "もくようび",
+            "reading": "もくようび",
+            "translation": "Thursday",
+            "romaji": "mokuyoubi"
+          }
+        }
+      ],
+      "explanation": "木曜日 = もくようび: Thursday."
+    },
+    {
+      "id": "exercise-k03-kin",
+      "type": "reading",
+      "prompt": "Read this calendar or clock word and type it in hiragana.",
+      "stimulus": {
+        "surface": "金曜日",
+        "reading": "きんようび",
+        "translation": "Friday",
+        "segments": [
+          {
+            "surface": "金曜日",
+            "reading": "きんようび"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "きんようび",
+            "reading": "きんようび",
+            "translation": "Friday",
+            "romaji": "kin'youbi"
+          }
+        }
+      ],
+      "explanation": "金曜日 = きんようび: Friday."
+    },
+    {
+      "id": "exercise-k03-do",
+      "type": "reading",
+      "prompt": "Read this calendar or clock word and type it in hiragana.",
+      "stimulus": {
+        "surface": "土曜日",
+        "reading": "どようび",
+        "translation": "Saturday",
+        "segments": [
+          {
+            "surface": "土曜日",
+            "reading": "どようび"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "どようび",
+            "reading": "どようび",
+            "translation": "Saturday",
+            "romaji": "doyoubi"
+          }
+        }
+      ],
+      "explanation": "土曜日 = どようび: Saturday."
+    },
+    {
+      "id": "exercise-k03-nichi",
+      "type": "reading",
+      "prompt": "Read this calendar or clock word and type it in hiragana.",
+      "stimulus": {
+        "surface": "日曜日",
+        "reading": "にちようび",
+        "translation": "Sunday",
+        "segments": [
+          {
+            "surface": "日曜日",
+            "reading": "にちようび"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "にちようび",
+            "reading": "にちようび",
+            "translation": "Sunday",
+            "romaji": "nichiyoubi"
+          }
+        }
+      ],
+      "explanation": "日曜日 = にちようび: Sunday."
+    },
+    {
+      "id": "exercise-k03-gozen",
+      "type": "reading",
+      "prompt": "Read this calendar or clock word and type it in hiragana.",
+      "stimulus": {
+        "surface": "午前",
+        "reading": "ごぜん",
+        "translation": "a.m., morning",
+        "segments": [
+          {
+            "surface": "午前",
+            "reading": "ごぜん"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "ごぜん",
+            "reading": "ごぜん",
+            "translation": "a.m., morning",
+            "romaji": "gozen"
+          }
+        }
+      ],
+      "explanation": "午前 = ごぜん: a.m., morning."
+    },
+    {
+      "id": "exercise-k03-gogo",
+      "type": "reading",
+      "prompt": "Read this calendar or clock word and type it in hiragana.",
+      "stimulus": {
+        "surface": "午後",
+        "reading": "ごご",
+        "translation": "p.m., afternoon",
+        "segments": [
+          {
+            "surface": "午後",
+            "reading": "ごご"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "ごご",
+            "reading": "ごご",
+            "translation": "p.m., afternoon",
+            "romaji": "gogo"
+          }
+        }
+      ],
+      "explanation": "午後 = ごご: p.m., afternoon."
+    },
+    {
+      "id": "exercise-k03-sanjihan",
+      "type": "reading",
+      "prompt": "Read this calendar or clock word and type it in hiragana.",
+      "stimulus": {
+        "surface": "三時半",
+        "reading": "さんじはん",
+        "translation": "half past three",
+        "segments": [
+          {
+            "surface": "三時半",
+            "reading": "さんじはん"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "さんじはん",
+            "reading": "さんじはん",
+            "translation": "half past three",
+            "romaji": "sanjihan"
+          }
+        }
+      ],
+      "explanation": "三時半 = さんじはん: half past three."
+    }
+  ],
+  "grammarNotes": [
+    {
+      "id": "note-k03-week",
+      "explanation": "Weekdays end in 曜日 (ようび).\n月 moon → Monday · 火 fire → Tuesday · 水 water → Wednesday · 木 tree → Thursday · 金 gold, money → Friday · 土 earth, soil → Saturday · 日 sun → Sunday. Calendars often show only the first kanji: (月), (火).",
+      "examples": [
+        {
+          "surface": "月曜日",
+          "reading": "げつようび",
+          "translation": "Monday",
+          "segments": [
+            {
+              "surface": "月曜日",
+              "reading": "げつようび"
+            }
+          ],
+          "romaji": "getsuyoubi"
+        },
+        {
+          "surface": "火曜日",
+          "reading": "かようび",
+          "translation": "Tuesday",
+          "segments": [
+            {
+              "surface": "火曜日",
+              "reading": "かようび"
+            }
+          ],
+          "romaji": "kayoubi"
+        },
+        {
+          "surface": "水曜日",
+          "reading": "すいようび",
+          "translation": "Wednesday",
+          "segments": [
+            {
+              "surface": "水曜日",
+              "reading": "すいようび"
+            }
+          ],
+          "romaji": "suiyoubi"
+        },
+        {
+          "surface": "木曜日",
+          "reading": "もくようび",
+          "translation": "Thursday",
+          "segments": [
+            {
+              "surface": "木曜日",
+              "reading": "もくようび"
+            }
+          ],
+          "romaji": "mokuyoubi"
+        },
+        {
+          "surface": "金曜日",
+          "reading": "きんようび",
+          "translation": "Friday",
+          "segments": [
+            {
+              "surface": "金曜日",
+              "reading": "きんようび"
+            }
+          ],
+          "romaji": "kin'youbi"
+        },
+        {
+          "surface": "土曜日",
+          "reading": "どようび",
+          "translation": "Saturday",
+          "segments": [
+            {
+              "surface": "土曜日",
+              "reading": "どようび"
+            }
+          ],
+          "romaji": "doyoubi"
+        },
+        {
+          "surface": "日曜日",
+          "reading": "にちようび",
+          "translation": "Sunday",
+          "segments": [
+            {
+              "surface": "日曜日",
+              "reading": "にちようび"
+            }
+          ],
+          "romaji": "nichiyoubi"
+        }
+      ]
+    },
+    {
+      "id": "note-k03-clock",
+      "explanation": "Clock times.\n時 (じ) o'clock · 半 (はん) half past · 午前 (ごぜん) a.m. · 午後 (ごご) p.m. Two times are irregular: 四時 is よじ and 九時 is くじ.",
+      "examples": [
+        {
+          "surface": "午後三時半",
+          "reading": "ごごさんじはん",
+          "translation": "3:30 p.m.",
+          "segments": [
+            {
+              "surface": "午後",
+              "reading": "ごご"
+            },
+            {
+              "surface": "三時半",
+              "reading": "さんじはん"
+            }
+          ],
+          "romaji": "gogo sanjihan"
+        },
+        {
+          "surface": "四時",
+          "reading": "よじ",
+          "translation": "four o'clock",
+          "segments": [
+            {
+              "surface": "四時",
+              "reading": "よじ"
+            }
+          ],
+          "romaji": "yoji"
+        },
+        {
+          "surface": "九時",
+          "reading": "くじ",
+          "translation": "nine o'clock",
+          "segments": [
+            {
+              "surface": "九時",
+              "reading": "くじ"
+            }
+          ],
+          "romaji": "kuji"
+        }
+      ]
+    }
+  ]
+}

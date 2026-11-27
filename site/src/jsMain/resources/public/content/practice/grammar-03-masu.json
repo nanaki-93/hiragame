@@ -1,0 +1,405 @@
+{
+  "formatVersion": 1,
+  "contentVersion": 13,
+  "id": "practice-grammar-03-masu",
+  "topicId": "beginner-grammar",
+  "title": "Grammar 3 · Polite verbs: ます, ません, ました",
+  "description": "Use verbs politely: 〜ます (do / will do), 〜ません (don't), 〜ました (did), 〜ませんでした (didn't), with useful everyday verbs.",
+  "review": {
+    "status": "reviewed",
+    "reviewerType": "agent",
+    "reviewDate": "2026-11-27",
+    "reviewNote": "beginner-course.md",
+    "provenance": "Independently authored beginner (JLPT N5-range) explanations, examples, prompts, options and feedback; basic Japanese grammar patterns, kanji readings and word meanings are linguistic facts.",
+    "rights": "publishable",
+    "rightsBasis": "Original agent-written prompts, examples, translations and explanations; no copied text, audio or third-party assets."
+  },
+  "reviewItems": [
+    {
+      "id": "review-g03-past",
+      "targetKind": "exercise",
+      "targetId": "exercise-g03-past",
+      "skill": "Polite past 〜ました",
+      "direction": "situation-to-form"
+    },
+    {
+      "id": "review-g03-negative",
+      "targetKind": "exercise",
+      "targetId": "exercise-g03-negative",
+      "skill": "Polite negative 〜ません",
+      "direction": "situation-to-form"
+    },
+    {
+      "id": "review-g03-past-negative",
+      "targetKind": "exercise",
+      "targetId": "exercise-g03-past-negative",
+      "skill": "Polite past negative 〜ませんでした",
+      "direction": "cue-to-fill"
+    },
+    {
+      "id": "review-g03-present",
+      "targetKind": "exercise",
+      "targetId": "exercise-g03-present",
+      "skill": "ます for habits and plans",
+      "direction": "situation-to-form"
+    },
+    {
+      "id": "review-g03-plan",
+      "targetKind": "exercise",
+      "targetId": "exercise-g03-plan",
+      "skill": "Plan with 〜ます",
+      "direction": "cue-to-fill"
+    },
+    {
+      "id": "review-g03-hataraku",
+      "targetKind": "exercise",
+      "targetId": "exercise-g03-hataraku",
+      "skill": "はたらきます means work",
+      "direction": "word-to-meaning"
+    },
+    {
+      "id": "review-g03-didnt-eat",
+      "targetKind": "exercise",
+      "targetId": "exercise-g03-didnt-eat",
+      "skill": "Answer in the past negative",
+      "direction": "situation-to-form"
+    },
+    {
+      "id": "review-g03-week",
+      "targetKind": "exercise",
+      "targetId": "exercise-g03-week",
+      "skill": "Talk about your week in ます / ました",
+      "direction": "task-to-speech"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "exercise-g03-past",
+      "type": "choice",
+      "prompt": "Say \"Yesterday I studied Japanese.\": \"きのう、にほんごをべんきょう＿。\"",
+      "options": [
+        {
+          "id": "option-g03-past-a",
+          "text": {
+            "surface": "しました",
+            "reading": "しました",
+            "translation": "did",
+            "romaji": "shimashita"
+          }
+        },
+        {
+          "id": "option-g03-past-b",
+          "text": {
+            "surface": "します",
+            "reading": "します",
+            "translation": "do / will do",
+            "romaji": "shimasu"
+          }
+        },
+        {
+          "id": "option-g03-past-c",
+          "text": {
+            "surface": "しません",
+            "reading": "しません",
+            "translation": "don't",
+            "romaji": "shimasen"
+          }
+        }
+      ],
+      "correctOptionId": "option-g03-past-a",
+      "explanation": "Yesterday is the past, so 〜ました: べんきょうしました."
+    },
+    {
+      "id": "exercise-g03-negative",
+      "type": "choice",
+      "prompt": "Which sentence means \"I don't drink coffee.\"?",
+      "options": [
+        {
+          "id": "option-g03-negative-c",
+          "text": {
+            "surface": "コーヒーをのみました。",
+            "reading": "こーひーをのみました。",
+            "translation": "I drank coffee.",
+            "romaji": "koohii o nomimashita."
+          }
+        },
+        {
+          "id": "option-g03-negative-a",
+          "text": {
+            "surface": "コーヒーをのみません。",
+            "reading": "こーひーをのみません。",
+            "translation": "I don't drink coffee.",
+            "romaji": "koohii o nomimasen."
+          }
+        },
+        {
+          "id": "option-g03-negative-b",
+          "text": {
+            "surface": "コーヒーをのみます。",
+            "reading": "こーひーをのみます。",
+            "translation": "I drink coffee.",
+            "romaji": "koohii o nomimasu."
+          }
+        }
+      ],
+      "correctOptionId": "option-g03-negative-a",
+      "explanation": "〜ません is the polite negative: のみません = don't drink."
+    },
+    {
+      "id": "exercise-g03-past-negative",
+      "type": "completion",
+      "prompt": "Say \"I didn't watch TV yesterday.\" (みます = watch)",
+      "template": "きのう、テレビをみ{blank}。",
+      "acceptedAnswers": [
+        {
+          "surface": "ませんでした",
+          "reading": "ませんでした",
+          "translation": "did not (polite past negative)",
+          "romaji": "masen deshita"
+        }
+      ],
+      "expectedCompletedExample": {
+        "surface": "きのう、テレビをみませんでした。",
+        "reading": "きのう、てれびをみませんでした。",
+        "translation": "I didn't watch TV yesterday.",
+        "romaji": "kinou, terebi o mimasen deshita."
+      },
+      "explanation": "〜ませんでした is the polite past negative: みませんでした = didn't watch."
+    },
+    {
+      "id": "exercise-g03-present",
+      "type": "choice",
+      "prompt": "Which ending is used for habits and plans (present / future)?",
+      "options": [
+        {
+          "id": "option-g03-present-a",
+          "text": {
+            "surface": "ます",
+            "reading": "ます",
+            "translation": "do / will do",
+            "romaji": "masu"
+          }
+        },
+        {
+          "id": "option-g03-present-b",
+          "text": {
+            "surface": "ました",
+            "reading": "ました",
+            "translation": "did",
+            "romaji": "mashita"
+          }
+        },
+        {
+          "id": "option-g03-present-c",
+          "text": {
+            "surface": "ませんでした",
+            "reading": "ませんでした",
+            "translation": "didn't",
+            "romaji": "masen deshita"
+          }
+        }
+      ],
+      "correctOptionId": "option-g03-present-a",
+      "explanation": "ます covers both \"I do (every day)\" and \"I will do (tomorrow)\"."
+    },
+    {
+      "id": "exercise-g03-plan",
+      "type": "completion",
+      "prompt": "Tell your team: \"Tomorrow I will run the tests.\" (します = do)",
+      "template": "あした、テストをし{blank}。",
+      "acceptedAnswers": [
+        {
+          "surface": "ます",
+          "reading": "ます",
+          "translation": "will do (polite)",
+          "romaji": "masu"
+        }
+      ],
+      "expectedCompletedExample": {
+        "surface": "あした、テストをします。",
+        "reading": "あした、てすとをします。",
+        "translation": "Tomorrow I will run the tests.",
+        "romaji": "ashita, tesuto o shimasu."
+      },
+      "explanation": "A plan uses the plain polite ます: あしたテストをします。"
+    },
+    {
+      "id": "exercise-g03-hataraku",
+      "type": "choice",
+      "prompt": "What does はたらきます mean?",
+      "options": [
+        {
+          "id": "option-g03-hataraku-b",
+          "label": "to study"
+        },
+        {
+          "id": "option-g03-hataraku-c",
+          "label": "to go home"
+        },
+        {
+          "id": "option-g03-hataraku-a",
+          "label": "to work"
+        }
+      ],
+      "correctOptionId": "option-g03-hataraku-a",
+      "explanation": "はたらきます = work (at a job). Study is べんきょうします; go home is かえります."
+    },
+    {
+      "id": "exercise-g03-didnt-eat",
+      "type": "choice",
+      "prompt": "A friend asks \"きのう、あさごはんをたべましたか。\" (Did you eat breakfast yesterday?) Answer \"No, I didn't.\": \"いいえ、たべ＿。\"",
+      "options": [
+        {
+          "id": "option-g03-didnt-eat-a",
+          "text": {
+            "surface": "ませんでした",
+            "reading": "ませんでした",
+            "translation": "didn't",
+            "romaji": "masen deshita"
+          }
+        },
+        {
+          "id": "option-g03-didnt-eat-b",
+          "text": {
+            "surface": "ません",
+            "reading": "ません",
+            "translation": "don't",
+            "romaji": "masen"
+          }
+        },
+        {
+          "id": "option-g03-didnt-eat-c",
+          "text": {
+            "surface": "ました",
+            "reading": "ました",
+            "translation": "did",
+            "romaji": "mashita"
+          }
+        }
+      ],
+      "correctOptionId": "option-g03-didnt-eat-a",
+      "explanation": "The question is about yesterday, so answer in the past negative: たべませんでした."
+    },
+    {
+      "id": "exercise-g03-week",
+      "type": "production",
+      "prompt": "Say three things about your week: something you do every day, something you did yesterday, and something you will do tomorrow.",
+      "exampleResponses": [
+        {
+          "surface": "毎日日本語をべんきょうします。きのうテストをしました。あしたコードレビューをします。",
+          "reading": "まいにちにほんごをべんきょうします。きのうてすとをしました。あしたこーどれびゅーをします。",
+          "translation": "I study Japanese every day. Yesterday I ran tests. Tomorrow I will do a code review.",
+          "segments": [
+            {
+              "surface": "毎日",
+              "reading": "まいにち"
+            },
+            {
+              "surface": "日本語",
+              "reading": "にほんご"
+            },
+            {
+              "surface": "をべんきょうします。きのうテストをしました。あしたコードレビューをします。"
+            }
+          ],
+          "romaji": "mainichi nihongo o benkyou shimasu. kinou tesuto o shimashita. ashita koodorebyuu o shimasu."
+        }
+      ],
+      "criteria": [
+        "I used 〜ます for something I do every day.",
+        "I used 〜ました for yesterday.",
+        "I used 〜ます with あした for a plan.",
+        "Each verb came at the end of its sentence."
+      ]
+    }
+  ],
+  "grammarNotes": [
+    {
+      "id": "note-g03-forms",
+      "explanation": "Polite verbs end in ます.\nThe ます form is the safe, polite form for work and daily life. Four shapes cover almost everything at first: 〜ます (do / will do) · 〜ません (don't / won't) · 〜ました (did) · 〜ませんでした (didn't).\nThere is no separate future tense: ます covers habits and plans. The verb always comes last in the sentence.",
+      "examples": [
+        {
+          "surface": "毎日コーヒーをのみます。",
+          "reading": "まいにちこーひーをのみます。",
+          "translation": "I drink coffee every day.",
+          "segments": [
+            {
+              "surface": "毎日",
+              "reading": "まいにち"
+            },
+            {
+              "surface": "コーヒーをのみます。"
+            }
+          ],
+          "romaji": "mainichi koohii o nomimasu."
+        },
+        {
+          "surface": "きのう日本語をべんきょうしました。",
+          "reading": "きのうにほんごをべんきょうしました。",
+          "translation": "Yesterday I studied Japanese.",
+          "segments": [
+            {
+              "surface": "きのう"
+            },
+            {
+              "surface": "日本語",
+              "reading": "にほんご"
+            },
+            {
+              "surface": "をべんきょうしました。"
+            }
+          ],
+          "romaji": "kinou nihongo o benkyou shimashita."
+        },
+        {
+          "surface": "肉をたべません。",
+          "reading": "にくをたべません。",
+          "translation": "I don't eat meat.",
+          "segments": [
+            {
+              "surface": "肉",
+              "reading": "にく"
+            },
+            {
+              "surface": "をたべません。"
+            }
+          ],
+          "romaji": "niku o tabemasen."
+        },
+        {
+          "surface": "きのうテレビをみませんでした。",
+          "reading": "きのうてれびをみませんでした。",
+          "translation": "I didn't watch TV yesterday.",
+          "romaji": "kinou terebi o mimasen deshita."
+        }
+      ]
+    },
+    {
+      "id": "note-g03-verbs",
+      "explanation": "Verbs to start with.\nたべます eat · のみます drink · いきます go · きます come · かえります go home · みます see, watch · よみます read · かきます write · ききます listen, ask · はなします speak · はたらきます work · べんきょうします study · します do. Many nouns become verbs with します: テストします (test), レビューします (review).",
+      "examples": [
+        {
+          "surface": "毎日はたらきます。",
+          "reading": "まいにちはたらきます。",
+          "translation": "I work every day.",
+          "segments": [
+            {
+              "surface": "毎日",
+              "reading": "まいにち"
+            },
+            {
+              "surface": "はたらきます。"
+            }
+          ],
+          "romaji": "mainichi hatarakimasu."
+        },
+        {
+          "surface": "あしたテストをします。",
+          "reading": "あしたてすとをします。",
+          "translation": "I will run the tests tomorrow.",
+          "romaji": "ashita tesuto o shimasu."
+        }
+      ]
+    }
+  ]
+}

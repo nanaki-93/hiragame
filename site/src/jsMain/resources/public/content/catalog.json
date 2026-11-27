@@ -13,6 +13,16 @@
       "description": "Basic, voiced, semi-voiced and contracted katakana, plus long-mark and small-kana word-spelling contrasts, in bounded recognition and typed-kana sets."
     },
     {
+      "id": "beginner-grammar",
+      "title": "Grammar from zero",
+      "description": "Twelve short units from \"X は Y です\" to requests, plans and reasons: the polite grammar every later lesson uses. Each unit starts with a short explanation."
+    },
+    {
+      "id": "kanji-starter",
+      "title": "First kanji",
+      "description": "Sixty kanji words you meet first in Japan: numbers, prices, days and times, people and work, station signs and engineering tickets. Read them and type the hiragana."
+    },
+    {
       "id": "foundational-vocabulary",
       "title": "Foundational vocabulary",
       "description": "Daily-life and engineering-workplace words in two independent six-item kana-reading sets."
@@ -464,16 +474,46 @@
       "path": "practice/katakana-contracted-spelling-examples-reading.json"
     },
     {
+      "id": "practice-grammar-01-desu",
+      "kind": "practice",
+      "topicId": "beginner-grammar",
+      "path": "practice/grammar-01-desu.json"
+    },
+    {
+      "id": "practice-kanji-01-numbers",
+      "kind": "practice",
+      "topicId": "kanji-starter",
+      "path": "practice/kanji-01-numbers.json"
+    },
+    {
+      "id": "practice-grammar-02-kore-no",
+      "kind": "practice",
+      "topicId": "beginner-grammar",
+      "path": "practice/grammar-02-kore-no.json"
+    },
+    {
       "id": "practice-vocabulary-daily-reading",
       "kind": "practice",
       "topicId": "foundational-vocabulary",
       "path": "practice/vocabulary-daily-reading.json"
     },
     {
-      "id": "practice-vocabulary-workplace-reading",
+      "id": "practice-grammar-03-masu",
       "kind": "practice",
-      "topicId": "foundational-vocabulary",
-      "path": "practice/vocabulary-workplace-reading.json"
+      "topicId": "beginner-grammar",
+      "path": "practice/grammar-03-masu.json"
+    },
+    {
+      "id": "practice-kanji-02-money",
+      "kind": "practice",
+      "topicId": "kanji-starter",
+      "path": "practice/kanji-02-money.json"
+    },
+    {
+      "id": "practice-grammar-04-particles",
+      "kind": "practice",
+      "topicId": "beginner-grammar",
+      "path": "practice/grammar-04-particles.json"
     },
     {
       "id": "practice-foundation-numbers-time-reading",
@@ -482,10 +522,22 @@
       "path": "practice/foundation-numbers-time-reading.json"
     },
     {
+      "id": "practice-kanji-03-days-time",
+      "kind": "practice",
+      "topicId": "kanji-starter",
+      "path": "practice/kanji-03-days-time.json"
+    },
+    {
       "id": "practice-foundation-grammar-particles-choice",
       "kind": "practice",
       "topicId": "foundational-vocabulary",
       "path": "practice/foundation-grammar-particles-choice.json"
+    },
+    {
+      "id": "practice-grammar-05-questions",
+      "kind": "practice",
+      "topicId": "beginner-grammar",
+      "path": "practice/grammar-05-questions.json"
     },
     {
       "id": "practice-foundation-japan-survival-reading",
@@ -494,10 +546,76 @@
       "path": "practice/foundation-japan-survival-reading.json"
     },
     {
+      "id": "practice-grammar-06-adjectives",
+      "kind": "practice",
+      "topicId": "beginner-grammar",
+      "path": "practice/grammar-06-adjectives.json"
+    },
+    {
+      "id": "practice-kanji-04-people-work",
+      "kind": "practice",
+      "topicId": "kanji-starter",
+      "path": "practice/kanji-04-people-work.json"
+    },
+    {
+      "id": "practice-grammar-07-arimasu-imasu",
+      "kind": "practice",
+      "topicId": "beginner-grammar",
+      "path": "practice/grammar-07-arimasu-imasu.json"
+    },
+    {
+      "id": "practice-kanji-05-station-signs",
+      "kind": "practice",
+      "topicId": "kanji-starter",
+      "path": "practice/kanji-05-station-signs.json"
+    },
+    {
+      "id": "practice-grammar-08-want-invite",
+      "kind": "practice",
+      "topicId": "beginner-grammar",
+      "path": "practice/grammar-08-want-invite.json"
+    },
+    {
+      "id": "practice-vocabulary-workplace-reading",
+      "kind": "practice",
+      "topicId": "foundational-vocabulary",
+      "path": "practice/vocabulary-workplace-reading.json"
+    },
+    {
+      "id": "practice-grammar-09-te-form",
+      "kind": "practice",
+      "topicId": "beginner-grammar",
+      "path": "practice/grammar-09-te-form.json"
+    },
+    {
+      "id": "practice-grammar-10-requests",
+      "kind": "practice",
+      "topicId": "beginner-grammar",
+      "path": "practice/grammar-10-requests.json"
+    },
+    {
       "id": "practice-foundation-engineering-actions-reading",
       "kind": "practice",
       "topicId": "foundational-vocabulary",
       "path": "practice/foundation-engineering-actions-reading.json"
+    },
+    {
+      "id": "practice-grammar-11-te-imasu",
+      "kind": "practice",
+      "topicId": "beginner-grammar",
+      "path": "practice/grammar-11-te-imasu.json"
+    },
+    {
+      "id": "practice-kanji-06-engineering",
+      "kind": "practice",
+      "topicId": "kanji-starter",
+      "path": "practice/kanji-06-engineering.json"
+    },
+    {
+      "id": "practice-grammar-12-reasons-but",
+      "kind": "practice",
+      "topicId": "beginner-grammar",
+      "path": "practice/grammar-12-reasons-but.json"
     },
     {
       "id": "lesson-requirements-clarification",

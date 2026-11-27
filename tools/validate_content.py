@@ -74,14 +74,16 @@ CATALOG = spec({'formatVersion': ('version',), 'contentVersion': INTEGER,
 BASE = {'formatVersion': ('version',), 'contentVersion': INTEGER, 'id': IDENT,
         'topicId': IDENT, 'title': TEXT, 'review': REVIEW, 'exercises': [object]}
 COMMON = {'phrases': [PHRASE], 'reviewItems': [ITEM]}
-PRACTICE = spec({**BASE, 'description': TEXT}, COMMON)
+NOTE = spec({'id': IDENT, 'explanation': TEXT, 'examples': [JP]})
+# Practice sets may open with optional "learn first" notes (same shape as lesson grammar notes).
+PRACTICE = spec({**BASE, 'description': TEXT}, {**COMMON, 'grammarNotes': [NOTE]})
 LESSON = spec({**BASE, **COMMON, 'situation': TEXT, 'communicationGoal': TEXT,
                'difficulty': ('beginner', 'intermediate', 'advanced'), 'durationMinutes': INTEGER,
                'prerequisiteLessonIds': [IDENT],
                'dialogue': spec({'speakers': [spec({'id': IDENT, 'name': TEXT, 'role': TEXT})],
                                  'turns': [spec({'id': IDENT, 'speakerId': IDENT, 'text': JP},
                                                 {'audioId': ('nullable', IDENT)})]}),
-               'grammarNotes': [spec({'id': IDENT, 'explanation': TEXT, 'examples': [JP]})],
+               'grammarNotes': [NOTE],
                'rolePlay': spec({'task': TEXT, 'criteria': [TEXT]},
                                 {'hints': [TEXT], 'examples': [JP]})},
               {'conversationGraph': ('nullable', spec({'entryNodeId': IDENT,
@@ -201,6 +203,11 @@ def local(document, location):
         if kind == 'production' and (not ex['criteria'] or not ex['exampleResponses']):
             fail(loc, 'production needs criteria and example responses')
     distinct(document['exercises'], f'{location}.exercises')
+    if 'dialogue' not in document and 'grammarNotes' in document:
+        for i, note in enumerate(document['grammarNotes']):
+            if not note['examples']:
+                fail(f'{location}.grammarNotes[{i}].examples', 'must not be empty')
+        distinct(document['grammarNotes'], f'{location}.grammarNotes')
     if 'dialogue' in document:
         if not document['rolePlay']['criteria']:
             fail(f'{location}.rolePlay.criteria', 'must not be empty')

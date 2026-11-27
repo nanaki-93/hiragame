@@ -34,6 +34,7 @@ import com.github.nanaki_93.components.widgets.AuthoredFeedbackContent
 import com.github.nanaki_93.components.widgets.JapaneseAnswerInput
 import com.github.nanaki_93.components.widgets.JapaneseResponseArea
 import com.github.nanaki_93.components.widgets.JapaneseSubmissionGuard
+import com.github.nanaki_93.components.widgets.LearnFirstNotes
 import com.github.nanaki_93.components.widgets.LocalKanaInputHint
 import com.github.nanaki_93.practice.kanaInputHintFor
 import com.github.nanaki_93.components.widgets.JapanesePassage
@@ -223,6 +224,9 @@ fun HomePage() {
                     // synchronously, so a second click from this render is stale and cannot advance.
                     val send: (PracticeCommand) -> Unit = coordinator::dispatch
                     SessionCounts(session)
+                    current.content.practiceSets[session.setId]?.let { set ->
+                        LearnFirstNotes(set, studyAids, open = (session.view as? SessionView.Prompt)?.index == 0)
+                    }
                     when (val view = session.view) {
                         is SessionView.Prompt -> PracticePrompt(session, view, studyAids, send) { answer ->
                             send(PracticeCommand.Submit(session.id, session.revision, answer))

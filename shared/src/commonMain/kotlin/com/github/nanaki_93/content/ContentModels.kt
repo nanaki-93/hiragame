@@ -367,6 +367,8 @@ data class PracticeSet(
     @SerialName("reviewItems") val reviewItems: List<ReviewItem> = emptyList(),
     @SerialName("review") val review: ReviewMetadata,
     @SerialName("exercises") val exercises: List<Exercise>,
+    /** Optional "learn first" notes shown before and during the run; never graded. */
+    @SerialName("grammarNotes") val grammarNotes: List<GrammarNote> = emptyList(),
 ) {
     init {
         requireVersion(formatVersion, contentVersion)
@@ -374,6 +376,7 @@ data class PracticeSet(
         requireId(topicId)
         requireText(title, "practice title")
         requireText(description, "practice description")
+        requireUniqueIds(grammarNotes.map { it.id }, "practice grammar notes")
         requireUniqueIds(phrases.map { it.id }, "practice phrases")
         requireUniqueIds(exercises.map { it.id }, "practice exercises")
         requireUniqueIds(reviewItems.map { it.id }, "practice review items")

@@ -1,0 +1,479 @@
+{
+  "formatVersion": 1,
+  "contentVersion": 13,
+  "id": "practice-kanji-04-people-work",
+  "topicId": "kanji-starter",
+  "title": "Kanji 4 · People, languages and work",
+  "description": "Read the words for people, nationality, company, job, name and languages that appear in every introduction.",
+  "review": {
+    "status": "reviewed",
+    "reviewerType": "agent",
+    "reviewDate": "2026-11-27",
+    "reviewNote": "beginner-course.md",
+    "provenance": "Independently authored beginner (JLPT N5-range) explanations, examples, prompts, options and feedback; basic Japanese grammar patterns, kanji readings and word meanings are linguistic facts.",
+    "rights": "publishable",
+    "rightsBasis": "Original agent-written prompts, examples, translations and explanations; no copied text, audio or third-party assets."
+  },
+  "reviewItems": [
+    {
+      "id": "review-k04-hito",
+      "targetKind": "exercise",
+      "targetId": "exercise-k04-hito",
+      "skill": "Read 人 (person)",
+      "direction": "kanji-to-reading"
+    },
+    {
+      "id": "review-k04-nihonjin",
+      "targetKind": "exercise",
+      "targetId": "exercise-k04-nihonjin",
+      "skill": "Read 日本人 (Japanese person)",
+      "direction": "kanji-to-reading"
+    },
+    {
+      "id": "review-k04-kaisha",
+      "targetKind": "exercise",
+      "targetId": "exercise-k04-kaisha",
+      "skill": "Read 会社 (company)",
+      "direction": "kanji-to-reading"
+    },
+    {
+      "id": "review-k04-shain",
+      "targetKind": "exercise",
+      "targetId": "exercise-k04-shain",
+      "skill": "Read 社員 (employee, company staff)",
+      "direction": "kanji-to-reading"
+    },
+    {
+      "id": "review-k04-shigoto",
+      "targetKind": "exercise",
+      "targetId": "exercise-k04-shigoto",
+      "skill": "Read 仕事 (job, work)",
+      "direction": "kanji-to-reading"
+    },
+    {
+      "id": "review-k04-namae",
+      "targetKind": "exercise",
+      "targetId": "exercise-k04-namae",
+      "skill": "Read 名前 (name)",
+      "direction": "kanji-to-reading"
+    },
+    {
+      "id": "review-k04-sensei",
+      "targetKind": "exercise",
+      "targetId": "exercise-k04-sensei",
+      "skill": "Read 先生 (teacher; doctor)",
+      "direction": "kanji-to-reading"
+    },
+    {
+      "id": "review-k04-tomodachi",
+      "targetKind": "exercise",
+      "targetId": "exercise-k04-tomodachi",
+      "skill": "Read 友達 (friend)",
+      "direction": "kanji-to-reading"
+    },
+    {
+      "id": "review-k04-nihongo",
+      "targetKind": "exercise",
+      "targetId": "exercise-k04-nihongo",
+      "skill": "Read 日本語 (Japanese (language))",
+      "direction": "kanji-to-reading"
+    },
+    {
+      "id": "review-k04-eigo",
+      "targetKind": "exercise",
+      "targetId": "exercise-k04-eigo",
+      "skill": "Read 英語 (English (language))",
+      "direction": "kanji-to-reading"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "exercise-k04-hito",
+      "type": "reading",
+      "prompt": "Read the word and type it in hiragana.",
+      "stimulus": {
+        "surface": "人",
+        "reading": "ひと",
+        "translation": "person",
+        "segments": [
+          {
+            "surface": "人",
+            "reading": "ひと"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "ひと",
+            "reading": "ひと",
+            "translation": "person",
+            "romaji": "hito"
+          }
+        }
+      ],
+      "explanation": "人 alone is ひと."
+    },
+    {
+      "id": "exercise-k04-nihonjin",
+      "type": "reading",
+      "prompt": "Read the word and type it in hiragana.",
+      "stimulus": {
+        "surface": "日本人",
+        "reading": "にほんじん",
+        "translation": "Japanese person",
+        "segments": [
+          {
+            "surface": "日本人",
+            "reading": "にほんじん"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "にほんじん",
+            "reading": "にほんじん",
+            "translation": "Japanese person",
+            "romaji": "nihonjin"
+          }
+        }
+      ],
+      "explanation": "Nationality: 人 is read じん."
+    },
+    {
+      "id": "exercise-k04-kaisha",
+      "type": "reading",
+      "prompt": "Read the word and type it in hiragana.",
+      "stimulus": {
+        "surface": "会社",
+        "reading": "かいしゃ",
+        "translation": "company",
+        "segments": [
+          {
+            "surface": "会社",
+            "reading": "かいしゃ"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "かいしゃ",
+            "reading": "かいしゃ",
+            "translation": "company",
+            "romaji": "kaisha"
+          }
+        }
+      ],
+      "explanation": "会社 = かいしゃ, company."
+    },
+    {
+      "id": "exercise-k04-shain",
+      "type": "reading",
+      "prompt": "Read the word and type it in hiragana.",
+      "stimulus": {
+        "surface": "社員",
+        "reading": "しゃいん",
+        "translation": "employee, company staff",
+        "segments": [
+          {
+            "surface": "社員",
+            "reading": "しゃいん"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "しゃいん",
+            "reading": "しゃいん",
+            "translation": "employee, company staff",
+            "romaji": "shain"
+          }
+        }
+      ],
+      "explanation": "社員 = しゃいん; 正社員 (せいしゃいん) is a full-time employee."
+    },
+    {
+      "id": "exercise-k04-shigoto",
+      "type": "reading",
+      "prompt": "Read the word and type it in hiragana.",
+      "stimulus": {
+        "surface": "仕事",
+        "reading": "しごと",
+        "translation": "job, work",
+        "segments": [
+          {
+            "surface": "仕事",
+            "reading": "しごと"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "しごと",
+            "reading": "しごと",
+            "translation": "job, work",
+            "romaji": "shigoto"
+          }
+        }
+      ],
+      "explanation": "仕事 = しごと."
+    },
+    {
+      "id": "exercise-k04-namae",
+      "type": "reading",
+      "prompt": "Read the word and type it in hiragana.",
+      "stimulus": {
+        "surface": "名前",
+        "reading": "なまえ",
+        "translation": "name",
+        "segments": [
+          {
+            "surface": "名前",
+            "reading": "なまえ"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "なまえ",
+            "reading": "なまえ",
+            "translation": "name",
+            "romaji": "namae"
+          }
+        }
+      ],
+      "explanation": "名前 = なまえ; forms say お名前 (おなまえ)."
+    },
+    {
+      "id": "exercise-k04-sensei",
+      "type": "reading",
+      "prompt": "Read the word and type it in hiragana.",
+      "stimulus": {
+        "surface": "先生",
+        "reading": "せんせい",
+        "translation": "teacher; doctor",
+        "segments": [
+          {
+            "surface": "先生",
+            "reading": "せんせい"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "せんせい",
+            "reading": "せんせい",
+            "translation": "teacher; doctor",
+            "romaji": "sensei"
+          }
+        }
+      ],
+      "explanation": "先生 = せんせい, used for teachers and doctors."
+    },
+    {
+      "id": "exercise-k04-tomodachi",
+      "type": "reading",
+      "prompt": "Read the word and type it in hiragana.",
+      "stimulus": {
+        "surface": "友達",
+        "reading": "ともだち",
+        "translation": "friend",
+        "segments": [
+          {
+            "surface": "友達",
+            "reading": "ともだち"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "ともだち",
+            "reading": "ともだち",
+            "translation": "friend",
+            "romaji": "tomodachi"
+          }
+        }
+      ],
+      "explanation": "友達 = ともだち."
+    },
+    {
+      "id": "exercise-k04-nihongo",
+      "type": "reading",
+      "prompt": "Read the word and type it in hiragana.",
+      "stimulus": {
+        "surface": "日本語",
+        "reading": "にほんご",
+        "translation": "Japanese (language)",
+        "segments": [
+          {
+            "surface": "日本語",
+            "reading": "にほんご"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "にほんご",
+            "reading": "にほんご",
+            "translation": "Japanese (language)",
+            "romaji": "nihongo"
+          }
+        }
+      ],
+      "explanation": "Languages end in 語 (ご)."
+    },
+    {
+      "id": "exercise-k04-eigo",
+      "type": "reading",
+      "prompt": "Read the word and type it in hiragana.",
+      "stimulus": {
+        "surface": "英語",
+        "reading": "えいご",
+        "translation": "English (language)",
+        "segments": [
+          {
+            "surface": "英語",
+            "reading": "えいご"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "えいご",
+            "reading": "えいご",
+            "translation": "English (language)",
+            "romaji": "eigo"
+          }
+        }
+      ],
+      "explanation": "英語 = えいご."
+    }
+  ],
+  "grammarNotes": [
+    {
+      "id": "note-k04-person",
+      "explanation": "人 (person) has three common readings.\nひと on its own · じん for nationality (日本人 にほんじん, Japanese person) · にん when counting (三人 さんにん, three people). Languages end in 語 (ご): 日本語 Japanese, 英語 English.",
+      "examples": [
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "translation": "person",
+          "segments": [
+            {
+              "surface": "人",
+              "reading": "ひと"
+            }
+          ],
+          "romaji": "hito"
+        },
+        {
+          "surface": "日本人",
+          "reading": "にほんじん",
+          "translation": "Japanese person",
+          "segments": [
+            {
+              "surface": "日本人",
+              "reading": "にほんじん"
+            }
+          ],
+          "romaji": "nihonjin"
+        },
+        {
+          "surface": "三人",
+          "reading": "さんにん",
+          "translation": "three people",
+          "segments": [
+            {
+              "surface": "三人",
+              "reading": "さんにん"
+            }
+          ],
+          "romaji": "sannin"
+        },
+        {
+          "surface": "日本語",
+          "reading": "にほんご",
+          "translation": "Japanese language",
+          "segments": [
+            {
+              "surface": "日本語",
+              "reading": "にほんご"
+            }
+          ],
+          "romaji": "nihongo"
+        }
+      ]
+    },
+    {
+      "id": "note-k04-work",
+      "explanation": "Work words.\n会社 (かいしゃ) company and 社員 (しゃいん) employee share 社 (company). 仕事 (しごと) is job or work; 名前 (なまえ) is name.",
+      "examples": [
+        {
+          "surface": "会社",
+          "reading": "かいしゃ",
+          "translation": "company",
+          "segments": [
+            {
+              "surface": "会社",
+              "reading": "かいしゃ"
+            }
+          ],
+          "romaji": "kaisha"
+        },
+        {
+          "surface": "社員",
+          "reading": "しゃいん",
+          "translation": "employee",
+          "segments": [
+            {
+              "surface": "社員",
+              "reading": "しゃいん"
+            }
+          ],
+          "romaji": "shain"
+        },
+        {
+          "surface": "仕事",
+          "reading": "しごと",
+          "translation": "job, work",
+          "segments": [
+            {
+              "surface": "仕事",
+              "reading": "しごと"
+            }
+          ],
+          "romaji": "shigoto"
+        }
+      ]
+    }
+  ]
+}

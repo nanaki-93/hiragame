@@ -1,0 +1,424 @@
+{
+  "formatVersion": 1,
+  "contentVersion": 13,
+  "id": "practice-grammar-04-particles",
+  "topicId": "beginner-grammar",
+  "title": "Grammar 4 · Where, when and how: に・で・へ・と・を",
+  "description": "Mark destinations and times (に), places of action and means (で), direction (へ), company (と) and objects (を).",
+  "review": {
+    "status": "reviewed",
+    "reviewerType": "agent",
+    "reviewDate": "2026-11-27",
+    "reviewNote": "beginner-course.md",
+    "provenance": "Independently authored beginner (JLPT N5-range) explanations, examples, prompts, options and feedback; basic Japanese grammar patterns, kanji readings and word meanings are linguistic facts.",
+    "rights": "publishable",
+    "rightsBasis": "Original agent-written prompts, examples, translations and explanations; no copied text, audio or third-party assets."
+  },
+  "reviewItems": [
+    {
+      "id": "review-g04-de-place",
+      "targetKind": "exercise",
+      "targetId": "exercise-g04-de-place",
+      "skill": "で for the place of an action",
+      "direction": "situation-to-form"
+    },
+    {
+      "id": "review-g04-ni-destination",
+      "targetKind": "exercise",
+      "targetId": "exercise-g04-ni-destination",
+      "skill": "に for a destination",
+      "direction": "situation-to-form"
+    },
+    {
+      "id": "review-g04-de-means",
+      "targetKind": "exercise",
+      "targetId": "exercise-g04-de-means",
+      "skill": "で for the means",
+      "direction": "situation-to-form"
+    },
+    {
+      "id": "review-g04-ni-time",
+      "targetKind": "exercise",
+      "targetId": "exercise-g04-ni-time",
+      "skill": "に after a clock time",
+      "direction": "cue-to-fill"
+    },
+    {
+      "id": "review-g04-no-ni",
+      "targetKind": "exercise",
+      "targetId": "exercise-g04-no-ni",
+      "skill": "No particle after あした",
+      "direction": "situation-to-form"
+    },
+    {
+      "id": "review-g04-to",
+      "targetKind": "exercise",
+      "targetId": "exercise-g04-to",
+      "skill": "と for together with",
+      "direction": "cue-to-fill"
+    },
+    {
+      "id": "review-g04-he-sound",
+      "targetKind": "exercise",
+      "targetId": "exercise-g04-he-sound",
+      "skill": "Direction へ is pronounced e",
+      "direction": "particle-to-sound"
+    },
+    {
+      "id": "review-g04-wo",
+      "targetKind": "exercise",
+      "targetId": "exercise-g04-wo",
+      "skill": "を for the object",
+      "direction": "cue-to-fill"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "exercise-g04-de-place",
+      "type": "choice",
+      "prompt": "Say where you work: \"かいしゃ＿はたらきます。\"",
+      "options": [
+        {
+          "id": "option-g04-de-place-a",
+          "text": {
+            "surface": "で",
+            "reading": "で",
+            "translation": "place of action / means",
+            "romaji": "de"
+          }
+        },
+        {
+          "id": "option-g04-de-place-b",
+          "text": {
+            "surface": "に",
+            "reading": "に",
+            "translation": "destination / time",
+            "romaji": "ni"
+          }
+        },
+        {
+          "id": "option-g04-de-place-c",
+          "text": {
+            "surface": "を",
+            "reading": "を",
+            "translation": "object",
+            "romaji": "o"
+          }
+        }
+      ],
+      "correctOptionId": "option-g04-de-place-a",
+      "explanation": "Working is an action happening at a place, so the place takes で."
+    },
+    {
+      "id": "exercise-g04-ni-destination",
+      "type": "choice",
+      "prompt": "Say where you are going: \"かいしゃ＿いきます。\"",
+      "options": [
+        {
+          "id": "option-g04-ni-destination-c",
+          "text": {
+            "surface": "を",
+            "reading": "を",
+            "translation": "object",
+            "romaji": "o"
+          }
+        },
+        {
+          "id": "option-g04-ni-destination-a",
+          "text": {
+            "surface": "に",
+            "reading": "に",
+            "translation": "destination / time",
+            "romaji": "ni"
+          }
+        },
+        {
+          "id": "option-g04-ni-destination-b",
+          "text": {
+            "surface": "で",
+            "reading": "で",
+            "translation": "place of action / means",
+            "romaji": "de"
+          }
+        }
+      ],
+      "correctOptionId": "option-g04-ni-destination-a",
+      "explanation": "With いきます / きます / かえります, the destination takes に (or へ)."
+    },
+    {
+      "id": "exercise-g04-de-means",
+      "type": "choice",
+      "prompt": "Say how you go: \"でんしゃ＿いきます。\" (by train)",
+      "options": [
+        {
+          "id": "option-g04-de-means-b",
+          "text": {
+            "surface": "に",
+            "reading": "に",
+            "translation": "destination / time",
+            "romaji": "ni"
+          }
+        },
+        {
+          "id": "option-g04-de-means-c",
+          "text": {
+            "surface": "と",
+            "reading": "と",
+            "translation": "together with",
+            "romaji": "to"
+          }
+        },
+        {
+          "id": "option-g04-de-means-a",
+          "text": {
+            "surface": "で",
+            "reading": "で",
+            "translation": "means",
+            "romaji": "de"
+          }
+        }
+      ],
+      "correctOptionId": "option-g04-de-means-a",
+      "explanation": "The means of transport takes で: でんしゃでいきます."
+    },
+    {
+      "id": "exercise-g04-ni-time",
+      "type": "completion",
+      "prompt": "Give the start time: \"It starts at nine.\"",
+      "template": "くじ{blank}はじまります。",
+      "acceptedAnswers": [
+        {
+          "surface": "に",
+          "reading": "に",
+          "translation": "at (a point in time)",
+          "romaji": "ni"
+        }
+      ],
+      "expectedCompletedExample": {
+        "surface": "くじにはじまります。",
+        "reading": "くじにはじまります。",
+        "translation": "It starts at nine.",
+        "romaji": "kuji ni hajimarimasu."
+      },
+      "explanation": "A clock time takes に: くじにはじまります."
+    },
+    {
+      "id": "exercise-g04-no-ni",
+      "type": "choice",
+      "prompt": "Which sentence is correct for \"I will study tomorrow.\"?",
+      "options": [
+        {
+          "id": "option-g04-no-ni-c",
+          "text": {
+            "surface": "あしたでべんきょうします。",
+            "reading": "あしたでべんきょうします。",
+            "translation": "(wrong: で after あした)",
+            "romaji": "ashitade benkyou shimasu."
+          }
+        },
+        {
+          "id": "option-g04-no-ni-a",
+          "text": {
+            "surface": "あしたべんきょうします。",
+            "reading": "あしたべんきょうします。",
+            "translation": "I will study tomorrow.",
+            "romaji": "ashita benkyou shimasu."
+          }
+        },
+        {
+          "id": "option-g04-no-ni-b",
+          "text": {
+            "surface": "あしたにべんきょうします。",
+            "reading": "あしたにべんきょうします。",
+            "translation": "(wrong: に after あした)",
+            "romaji": "ashitani benkyou shimasu."
+          }
+        }
+      ],
+      "correctOptionId": "option-g04-no-ni-a",
+      "explanation": "Relative time words like あした, きょう and まいにち take no particle."
+    },
+    {
+      "id": "exercise-g04-to",
+      "type": "completion",
+      "prompt": "Say you eat lunch with a colleague (どうりょう = colleague).",
+      "template": "どうりょう{blank}ひるごはんをたべます。",
+      "acceptedAnswers": [
+        {
+          "surface": "と",
+          "reading": "と",
+          "translation": "together with",
+          "romaji": "to"
+        }
+      ],
+      "expectedCompletedExample": {
+        "surface": "どうりょうとひるごはんをたべます。",
+        "reading": "どうりょうとひるごはんをたべます。",
+        "translation": "I eat lunch with a colleague.",
+        "romaji": "douryou to hirugohan o tabemasu."
+      },
+      "explanation": "と means \"together with\": どうりょうとたべます."
+    },
+    {
+      "id": "exercise-g04-he-sound",
+      "type": "choice",
+      "prompt": "In \"にほんへいきます。\", how is へ pronounced?",
+      "options": [
+        {
+          "id": "option-g04-he-sound-a",
+          "label": "\"e\""
+        },
+        {
+          "id": "option-g04-he-sound-b",
+          "label": "\"he\""
+        },
+        {
+          "id": "option-g04-he-sound-c",
+          "label": "\"wa\""
+        }
+      ],
+      "correctOptionId": "option-g04-he-sound-a",
+      "explanation": "As the direction particle, へ is said \"e\", just as topic は is said \"wa\"."
+    },
+    {
+      "id": "exercise-g04-wo",
+      "type": "completion",
+      "prompt": "Mark the object: \"I read email.\"",
+      "template": "メール{blank}よみます。",
+      "acceptedAnswers": [
+        {
+          "surface": "を",
+          "reading": "を",
+          "translation": "object particle (said \"o\")",
+          "romaji": "o"
+        }
+      ],
+      "expectedCompletedExample": {
+        "surface": "メールをよみます。",
+        "reading": "めーるをよみます。",
+        "translation": "I read email.",
+        "romaji": "meeru o yomimasu."
+      },
+      "explanation": "を marks the thing the action is done to. It is said \"o\"."
+    }
+  ],
+  "grammarNotes": [
+    {
+      "id": "note-g04-particles",
+      "explanation": "A particle comes right after the word it marks.\nを: the object (コーヒーをのみます) · に: a point in time or a destination (くじにいきます, かいしゃにいきます) · へ: direction, said \"e\" (にほんへいきます) · で: where an action happens, or the means (かいしゃではたらきます, でんしゃでいきます) · と: together with (ともだちとたべます).",
+      "examples": [
+        {
+          "surface": "九時に会社にいきます。",
+          "reading": "くじにかいしゃにいきます。",
+          "translation": "I go to the office at nine.",
+          "segments": [
+            {
+              "surface": "九時",
+              "reading": "くじ"
+            },
+            {
+              "surface": "に"
+            },
+            {
+              "surface": "会社",
+              "reading": "かいしゃ"
+            },
+            {
+              "surface": "にいきます。"
+            }
+          ],
+          "romaji": "kuji ni kaisha ni ikimasu."
+        },
+        {
+          "surface": "電車でいきます。",
+          "reading": "でんしゃでいきます。",
+          "translation": "I go by train.",
+          "segments": [
+            {
+              "surface": "電車",
+              "reading": "でんしゃ"
+            },
+            {
+              "surface": "でいきます。"
+            }
+          ],
+          "romaji": "densha de ikimasu."
+        },
+        {
+          "surface": "会社ではたらきます。",
+          "reading": "かいしゃではたらきます。",
+          "translation": "I work at the office.",
+          "segments": [
+            {
+              "surface": "会社",
+              "reading": "かいしゃ"
+            },
+            {
+              "surface": "ではたらきます。"
+            }
+          ],
+          "romaji": "kaisha de hatarakimasu."
+        },
+        {
+          "surface": "友達とひるごはんをたべます。",
+          "reading": "ともだちとひるごはんをたべます。",
+          "translation": "I eat lunch with a friend.",
+          "segments": [
+            {
+              "surface": "友達",
+              "reading": "ともだち"
+            },
+            {
+              "surface": "とひるごはんをたべます。"
+            }
+          ],
+          "romaji": "tomodachi to hirugohan o tabemasu."
+        }
+      ]
+    },
+    {
+      "id": "note-g04-time",
+      "explanation": "Time words with and without に.\nClock times and days take に: さんじに (at three), げつようびに (on Monday). Relative words take no に: きょう (today), あした (tomorrow), まいにち (every day), いま (now).",
+      "examples": [
+        {
+          "surface": "三時におわります。",
+          "reading": "さんじにおわります。",
+          "translation": "It ends at three.",
+          "segments": [
+            {
+              "surface": "三時",
+              "reading": "さんじ"
+            },
+            {
+              "surface": "におわります。"
+            }
+          ],
+          "romaji": "sanji ni owarimasu."
+        },
+        {
+          "surface": "明日東京へいきます。",
+          "reading": "あしたとうきょうえいきます。",
+          "translation": "Tomorrow I will go to Tokyo.",
+          "segments": [
+            {
+              "surface": "明日",
+              "reading": "あした"
+            },
+            {
+              "surface": "東京",
+              "reading": "とうきょう"
+            },
+            {
+              "surface": "へ",
+              "reading": "え"
+            },
+            {
+              "surface": "いきます。"
+            }
+          ],
+          "romaji": "ashita toukyou e ikimasu."
+        }
+      ]
+    }
+  ]
+}

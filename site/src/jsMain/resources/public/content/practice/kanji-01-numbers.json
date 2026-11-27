@@ -1,0 +1,578 @@
+{
+  "formatVersion": 1,
+  "contentVersion": 13,
+  "id": "practice-kanji-01-numbers",
+  "topicId": "kanji-starter",
+  "title": "Kanji 1 · Numbers 一 to 十",
+  "description": "Read the ten number kanji, including the two readings of 四, 七 and 九.",
+  "review": {
+    "status": "reviewed",
+    "reviewerType": "agent",
+    "reviewDate": "2026-11-27",
+    "reviewNote": "beginner-course.md",
+    "provenance": "Independently authored beginner (JLPT N5-range) explanations, examples, prompts, options and feedback; basic Japanese grammar patterns, kanji readings and word meanings are linguistic facts.",
+    "rights": "publishable",
+    "rightsBasis": "Original agent-written prompts, examples, translations and explanations; no copied text, audio or third-party assets."
+  },
+  "reviewItems": [
+    {
+      "id": "review-k01-ichi",
+      "targetKind": "exercise",
+      "targetId": "exercise-k01-ichi",
+      "skill": "Read 一 (one)",
+      "direction": "kanji-to-reading"
+    },
+    {
+      "id": "review-k01-ni",
+      "targetKind": "exercise",
+      "targetId": "exercise-k01-ni",
+      "skill": "Read 二 (two)",
+      "direction": "kanji-to-reading"
+    },
+    {
+      "id": "review-k01-san",
+      "targetKind": "exercise",
+      "targetId": "exercise-k01-san",
+      "skill": "Read 三 (three)",
+      "direction": "kanji-to-reading"
+    },
+    {
+      "id": "review-k01-yon",
+      "targetKind": "exercise",
+      "targetId": "exercise-k01-yon",
+      "skill": "Read 四 (four)",
+      "direction": "kanji-to-reading"
+    },
+    {
+      "id": "review-k01-go",
+      "targetKind": "exercise",
+      "targetId": "exercise-k01-go",
+      "skill": "Read 五 (five)",
+      "direction": "kanji-to-reading"
+    },
+    {
+      "id": "review-k01-roku",
+      "targetKind": "exercise",
+      "targetId": "exercise-k01-roku",
+      "skill": "Read 六 (six)",
+      "direction": "kanji-to-reading"
+    },
+    {
+      "id": "review-k01-nana",
+      "targetKind": "exercise",
+      "targetId": "exercise-k01-nana",
+      "skill": "Read 七 (seven)",
+      "direction": "kanji-to-reading"
+    },
+    {
+      "id": "review-k01-hachi",
+      "targetKind": "exercise",
+      "targetId": "exercise-k01-hachi",
+      "skill": "Read 八 (eight)",
+      "direction": "kanji-to-reading"
+    },
+    {
+      "id": "review-k01-kyuu",
+      "targetKind": "exercise",
+      "targetId": "exercise-k01-kyuu",
+      "skill": "Read 九 (nine)",
+      "direction": "kanji-to-reading"
+    },
+    {
+      "id": "review-k01-juu",
+      "targetKind": "exercise",
+      "targetId": "exercise-k01-juu",
+      "skill": "Read 十 (ten)",
+      "direction": "kanji-to-reading"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "exercise-k01-ichi",
+      "type": "reading",
+      "prompt": "Read the number and type it in hiragana.",
+      "stimulus": {
+        "surface": "一",
+        "reading": "いち",
+        "translation": "one",
+        "segments": [
+          {
+            "surface": "一",
+            "reading": "いち"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "いち",
+            "reading": "いち",
+            "translation": "one",
+            "romaji": "ichi"
+          }
+        }
+      ],
+      "explanation": "一 = one: いち."
+    },
+    {
+      "id": "exercise-k01-ni",
+      "type": "reading",
+      "prompt": "Read the number and type it in hiragana.",
+      "stimulus": {
+        "surface": "二",
+        "reading": "に",
+        "translation": "two",
+        "segments": [
+          {
+            "surface": "二",
+            "reading": "に"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "に",
+            "reading": "に",
+            "translation": "two",
+            "romaji": "ni"
+          }
+        }
+      ],
+      "explanation": "二 = two: に."
+    },
+    {
+      "id": "exercise-k01-san",
+      "type": "reading",
+      "prompt": "Read the number and type it in hiragana.",
+      "stimulus": {
+        "surface": "三",
+        "reading": "さん",
+        "translation": "three",
+        "segments": [
+          {
+            "surface": "三",
+            "reading": "さん"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "さん",
+            "reading": "さん",
+            "translation": "three",
+            "romaji": "san"
+          }
+        }
+      ],
+      "explanation": "三 = three: さん."
+    },
+    {
+      "id": "exercise-k01-yon",
+      "type": "reading",
+      "prompt": "Read the number and type it in hiragana.",
+      "stimulus": {
+        "surface": "四",
+        "reading": "よん",
+        "translation": "four",
+        "segments": [
+          {
+            "surface": "四",
+            "reading": "よん"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "よん",
+            "reading": "よん",
+            "translation": "four",
+            "romaji": "yon"
+          }
+        },
+        {
+          "type": "kana",
+          "text": {
+            "surface": "し",
+            "reading": "し",
+            "translation": "four",
+            "romaji": "shi"
+          }
+        }
+      ],
+      "explanation": "四 = four: よん (よん or し; よん is the safer everyday choice)."
+    },
+    {
+      "id": "exercise-k01-go",
+      "type": "reading",
+      "prompt": "Read the number and type it in hiragana.",
+      "stimulus": {
+        "surface": "五",
+        "reading": "ご",
+        "translation": "five",
+        "segments": [
+          {
+            "surface": "五",
+            "reading": "ご"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "ご",
+            "reading": "ご",
+            "translation": "five",
+            "romaji": "go"
+          }
+        }
+      ],
+      "explanation": "五 = five: ご."
+    },
+    {
+      "id": "exercise-k01-roku",
+      "type": "reading",
+      "prompt": "Read the number and type it in hiragana.",
+      "stimulus": {
+        "surface": "六",
+        "reading": "ろく",
+        "translation": "six",
+        "segments": [
+          {
+            "surface": "六",
+            "reading": "ろく"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "ろく",
+            "reading": "ろく",
+            "translation": "six",
+            "romaji": "roku"
+          }
+        }
+      ],
+      "explanation": "六 = six: ろく."
+    },
+    {
+      "id": "exercise-k01-nana",
+      "type": "reading",
+      "prompt": "Read the number and type it in hiragana.",
+      "stimulus": {
+        "surface": "七",
+        "reading": "なな",
+        "translation": "seven",
+        "segments": [
+          {
+            "surface": "七",
+            "reading": "なな"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "なな",
+            "reading": "なな",
+            "translation": "seven",
+            "romaji": "nana"
+          }
+        },
+        {
+          "type": "kana",
+          "text": {
+            "surface": "しち",
+            "reading": "しち",
+            "translation": "seven",
+            "romaji": "shichi"
+          }
+        }
+      ],
+      "explanation": "七 = seven: なな (なな or しち; なな is the safer everyday choice)."
+    },
+    {
+      "id": "exercise-k01-hachi",
+      "type": "reading",
+      "prompt": "Read the number and type it in hiragana.",
+      "stimulus": {
+        "surface": "八",
+        "reading": "はち",
+        "translation": "eight",
+        "segments": [
+          {
+            "surface": "八",
+            "reading": "はち"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "はち",
+            "reading": "はち",
+            "translation": "eight",
+            "romaji": "hachi"
+          }
+        }
+      ],
+      "explanation": "八 = eight: はち."
+    },
+    {
+      "id": "exercise-k01-kyuu",
+      "type": "reading",
+      "prompt": "Read the number and type it in hiragana.",
+      "stimulus": {
+        "surface": "九",
+        "reading": "きゅう",
+        "translation": "nine",
+        "segments": [
+          {
+            "surface": "九",
+            "reading": "きゅう"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "きゅう",
+            "reading": "きゅう",
+            "translation": "nine",
+            "romaji": "kyuu"
+          }
+        },
+        {
+          "type": "kana",
+          "text": {
+            "surface": "く",
+            "reading": "く",
+            "translation": "nine",
+            "romaji": "ku"
+          }
+        }
+      ],
+      "explanation": "九 = nine: きゅう (きゅう or く; きゅう is the safer everyday choice)."
+    },
+    {
+      "id": "exercise-k01-juu",
+      "type": "reading",
+      "prompt": "Read the number and type it in hiragana.",
+      "stimulus": {
+        "surface": "十",
+        "reading": "じゅう",
+        "translation": "ten",
+        "segments": [
+          {
+            "surface": "十",
+            "reading": "じゅう"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "じゅう",
+            "reading": "じゅう",
+            "translation": "ten",
+            "romaji": "juu"
+          }
+        }
+      ],
+      "explanation": "十 = ten: じゅう."
+    }
+  ],
+  "grammarNotes": [
+    {
+      "id": "note-k01-one-to-ten",
+      "explanation": "Number kanji 一 to 十.\n一, 二 and 三 are one, two and three strokes. 四 (4), 七 (7) and 九 (9) each have two readings: よん / し, なな / しち, きゅう / く. For counting, prices and phone numbers, use よん, なな and きゅう.",
+      "examples": [
+        {
+          "surface": "一",
+          "reading": "いち",
+          "translation": "one",
+          "segments": [
+            {
+              "surface": "一",
+              "reading": "いち"
+            }
+          ],
+          "romaji": "ichi"
+        },
+        {
+          "surface": "二",
+          "reading": "に",
+          "translation": "two",
+          "segments": [
+            {
+              "surface": "二",
+              "reading": "に"
+            }
+          ],
+          "romaji": "ni"
+        },
+        {
+          "surface": "三",
+          "reading": "さん",
+          "translation": "three",
+          "segments": [
+            {
+              "surface": "三",
+              "reading": "さん"
+            }
+          ],
+          "romaji": "san"
+        },
+        {
+          "surface": "四",
+          "reading": "よん",
+          "translation": "four (also し)",
+          "segments": [
+            {
+              "surface": "四",
+              "reading": "よん"
+            }
+          ],
+          "romaji": "yon"
+        },
+        {
+          "surface": "五",
+          "reading": "ご",
+          "translation": "five",
+          "segments": [
+            {
+              "surface": "五",
+              "reading": "ご"
+            }
+          ],
+          "romaji": "go"
+        },
+        {
+          "surface": "六",
+          "reading": "ろく",
+          "translation": "six",
+          "segments": [
+            {
+              "surface": "六",
+              "reading": "ろく"
+            }
+          ],
+          "romaji": "roku"
+        },
+        {
+          "surface": "七",
+          "reading": "なな",
+          "translation": "seven (also しち)",
+          "segments": [
+            {
+              "surface": "七",
+              "reading": "なな"
+            }
+          ],
+          "romaji": "nana"
+        },
+        {
+          "surface": "八",
+          "reading": "はち",
+          "translation": "eight",
+          "segments": [
+            {
+              "surface": "八",
+              "reading": "はち"
+            }
+          ],
+          "romaji": "hachi"
+        },
+        {
+          "surface": "九",
+          "reading": "きゅう",
+          "translation": "nine (also く)",
+          "segments": [
+            {
+              "surface": "九",
+              "reading": "きゅう"
+            }
+          ],
+          "romaji": "kyuu"
+        },
+        {
+          "surface": "十",
+          "reading": "じゅう",
+          "translation": "ten",
+          "segments": [
+            {
+              "surface": "十",
+              "reading": "じゅう"
+            }
+          ],
+          "romaji": "juu"
+        }
+      ]
+    },
+    {
+      "id": "note-k01-build",
+      "explanation": "Bigger numbers are built like sums.\n十一 = 10 + 1 = じゅういち · 二十 = 2 × 10 = にじゅう · 三十五 = さんじゅうご.",
+      "examples": [
+        {
+          "surface": "十一",
+          "reading": "じゅういち",
+          "translation": "eleven",
+          "segments": [
+            {
+              "surface": "十一",
+              "reading": "じゅういち"
+            }
+          ],
+          "romaji": "juuichi"
+        },
+        {
+          "surface": "二十",
+          "reading": "にじゅう",
+          "translation": "twenty",
+          "segments": [
+            {
+              "surface": "二十",
+              "reading": "にじゅう"
+            }
+          ],
+          "romaji": "nijuu"
+        },
+        {
+          "surface": "三十五",
+          "reading": "さんじゅうご",
+          "translation": "thirty-five",
+          "segments": [
+            {
+              "surface": "三十五",
+              "reading": "さんじゅうご"
+            }
+          ],
+          "romaji": "sanjuugo"
+        }
+      ]
+    }
+  ]
+}

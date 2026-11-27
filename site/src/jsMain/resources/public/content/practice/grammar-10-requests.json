@@ -1,0 +1,391 @@
+{
+  "formatVersion": 1,
+  "contentVersion": 13,
+  "id": "practice-grammar-10-requests",
+  "topicId": "beginner-grammar",
+  "title": "Grammar 10 · Requests and permission: 〜てください, 〜てもいいですか",
+  "description": "Ask people to do things, ask for permission, and ask them not to: the phrases you need on day one in an office.",
+  "review": {
+    "status": "reviewed",
+    "reviewerType": "agent",
+    "reviewDate": "2026-11-27",
+    "reviewNote": "beginner-course.md",
+    "provenance": "Independently authored beginner (JLPT N5-range) explanations, examples, prompts, options and feedback; basic Japanese grammar patterns, kanji readings and word meanings are linguistic facts.",
+    "rights": "publishable",
+    "rightsBasis": "Original agent-written prompts, examples, translations and explanations; no copied text, audio or third-party assets."
+  },
+  "reviewItems": [
+    {
+      "id": "review-g10-slowly",
+      "targetKind": "exercise",
+      "targetId": "exercise-g10-slowly",
+      "skill": "Request with 〜てください",
+      "direction": "situation-to-form"
+    },
+    {
+      "id": "review-g10-kudasai",
+      "targetKind": "exercise",
+      "targetId": "exercise-g10-kudasai",
+      "skill": "Complete 〜てください",
+      "direction": "cue-to-fill"
+    },
+    {
+      "id": "review-g10-sit",
+      "targetKind": "exercise",
+      "targetId": "exercise-g10-sit",
+      "skill": "Ask permission with 〜てもいいですか",
+      "direction": "situation-to-form"
+    },
+    {
+      "id": "review-g10-itte",
+      "targetKind": "exercise",
+      "targetId": "exercise-g10-itte",
+      "skill": "Ask for a repeat with いってください",
+      "direction": "cue-to-fill"
+    },
+    {
+      "id": "review-g10-douzo",
+      "targetKind": "exercise",
+      "targetId": "exercise-g10-douzo",
+      "skill": "Grant permission with どうぞ",
+      "direction": "situation-to-form"
+    },
+    {
+      "id": "review-g10-question",
+      "targetKind": "exercise",
+      "targetId": "exercise-g10-question",
+      "skill": "Complete 〜てもいいですか",
+      "direction": "cue-to-fill"
+    },
+    {
+      "id": "review-g10-share",
+      "targetKind": "exercise",
+      "targetId": "exercise-g10-share",
+      "skill": "Workplace request",
+      "direction": "situation-to-form"
+    },
+    {
+      "id": "review-g10-naide",
+      "targetKind": "exercise",
+      "targetId": "exercise-g10-naide",
+      "skill": "Please don't: 〜ないでください",
+      "direction": "situation-to-form"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "exercise-g10-slowly",
+      "type": "choice",
+      "prompt": "Ask someone to speak slowly.",
+      "options": [
+        {
+          "id": "option-g10-slowly-a",
+          "text": {
+            "surface": "ゆっくりはなしてください。",
+            "reading": "ゆっくりはなしてください。",
+            "translation": "Please speak slowly.",
+            "romaji": "yukkuri hanashite kudasai."
+          }
+        },
+        {
+          "id": "option-g10-slowly-b",
+          "text": {
+            "surface": "ゆっくりはなします。",
+            "reading": "ゆっくりはなします。",
+            "translation": "I will speak slowly.",
+            "romaji": "yukkuri hanashimasu."
+          }
+        },
+        {
+          "id": "option-g10-slowly-c",
+          "text": {
+            "surface": "ゆっくりはなしたいです。",
+            "reading": "ゆっくりはなしたいです。",
+            "translation": "I want to speak slowly.",
+            "romaji": "yukkuri hanashitai desu."
+          }
+        }
+      ],
+      "correctOptionId": "option-g10-slowly-a",
+      "explanation": "て-form + ください makes a request: はなしてください."
+    },
+    {
+      "id": "exercise-g10-kudasai",
+      "type": "completion",
+      "prompt": "Say \"Please wait a moment.\"",
+      "template": "ちょっとまって{blank}。",
+      "acceptedAnswers": [
+        {
+          "surface": "ください",
+          "reading": "ください",
+          "translation": "please (do)",
+          "romaji": "kudasai"
+        }
+      ],
+      "expectedCompletedExample": {
+        "surface": "ちょっとまってください。",
+        "reading": "ちょっとまってください。",
+        "translation": "Please wait a moment.",
+        "romaji": "chotto matte kudasai."
+      },
+      "explanation": "まって (て-form of まちます) + ください."
+    },
+    {
+      "id": "exercise-g10-sit",
+      "type": "choice",
+      "prompt": "Ask \"May I sit here?\"",
+      "options": [
+        {
+          "id": "option-g10-sit-b",
+          "text": {
+            "surface": "ここにすわってください。",
+            "reading": "ここにすわってください。",
+            "translation": "Please sit here.",
+            "romaji": "koko ni suwatte kudasai."
+          }
+        },
+        {
+          "id": "option-g10-sit-c",
+          "text": {
+            "surface": "ここにすわりませんか。",
+            "reading": "ここにすわりませんか。",
+            "translation": "Won't you sit here?",
+            "romaji": "koko ni suwarimasen ka."
+          }
+        },
+        {
+          "id": "option-g10-sit-a",
+          "text": {
+            "surface": "ここにすわってもいいですか。",
+            "reading": "ここにすわってもいいですか。",
+            "translation": "May I sit here?",
+            "romaji": "koko ni suwatte mo ii desu ka."
+          }
+        }
+      ],
+      "correctOptionId": "option-g10-sit-a",
+      "explanation": "〜てもいいですか asks for permission."
+    },
+    {
+      "id": "exercise-g10-itte",
+      "type": "completion",
+      "prompt": "Ask them to say it once more (いいます = say; its て-form is like かいます → かって).",
+      "template": "もういちど{blank}ください。",
+      "acceptedAnswers": [
+        {
+          "surface": "いって",
+          "reading": "いって",
+          "translation": "say (て-form)",
+          "romaji": "itte"
+        }
+      ],
+      "expectedCompletedExample": {
+        "surface": "もういちどいってください。",
+        "reading": "もういちどいってください。",
+        "translation": "Please say it once more.",
+        "romaji": "mou ichido itte kudasai."
+      },
+      "explanation": "いいます → いって: もういちどいってください. The most useful sentence for a beginner!"
+    },
+    {
+      "id": "exercise-g10-douzo",
+      "type": "choice",
+      "prompt": "Someone asks \"しゃしんをとってもいいですか。\" Say yes, go ahead.",
+      "options": [
+        {
+          "id": "option-g10-douzo-c",
+          "text": {
+            "surface": "はい、ください。",
+            "reading": "はい、ください。",
+            "translation": "(wrong: ください asks someone to give you something)",
+            "romaji": "hai, kudasai."
+          }
+        },
+        {
+          "id": "option-g10-douzo-a",
+          "text": {
+            "surface": "はい、どうぞ。",
+            "reading": "はい、どうぞ。",
+            "translation": "Yes, go ahead.",
+            "romaji": "hai, douzo."
+          }
+        },
+        {
+          "id": "option-g10-douzo-b",
+          "text": {
+            "surface": "いいえ、どうぞ。",
+            "reading": "いいえ、どうぞ。",
+            "translation": "(mixed: no + go ahead)",
+            "romaji": "iie, douzo."
+          }
+        }
+      ],
+      "correctOptionId": "option-g10-douzo-a",
+      "explanation": "はい、どうぞ grants permission."
+    },
+    {
+      "id": "exercise-g10-question",
+      "type": "completion",
+      "prompt": "In a meeting, ask \"May I ask a question?\" (しつもんします = ask a question)",
+      "template": "しつもんしても{blank}ですか。",
+      "acceptedAnswers": [
+        {
+          "surface": "いい",
+          "reading": "いい",
+          "translation": "good, all right",
+          "romaji": "ii"
+        }
+      ],
+      "expectedCompletedExample": {
+        "surface": "しつもんしてもいいですか。",
+        "reading": "しつもんしてもいいですか。",
+        "translation": "May I ask a question?",
+        "romaji": "shitsumon shite mo ii desu ka."
+      },
+      "explanation": "〜てもいいですか: しつもんしてもいいですか。"
+    },
+    {
+      "id": "exercise-g10-share",
+      "type": "choice",
+      "prompt": "In an online meeting, ask a colleague to share their screen (きょうゆうします = share).",
+      "options": [
+        {
+          "id": "option-g10-share-a",
+          "text": {
+            "surface": "がめんをきょうゆうしてください。",
+            "reading": "がめんをきょうゆうしてください。",
+            "translation": "Please share your screen.",
+            "romaji": "gamen o kyouyuu shite kudasai."
+          }
+        },
+        {
+          "id": "option-g10-share-b",
+          "text": {
+            "surface": "がめんをきょうゆうしました。",
+            "reading": "がめんをきょうゆうしました。",
+            "translation": "I shared the screen.",
+            "romaji": "gamen o kyouyuu shimashita."
+          }
+        },
+        {
+          "id": "option-g10-share-c",
+          "text": {
+            "surface": "がめんをきょうゆうしたいです。",
+            "reading": "がめんをきょうゆうしたいです。",
+            "translation": "I want to share the screen.",
+            "romaji": "gamen o kyouyuu shitai desu."
+          }
+        }
+      ],
+      "correctOptionId": "option-g10-share-a",
+      "explanation": "A request: きょうゆうしてください. More polite at work: きょうゆうしていただけますか."
+    },
+    {
+      "id": "exercise-g10-naide",
+      "type": "choice",
+      "prompt": "Which ending means \"please don't (do it)\"?",
+      "options": [
+        {
+          "id": "option-g10-naide-c",
+          "text": {
+            "surface": "てもいいですか",
+            "reading": "てもいいですか",
+            "translation": "may I?",
+            "romaji": "te mo ii desu ka"
+          }
+        },
+        {
+          "id": "option-g10-naide-a",
+          "text": {
+            "surface": "ないでください",
+            "reading": "ないでください",
+            "translation": "please don't",
+            "romaji": "naide kudasai"
+          }
+        },
+        {
+          "id": "option-g10-naide-b",
+          "text": {
+            "surface": "てください",
+            "reading": "てください",
+            "translation": "please do",
+            "romaji": "te kudasai"
+          }
+        }
+      ],
+      "correctOptionId": "option-g10-naide-a",
+      "explanation": "ない form + でください: すわないでください = please don't smoke."
+    }
+  ],
+  "grammarNotes": [
+    {
+      "id": "note-g10-kudasai",
+      "explanation": "Ask politely with て-form + ください.\n〜てください = \"please do …\". Put すみません、 in front to soften it. At work, the even softer 〜ていただけますか is common; 〜てください is fine for simple requests.",
+      "examples": [
+        {
+          "surface": "もう一度いってください。",
+          "reading": "もういちどいってください。",
+          "translation": "Please say it once more.",
+          "segments": [
+            {
+              "surface": "もう"
+            },
+            {
+              "surface": "一度",
+              "reading": "いちど"
+            },
+            {
+              "surface": "いってください。"
+            }
+          ],
+          "romaji": "mou ichido itte kudasai."
+        },
+        {
+          "surface": "ゆっくりはなしてください。",
+          "reading": "ゆっくりはなしてください。",
+          "translation": "Please speak slowly.",
+          "romaji": "yukkuri hanashite kudasai."
+        },
+        {
+          "surface": "ちょっとまってください。",
+          "reading": "ちょっとまってください。",
+          "translation": "Please wait a moment.",
+          "romaji": "chotto matte kudasai."
+        }
+      ]
+    },
+    {
+      "id": "note-g10-permission",
+      "explanation": "Ask permission with て-form + もいいですか.\n〜てもいいですか = \"may I …?\". Yes: はい、どうぞ (go ahead). A polite no: すみません、ちょっと… \"Please don't …\" uses the ない form + でください: ここでたばこをすわないでください (please don't smoke here).",
+      "examples": [
+        {
+          "surface": "写真をとってもいいですか。",
+          "reading": "しゃしんをとってもいいですか。",
+          "translation": "May I take a photo?",
+          "segments": [
+            {
+              "surface": "写真",
+              "reading": "しゃしん"
+            },
+            {
+              "surface": "をとってもいいですか。"
+            }
+          ],
+          "romaji": "shashin o totte mo ii desu ka."
+        },
+        {
+          "surface": "ここにすわってもいいですか。",
+          "reading": "ここにすわってもいいですか。",
+          "translation": "May I sit here?",
+          "romaji": "koko ni suwatte mo ii desu ka."
+        },
+        {
+          "surface": "はい、どうぞ。",
+          "reading": "はい、どうぞ。",
+          "translation": "Yes, go ahead.",
+          "romaji": "hai, douzo."
+        }
+      ]
+    }
+  ]
+}

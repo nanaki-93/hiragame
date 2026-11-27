@@ -1,0 +1,399 @@
+{
+  "formatVersion": 1,
+  "contentVersion": 13,
+  "id": "practice-grammar-12-reasons-but",
+  "topicId": "beginner-grammar",
+  "title": "Grammar 12 · Because and but: から, が・けど, and linking with て",
+  "description": "Give reasons with から, soften requests with が / けど, and chain steps with the て-form: enough to explain a delay to your team.",
+  "review": {
+    "status": "reviewed",
+    "reviewerType": "agent",
+    "reviewDate": "2026-11-27",
+    "reviewNote": "beginner-course.md",
+    "provenance": "Independently authored beginner (JLPT N5-range) explanations, examples, prompts, options and feedback; basic Japanese grammar patterns, kanji readings and word meanings are linguistic facts.",
+    "rights": "publishable",
+    "rightsBasis": "Original agent-written prompts, examples, translations and explanations; no copied text, audio or third-party assets."
+  },
+  "reviewItems": [
+    {
+      "id": "review-g12-kara",
+      "targetKind": "exercise",
+      "targetId": "exercise-g12-kara",
+      "skill": "Reason with から",
+      "direction": "situation-to-form"
+    },
+    {
+      "id": "review-g12-sumimasen-ga",
+      "targetKind": "exercise",
+      "targetId": "exercise-g12-sumimasen-ga",
+      "skill": "Open a request with すみませんが",
+      "direction": "situation-to-form"
+    },
+    {
+      "id": "review-g12-kedo",
+      "targetKind": "exercise",
+      "targetId": "exercise-g12-kedo",
+      "skill": "Contrast with けど / が",
+      "direction": "cue-to-fill"
+    },
+    {
+      "id": "review-g12-why-late",
+      "targetKind": "exercise",
+      "targetId": "exercise-g12-why-late",
+      "skill": "Answer why with から",
+      "direction": "situation-to-form"
+    },
+    {
+      "id": "review-g12-link",
+      "targetKind": "exercise",
+      "targetId": "exercise-g12-link",
+      "skill": "Link actions with the て-form",
+      "direction": "cue-to-fill"
+    },
+    {
+      "id": "review-g12-doushite",
+      "targetKind": "exercise",
+      "targetId": "exercise-g12-doushite",
+      "skill": "どうして means why",
+      "direction": "word-to-meaning"
+    },
+    {
+      "id": "review-g12-taxi",
+      "targetKind": "exercise",
+      "targetId": "exercise-g12-taxi",
+      "skill": "Reason から result",
+      "direction": "situation-to-form"
+    },
+    {
+      "id": "review-g12-delay",
+      "targetKind": "exercise",
+      "targetId": "exercise-g12-delay",
+      "skill": "Explain a delay: reason, status, finish time",
+      "direction": "task-to-speech"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "exercise-g12-kara",
+      "type": "choice",
+      "prompt": "Say \"There is a bug, so we won't release yet.\": \"バグがあります＿、まだリリースしません。\"",
+      "options": [
+        {
+          "id": "option-g12-kara-a",
+          "text": {
+            "surface": "から",
+            "reading": "から",
+            "translation": "so, because",
+            "romaji": "kara"
+          }
+        },
+        {
+          "id": "option-g12-kara-b",
+          "text": {
+            "surface": "けど",
+            "reading": "けど",
+            "translation": "but",
+            "romaji": "kedo"
+          }
+        },
+        {
+          "id": "option-g12-kara-c",
+          "text": {
+            "surface": "と",
+            "reading": "と",
+            "translation": "and, with",
+            "romaji": "to"
+          }
+        }
+      ],
+      "correctOptionId": "option-g12-kara-a",
+      "explanation": "The first part is the reason, so から."
+    },
+    {
+      "id": "exercise-g12-sumimasen-ga",
+      "type": "choice",
+      "prompt": "Start a request politely: \"Sorry to bother you, but do you have a moment?\"",
+      "options": [
+        {
+          "id": "option-g12-sumimasen-ga-c",
+          "text": {
+            "surface": "ありがとう、ちょっといいですか。",
+            "reading": "ありがとう、ちょっといいですか。",
+            "translation": "(thanks first: does not fit)",
+            "romaji": "arigatou, chotto ii desu ka."
+          }
+        },
+        {
+          "id": "option-g12-sumimasen-ga-a",
+          "text": {
+            "surface": "すみませんが、ちょっといいですか。",
+            "reading": "すみませんが、ちょっといいですか。",
+            "translation": "Sorry to bother you, but do you have a moment?",
+            "romaji": "sumimasen ga, chotto ii desu ka."
+          }
+        },
+        {
+          "id": "option-g12-sumimasen-ga-b",
+          "text": {
+            "surface": "すみませんから、ちょっといいですか。",
+            "reading": "すみませんから、ちょっといいですか。",
+            "translation": "(wrong: から gives a reason)",
+            "romaji": "sumimasen kara, chotto ii desu ka."
+          }
+        }
+      ],
+      "correctOptionId": "option-g12-sumimasen-ga-a",
+      "explanation": "すみませんが、… softens what follows; it opens most workplace requests."
+    },
+    {
+      "id": "exercise-g12-kedo",
+      "type": "completion",
+      "prompt": "Say \"Japanese is difficult, but interesting.\"",
+      "template": "にほんごはむずかしいです{blank}、おもしろいです。",
+      "acceptedAnswers": [
+        {
+          "surface": "けど",
+          "reading": "けど",
+          "translation": "but (spoken)",
+          "romaji": "kedo"
+        },
+        {
+          "surface": "が",
+          "reading": "が",
+          "translation": "but (a little more formal)",
+          "romaji": "ga"
+        }
+      ],
+      "expectedCompletedExample": {
+        "surface": "にほんごはむずかしいですけど、おもしろいです。",
+        "reading": "にほんごわむずかしいですけど、おもしろいです。",
+        "translation": "Japanese is difficult, but interesting.",
+        "segments": [
+          {
+            "surface": "にほんご"
+          },
+          {
+            "surface": "は",
+            "reading": "わ"
+          },
+          {
+            "surface": "むずかしいですけど、おもしろいです。"
+          }
+        ],
+        "romaji": "nihongo wa muzukashii desu kedo, omoshiroi desu."
+      },
+      "explanation": "けど and が both mean \"but\" here; が is a little more formal."
+    },
+    {
+      "id": "exercise-g12-why-late",
+      "type": "choice",
+      "prompt": "Your manager asks \"どうしておくれましたか。\" (Why were you late?) Choose the answer with a reason.",
+      "options": [
+        {
+          "id": "option-g12-why-late-a",
+          "text": {
+            "surface": "でんしゃがおくれましたから。",
+            "reading": "でんしゃがおくれましたから。",
+            "translation": "Because the train was late.",
+            "romaji": "densha ga okuremashita kara."
+          }
+        },
+        {
+          "id": "option-g12-why-late-b",
+          "text": {
+            "surface": "でんしゃがおくれましたけど。",
+            "reading": "でんしゃがおくれましたけど。",
+            "translation": "The train was late, but…",
+            "romaji": "densha ga okuremashita kedo."
+          }
+        },
+        {
+          "id": "option-g12-why-late-c",
+          "text": {
+            "surface": "でんしゃでおくれますか。",
+            "reading": "でんしゃでおくれますか。",
+            "translation": "Will you be late by train?",
+            "romaji": "densha de okuremasu ka."
+          }
+        }
+      ],
+      "correctOptionId": "option-g12-why-late-a",
+      "explanation": "〜から at the end gives the reason: でんしゃがおくれましたから。 (〜からです is also common.)"
+    },
+    {
+      "id": "exercise-g12-link",
+      "type": "completion",
+      "prompt": "Link the steps with the て-form: \"I write the code, then run the tests.\" (かきます = write)",
+      "template": "コードを{blank}、テストをします。",
+      "acceptedAnswers": [
+        {
+          "surface": "かいて",
+          "reading": "かいて",
+          "translation": "write (て-form)",
+          "romaji": "kaite"
+        }
+      ],
+      "expectedCompletedExample": {
+        "surface": "コードをかいて、テストをします。",
+        "reading": "こーどをかいて、てすとをします。",
+        "translation": "I write the code, then run the tests.",
+        "romaji": "koodo o kaite, tesuto o shimasu."
+      },
+      "explanation": "かきます → かいて links the first step to the next."
+    },
+    {
+      "id": "exercise-g12-doushite",
+      "type": "choice",
+      "prompt": "What does どうしてですか mean?",
+      "options": [
+        {
+          "id": "option-g12-doushite-b",
+          "label": "How much?"
+        },
+        {
+          "id": "option-g12-doushite-c",
+          "label": "Where?"
+        },
+        {
+          "id": "option-g12-doushite-a",
+          "label": "Why?"
+        }
+      ],
+      "correctOptionId": "option-g12-doushite-a",
+      "explanation": "どうして = why. Answer with 〜からです."
+    },
+    {
+      "id": "exercise-g12-taxi",
+      "type": "choice",
+      "prompt": "Which sentence means \"It is raining, so I will go by taxi.\"?",
+      "options": [
+        {
+          "id": "option-g12-taxi-a",
+          "text": {
+            "surface": "あめですから、タクシーでいきます。",
+            "reading": "あめですから、たくしーでいきます。",
+            "translation": "It is raining, so I will go by taxi.",
+            "romaji": "ame desu kara, takushii de ikimasu."
+          }
+        },
+        {
+          "id": "option-g12-taxi-b",
+          "text": {
+            "surface": "タクシーですから、あめでいきます。",
+            "reading": "たくしーですから、あめでいきます。",
+            "translation": "(reason and result swapped)",
+            "romaji": "takushii desu kara, ame de ikimasu."
+          }
+        },
+        {
+          "id": "option-g12-taxi-c",
+          "text": {
+            "surface": "あめですけど、タクシーでいきます。",
+            "reading": "あめですけど、たくしーでいきます。",
+            "translation": "It is raining, but I will go by taxi.",
+            "romaji": "ame desu kedo, takushii de ikimasu."
+          }
+        }
+      ],
+      "correctOptionId": "option-g12-taxi-a",
+      "explanation": "Reason first + から, then the result."
+    },
+    {
+      "id": "exercise-g12-delay",
+      "type": "production",
+      "prompt": "Tell your team in two or three sentences that a task is late: give the reason, say that it is not finished yet, and say when you will finish.",
+      "exampleResponses": [
+        {
+          "surface": "すみません。バグがありますから、まだおわっていません。あしたのごごにおわります。",
+          "reading": "すみません。ばぐがありますから、まだおわっていません。あしたのごごにおわります。",
+          "translation": "Sorry. There is a bug, so it is not finished yet. I will finish tomorrow afternoon.",
+          "romaji": "sumimasen. bagu ga arimasu kara, mada owatte imasen. ashita no gogo ni owarimasu."
+        }
+      ],
+      "criteria": [
+        "I apologised briefly (すみません).",
+        "I gave a reason with から.",
+        "I said it is not done yet with まだ〜ていません.",
+        "I said when I will finish, with a time + に."
+      ]
+    }
+  ],
+  "grammarNotes": [
+    {
+      "id": "note-g12-kara",
+      "explanation": "Give a reason with から (\"so\", \"because\").\n[reason] から、[result]: じかんがありませんから、あしたします (I don't have time, so I will do it tomorrow). To answer どうしてですか (why?), end with 〜からです.",
+      "examples": [
+        {
+          "surface": "雨ですから、タクシーでいきます。",
+          "reading": "あめですから、たくしーでいきます。",
+          "translation": "It is raining, so I will go by taxi.",
+          "segments": [
+            {
+              "surface": "雨",
+              "reading": "あめ"
+            },
+            {
+              "surface": "ですから、タクシーでいきます。"
+            }
+          ],
+          "romaji": "ame desu kara, takushii de ikimasu."
+        },
+        {
+          "surface": "バグがありますから、まだリリースしません。",
+          "reading": "ばぐがありますから、まだりりーすしません。",
+          "translation": "There is a bug, so we won't release yet.",
+          "romaji": "bagu ga arimasu kara, mada ririisu shimasen."
+        }
+      ]
+    },
+    {
+      "id": "note-g12-ga-kedo-te",
+      "explanation": "Contrast with が or けど, and link steps with て.\n〜ですが / 〜ですけど = \"…, but\". すみませんが、ちょっといいですか (Sorry, but do you have a moment?) is the classic way to start a request. The て-form joins actions in order: コードをかいて、テストをして、PRをだします.",
+      "examples": [
+        {
+          "surface": "すみませんが、ちょっといいですか。",
+          "reading": "すみませんが、ちょっといいですか。",
+          "translation": "Sorry to bother you, but do you have a moment?",
+          "romaji": "sumimasen ga, chotto ii desu ka."
+        },
+        {
+          "surface": "日本語はむずかしいですけど、おもしろいです。",
+          "reading": "にほんごわむずかしいですけど、おもしろいです。",
+          "translation": "Japanese is difficult, but interesting.",
+          "segments": [
+            {
+              "surface": "日本語",
+              "reading": "にほんご"
+            },
+            {
+              "surface": "は",
+              "reading": "わ"
+            },
+            {
+              "surface": "むずかしいですけど、おもしろいです。"
+            }
+          ],
+          "romaji": "nihongo wa muzukashii desu kedo, omoshiroi desu."
+        },
+        {
+          "surface": "コードをかいて、テストをして、PRをだします。",
+          "reading": "こーどをかいて、てすとをして、ぴーあーるをだします。",
+          "translation": "I write the code, test it, and open a PR.",
+          "segments": [
+            {
+              "surface": "コードをかいて、テストをして、"
+            },
+            {
+              "surface": "PR",
+              "reading": "ぴーあーる"
+            },
+            {
+              "surface": "をだします。"
+            }
+          ],
+          "romaji": "koodo o kaite, tesuto o shite, piiaaru o dashimasu."
+        }
+      ]
+    }
+  ]
+}

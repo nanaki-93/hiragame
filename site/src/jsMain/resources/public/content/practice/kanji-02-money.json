@@ -1,0 +1,467 @@
+{
+  "formatVersion": 1,
+  "contentVersion": 13,
+  "id": "practice-kanji-02-money",
+  "topicId": "kanji-starter",
+  "title": "Kanji 2 · Hundreds, thousands and yen",
+  "description": "Read prices: 百, 千, 万 and 円, with the sound changes in 三百, 三千 and friends.",
+  "review": {
+    "status": "reviewed",
+    "reviewerType": "agent",
+    "reviewDate": "2026-11-27",
+    "reviewNote": "beginner-course.md",
+    "provenance": "Independently authored beginner (JLPT N5-range) explanations, examples, prompts, options and feedback; basic Japanese grammar patterns, kanji readings and word meanings are linguistic facts.",
+    "rights": "publishable",
+    "rightsBasis": "Original agent-written prompts, examples, translations and explanations; no copied text, audio or third-party assets."
+  },
+  "reviewItems": [
+    {
+      "id": "review-k02-hyaku",
+      "targetKind": "exercise",
+      "targetId": "exercise-k02-hyaku",
+      "skill": "Read 百 (hundred)",
+      "direction": "kanji-to-reading"
+    },
+    {
+      "id": "review-k02-sen",
+      "targetKind": "exercise",
+      "targetId": "exercise-k02-sen",
+      "skill": "Read 千 (thousand)",
+      "direction": "kanji-to-reading"
+    },
+    {
+      "id": "review-k02-man",
+      "targetKind": "exercise",
+      "targetId": "exercise-k02-man",
+      "skill": "Read 万 (ten thousand)",
+      "direction": "kanji-to-reading"
+    },
+    {
+      "id": "review-k02-en",
+      "targetKind": "exercise",
+      "targetId": "exercise-k02-en",
+      "skill": "Read 円 (yen)",
+      "direction": "kanji-to-reading"
+    },
+    {
+      "id": "review-k02-hyakuen",
+      "targetKind": "exercise",
+      "targetId": "exercise-k02-hyakuen",
+      "skill": "Read 百円 (100 yen)",
+      "direction": "kanji-to-reading"
+    },
+    {
+      "id": "review-k02-gohyakuen",
+      "targetKind": "exercise",
+      "targetId": "exercise-k02-gohyakuen",
+      "skill": "Read 五百円 (500 yen)",
+      "direction": "kanji-to-reading"
+    },
+    {
+      "id": "review-k02-sanbyakuen",
+      "targetKind": "exercise",
+      "targetId": "exercise-k02-sanbyakuen",
+      "skill": "Read 三百円 (300 yen)",
+      "direction": "kanji-to-reading"
+    },
+    {
+      "id": "review-k02-senen",
+      "targetKind": "exercise",
+      "targetId": "exercise-k02-senen",
+      "skill": "Read 千円 (1,000 yen)",
+      "direction": "kanji-to-reading"
+    },
+    {
+      "id": "review-k02-sanzenen",
+      "targetKind": "exercise",
+      "targetId": "exercise-k02-sanzenen",
+      "skill": "Read 三千円 (3,000 yen)",
+      "direction": "kanji-to-reading"
+    },
+    {
+      "id": "review-k02-ichimanen",
+      "targetKind": "exercise",
+      "targetId": "exercise-k02-ichimanen",
+      "skill": "Read 一万円 (10,000 yen)",
+      "direction": "kanji-to-reading"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "exercise-k02-hyaku",
+      "type": "reading",
+      "prompt": "Read the price or number and type it in hiragana.",
+      "stimulus": {
+        "surface": "百",
+        "reading": "ひゃく",
+        "translation": "hundred",
+        "segments": [
+          {
+            "surface": "百",
+            "reading": "ひゃく"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "ひゃく",
+            "reading": "ひゃく",
+            "translation": "hundred",
+            "romaji": "hyaku"
+          }
+        }
+      ],
+      "explanation": "百 = ひゃく."
+    },
+    {
+      "id": "exercise-k02-sen",
+      "type": "reading",
+      "prompt": "Read the price or number and type it in hiragana.",
+      "stimulus": {
+        "surface": "千",
+        "reading": "せん",
+        "translation": "thousand",
+        "segments": [
+          {
+            "surface": "千",
+            "reading": "せん"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "せん",
+            "reading": "せん",
+            "translation": "thousand",
+            "romaji": "sen"
+          }
+        }
+      ],
+      "explanation": "千 = せん."
+    },
+    {
+      "id": "exercise-k02-man",
+      "type": "reading",
+      "prompt": "Read the price or number and type it in hiragana.",
+      "stimulus": {
+        "surface": "万",
+        "reading": "まん",
+        "translation": "ten thousand",
+        "segments": [
+          {
+            "surface": "万",
+            "reading": "まん"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "まん",
+            "reading": "まん",
+            "translation": "ten thousand",
+            "romaji": "man"
+          }
+        }
+      ],
+      "explanation": "万 = まん, the unit Japanese counts big numbers in."
+    },
+    {
+      "id": "exercise-k02-en",
+      "type": "reading",
+      "prompt": "Read the price or number and type it in hiragana.",
+      "stimulus": {
+        "surface": "円",
+        "reading": "えん",
+        "translation": "yen",
+        "segments": [
+          {
+            "surface": "円",
+            "reading": "えん"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "えん",
+            "reading": "えん",
+            "translation": "yen",
+            "romaji": "en"
+          }
+        }
+      ],
+      "explanation": "円 = えん, the currency."
+    },
+    {
+      "id": "exercise-k02-hyakuen",
+      "type": "reading",
+      "prompt": "Read the price or number and type it in hiragana.",
+      "stimulus": {
+        "surface": "百円",
+        "reading": "ひゃくえん",
+        "translation": "100 yen",
+        "segments": [
+          {
+            "surface": "百円",
+            "reading": "ひゃくえん"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "ひゃくえん",
+            "reading": "ひゃくえん",
+            "translation": "100 yen",
+            "romaji": "hyakuen"
+          }
+        }
+      ],
+      "explanation": "百円 = ひゃくえん: no いち in front of 百."
+    },
+    {
+      "id": "exercise-k02-gohyakuen",
+      "type": "reading",
+      "prompt": "Read the price or number and type it in hiragana.",
+      "stimulus": {
+        "surface": "五百円",
+        "reading": "ごひゃくえん",
+        "translation": "500 yen",
+        "segments": [
+          {
+            "surface": "五百円",
+            "reading": "ごひゃくえん"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "ごひゃくえん",
+            "reading": "ごひゃくえん",
+            "translation": "500 yen",
+            "romaji": "gohyakuen"
+          }
+        }
+      ],
+      "explanation": "五百円 = ごひゃくえん: 五 + 百 with no sound change."
+    },
+    {
+      "id": "exercise-k02-sanbyakuen",
+      "type": "reading",
+      "prompt": "Read the price or number and type it in hiragana.",
+      "stimulus": {
+        "surface": "三百円",
+        "reading": "さんびゃくえん",
+        "translation": "300 yen",
+        "segments": [
+          {
+            "surface": "三百円",
+            "reading": "さんびゃくえん"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "さんびゃくえん",
+            "reading": "さんびゃくえん",
+            "translation": "300 yen",
+            "romaji": "sanbyakuen"
+          }
+        }
+      ],
+      "explanation": "三百 changes to さんびゃく."
+    },
+    {
+      "id": "exercise-k02-senen",
+      "type": "reading",
+      "prompt": "Read the price or number and type it in hiragana.",
+      "stimulus": {
+        "surface": "千円",
+        "reading": "せんえん",
+        "translation": "1,000 yen",
+        "segments": [
+          {
+            "surface": "千円",
+            "reading": "せんえん"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "せんえん",
+            "reading": "せんえん",
+            "translation": "1,000 yen",
+            "romaji": "sen'en"
+          }
+        }
+      ],
+      "explanation": "千円 = せんえん: no いち in front of 千."
+    },
+    {
+      "id": "exercise-k02-sanzenen",
+      "type": "reading",
+      "prompt": "Read the price or number and type it in hiragana.",
+      "stimulus": {
+        "surface": "三千円",
+        "reading": "さんぜんえん",
+        "translation": "3,000 yen",
+        "segments": [
+          {
+            "surface": "三千円",
+            "reading": "さんぜんえん"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "さんぜんえん",
+            "reading": "さんぜんえん",
+            "translation": "3,000 yen",
+            "romaji": "sanzen'en"
+          }
+        }
+      ],
+      "explanation": "三千 changes to さんぜん."
+    },
+    {
+      "id": "exercise-k02-ichimanen",
+      "type": "reading",
+      "prompt": "Read the price or number and type it in hiragana.",
+      "stimulus": {
+        "surface": "一万円",
+        "reading": "いちまんえん",
+        "translation": "10,000 yen",
+        "segments": [
+          {
+            "surface": "一万円",
+            "reading": "いちまんえん"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "いちまんえん",
+            "reading": "いちまんえん",
+            "translation": "10,000 yen",
+            "romaji": "ichiman'en"
+          }
+        }
+      ],
+      "explanation": "一万円 = いちまんえん: 万 always takes a number, here いち."
+    }
+  ],
+  "grammarNotes": [
+    {
+      "id": "note-k02-units",
+      "explanation": "百 hundred · 千 thousand · 万 ten thousand · 円 yen.\nJapanese groups big numbers by 万 (10,000): 一万円 = 10,000 yen, 十万円 = 100,000 yen. 百 and 千 need no 一 in front: 百円 is 100 yen, 千円 is 1,000 yen.",
+      "examples": [
+        {
+          "surface": "百円",
+          "reading": "ひゃくえん",
+          "translation": "100 yen",
+          "segments": [
+            {
+              "surface": "百円",
+              "reading": "ひゃくえん"
+            }
+          ],
+          "romaji": "hyakuen"
+        },
+        {
+          "surface": "千円",
+          "reading": "せんえん",
+          "translation": "1,000 yen",
+          "segments": [
+            {
+              "surface": "千円",
+              "reading": "せんえん"
+            }
+          ],
+          "romaji": "sen'en"
+        },
+        {
+          "surface": "一万円",
+          "reading": "いちまんえん",
+          "translation": "10,000 yen",
+          "segments": [
+            {
+              "surface": "一万円",
+              "reading": "いちまんえん"
+            }
+          ],
+          "romaji": "ichiman'en"
+        }
+      ]
+    },
+    {
+      "id": "note-k02-sound-changes",
+      "explanation": "Some sounds change when numbers join.\n三百 さんびゃく · 六百 ろっぴゃく · 八百 はっぴゃく · 三千 さんぜん · 八千 はっせん. Everything else is regular: 五百 ごひゃく, 二千 にせん.",
+      "examples": [
+        {
+          "surface": "三百",
+          "reading": "さんびゃく",
+          "translation": "300",
+          "segments": [
+            {
+              "surface": "三百",
+              "reading": "さんびゃく"
+            }
+          ],
+          "romaji": "sanbyaku"
+        },
+        {
+          "surface": "六百",
+          "reading": "ろっぴゃく",
+          "translation": "600",
+          "segments": [
+            {
+              "surface": "六百",
+              "reading": "ろっぴゃく"
+            }
+          ],
+          "romaji": "roppyaku"
+        },
+        {
+          "surface": "八千",
+          "reading": "はっせん",
+          "translation": "8,000",
+          "segments": [
+            {
+              "surface": "八千",
+              "reading": "はっせん"
+            }
+          ],
+          "romaji": "hassen"
+        }
+      ]
+    }
+  ]
+}

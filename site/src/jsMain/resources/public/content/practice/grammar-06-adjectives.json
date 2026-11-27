@@ -1,0 +1,430 @@
+{
+  "formatVersion": 1,
+  "contentVersion": 13,
+  "id": "practice-grammar-06-adjectives",
+  "topicId": "beginner-grammar",
+  "title": "Grammar 6 · Adjectives: い and な",
+  "description": "Describe things with い-adjectives (たかい, いそがしい) and な-adjectives (べんり, しずか), before nouns and in the negative.",
+  "review": {
+    "status": "reviewed",
+    "reviewerType": "agent",
+    "reviewDate": "2026-11-27",
+    "reviewNote": "beginner-course.md",
+    "provenance": "Independently authored beginner (JLPT N5-range) explanations, examples, prompts, options and feedback; basic Japanese grammar patterns, kanji readings and word meanings are linguistic facts.",
+    "rights": "publishable",
+    "rightsBasis": "Original agent-written prompts, examples, translations and explanations; no copied text, audio or third-party assets."
+  },
+  "reviewItems": [
+    {
+      "id": "review-g06-na-noun",
+      "targetKind": "exercise",
+      "targetId": "exercise-g06-na-noun",
+      "skill": "な before a noun",
+      "direction": "situation-to-form"
+    },
+    {
+      "id": "review-g06-kunai",
+      "targetKind": "exercise",
+      "targetId": "exercise-g06-kunai",
+      "skill": "い-adjective negative 〜くない",
+      "direction": "cue-to-fill"
+    },
+    {
+      "id": "review-g06-na-negative",
+      "targetKind": "exercise",
+      "targetId": "exercise-g06-na-negative",
+      "skill": "な-adjective negative じゃない",
+      "direction": "situation-to-form"
+    },
+    {
+      "id": "review-g06-yokunai",
+      "targetKind": "exercise",
+      "targetId": "exercise-g06-yokunai",
+      "skill": "いい → よくない",
+      "direction": "situation-to-form"
+    },
+    {
+      "id": "review-g06-which-i",
+      "targetKind": "exercise",
+      "targetId": "exercise-g06-which-i",
+      "skill": "Spot an い-adjective",
+      "direction": "situation-to-form"
+    },
+    {
+      "id": "review-g06-busy",
+      "targetKind": "exercise",
+      "targetId": "exercise-g06-busy",
+      "skill": "い-adjective + です",
+      "direction": "cue-to-fill"
+    },
+    {
+      "id": "review-g06-muzukashii",
+      "targetKind": "exercise",
+      "targetId": "exercise-g06-muzukashii",
+      "skill": "むずかしい means difficult",
+      "direction": "word-to-meaning"
+    },
+    {
+      "id": "review-g06-na",
+      "targetKind": "exercise",
+      "targetId": "exercise-g06-na",
+      "skill": "な-adjective + な + noun",
+      "direction": "cue-to-fill"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "exercise-g06-na-noun",
+      "type": "choice",
+      "prompt": "Which is correct for \"a convenient app\" (べんり is a な-adjective)?",
+      "options": [
+        {
+          "id": "option-g06-na-noun-a",
+          "text": {
+            "surface": "べんりなアプリ",
+            "reading": "べんりなあぷり",
+            "translation": "a convenient app",
+            "romaji": "benri na apuri"
+          }
+        },
+        {
+          "id": "option-g06-na-noun-b",
+          "text": {
+            "surface": "べんりアプリ",
+            "reading": "べんりあぷり",
+            "translation": "(wrong: な missing)",
+            "romaji": "benri apuri"
+          }
+        },
+        {
+          "id": "option-g06-na-noun-c",
+          "text": {
+            "surface": "べんりいアプリ",
+            "reading": "べんりいあぷり",
+            "translation": "(wrong: not an い-adjective)",
+            "romaji": "benrii apuri"
+          }
+        }
+      ],
+      "correctOptionId": "option-g06-na-noun-a",
+      "explanation": "な-adjectives need な before a noun: べんりなアプリ."
+    },
+    {
+      "id": "exercise-g06-kunai",
+      "type": "completion",
+      "prompt": "Say \"It is not expensive.\" (たかい = expensive)",
+      "template": "たか{blank}です。",
+      "acceptedAnswers": [
+        {
+          "surface": "くない",
+          "reading": "くない",
+          "translation": "not (い-adjective negative)",
+          "romaji": "kunai"
+        }
+      ],
+      "expectedCompletedExample": {
+        "surface": "たかくないです。",
+        "reading": "たかくないです。",
+        "translation": "It is not expensive.",
+        "romaji": "takakunai desu."
+      },
+      "explanation": "Drop い and add くない: たかい → たかくないです."
+    },
+    {
+      "id": "exercise-g06-na-negative",
+      "type": "choice",
+      "prompt": "Say \"It is not quiet.\" (しずか is a な-adjective)",
+      "options": [
+        {
+          "id": "option-g06-na-negative-b",
+          "text": {
+            "surface": "しずかくないです。",
+            "reading": "しずかくないです。",
+            "translation": "(wrong: い-adjective ending)",
+            "romaji": "shizukakunai desu."
+          }
+        },
+        {
+          "id": "option-g06-na-negative-c",
+          "text": {
+            "surface": "しずかないです。",
+            "reading": "しずかないです。",
+            "translation": "(wrong form)",
+            "romaji": "shizukanai desu."
+          }
+        },
+        {
+          "id": "option-g06-na-negative-a",
+          "text": {
+            "surface": "しずかじゃないです。",
+            "reading": "しずかじゃないです。",
+            "translation": "It is not quiet.",
+            "romaji": "shizuka janai desu."
+          }
+        }
+      ],
+      "correctOptionId": "option-g06-na-negative-a",
+      "explanation": "な-adjectives take じゃないです: しずかじゃないです."
+    },
+    {
+      "id": "exercise-g06-yokunai",
+      "type": "choice",
+      "prompt": "What is the negative of いい (good)?",
+      "options": [
+        {
+          "id": "option-g06-yokunai-a",
+          "text": {
+            "surface": "よくないです",
+            "reading": "よくないです",
+            "translation": "is not good",
+            "romaji": "yokunai desu"
+          }
+        },
+        {
+          "id": "option-g06-yokunai-b",
+          "text": {
+            "surface": "いくないです",
+            "reading": "いくないです",
+            "translation": "(wrong form)",
+            "romaji": "ikunai desu"
+          }
+        },
+        {
+          "id": "option-g06-yokunai-c",
+          "text": {
+            "surface": "いいじゃないです",
+            "reading": "いいじゃないです",
+            "translation": "(not a negative: casually means \"isn't it fine?\")",
+            "romaji": "ii janai desu"
+          }
+        }
+      ],
+      "correctOptionId": "option-g06-yokunai-a",
+      "explanation": "いい is irregular: its negative is よくないです."
+    },
+    {
+      "id": "exercise-g06-which-i",
+      "type": "choice",
+      "prompt": "Which word is an い-adjective?",
+      "options": [
+        {
+          "id": "option-g06-which-i-c",
+          "text": {
+            "surface": "べんり",
+            "reading": "べんり",
+            "translation": "convenient (a な-adjective)",
+            "romaji": "benri"
+          }
+        },
+        {
+          "id": "option-g06-which-i-a",
+          "text": {
+            "surface": "いそがしい",
+            "reading": "いそがしい",
+            "translation": "busy",
+            "romaji": "isogashii"
+          }
+        },
+        {
+          "id": "option-g06-which-i-b",
+          "text": {
+            "surface": "きれい",
+            "reading": "きれい",
+            "translation": "clean, pretty (a な-adjective)",
+            "romaji": "kirei"
+          }
+        }
+      ],
+      "correctOptionId": "option-g06-which-i-a",
+      "explanation": "いそがしい is an い-adjective. きれい also ends in い, but it is a な-adjective: きれいなへや."
+    },
+    {
+      "id": "exercise-g06-busy",
+      "type": "completion",
+      "prompt": "Tell a colleague \"I am busy today.\" (いそがしい = busy)",
+      "template": "きょうは{blank}です。",
+      "acceptedAnswers": [
+        {
+          "surface": "いそがしい",
+          "reading": "いそがしい",
+          "translation": "busy",
+          "romaji": "isogashii"
+        }
+      ],
+      "expectedCompletedExample": {
+        "surface": "きょうはいそがしいです。",
+        "reading": "きょうわいそがしいです。",
+        "translation": "I am busy today.",
+        "segments": [
+          {
+            "surface": "きょう"
+          },
+          {
+            "surface": "は",
+            "reading": "わ"
+          },
+          {
+            "surface": "いそがしいです。"
+          }
+        ],
+        "romaji": "kyou wa isogashii desu."
+      },
+      "explanation": "An い-adjective goes straight before です: いそがしいです."
+    },
+    {
+      "id": "exercise-g06-muzukashii",
+      "type": "choice",
+      "prompt": "What does むずかしい mean?",
+      "options": [
+        {
+          "id": "option-g06-muzukashii-a",
+          "label": "difficult"
+        },
+        {
+          "id": "option-g06-muzukashii-b",
+          "label": "easy"
+        },
+        {
+          "id": "option-g06-muzukashii-c",
+          "label": "new"
+        }
+      ],
+      "correctOptionId": "option-g06-muzukashii-a",
+      "explanation": "むずかしい = difficult. Easy is かんたん (a な-adjective); new is あたらしい."
+    },
+    {
+      "id": "exercise-g06-na",
+      "type": "completion",
+      "prompt": "Describe \"a quiet room\" (しずか is a な-adjective, へや = room).",
+      "template": "しずか{blank}へや",
+      "acceptedAnswers": [
+        {
+          "surface": "な",
+          "reading": "な",
+          "translation": "links a な-adjective to a noun",
+          "romaji": "na"
+        }
+      ],
+      "expectedCompletedExample": {
+        "surface": "しずかなへや",
+        "reading": "しずかなへや",
+        "translation": "a quiet room",
+        "romaji": "shizuka na heya"
+      },
+      "explanation": "な joins a な-adjective to the noun after it."
+    }
+  ],
+  "grammarNotes": [
+    {
+      "id": "note-g06-two-kinds",
+      "explanation": "There are two kinds of adjectives.\nい-adjectives end in い: たかい (expensive, tall) · やすい (cheap) · あたらしい (new) · ふるい (old) · いそがしい (busy) · むずかしい (difficult) · いい (good).\nな-adjectives take な before a noun: べんりなアプリ (a convenient app) · しずかなへや (a quiet room) · きれい (clean, pretty) · ひま (free, not busy). Careful: きれい ends in い but is a な-adjective.",
+      "examples": [
+        {
+          "surface": "このパソコンはあたらしいです。",
+          "reading": "このぱそこんわあたらしいです。",
+          "translation": "This computer is new.",
+          "segments": [
+            {
+              "surface": "このパソコン"
+            },
+            {
+              "surface": "は",
+              "reading": "わ"
+            },
+            {
+              "surface": "あたらしいです。"
+            }
+          ],
+          "romaji": "kono pasokon wa atarashii desu."
+        },
+        {
+          "surface": "べんりなアプリです。",
+          "reading": "べんりなあぷりです。",
+          "translation": "It is a convenient app.",
+          "romaji": "benri na apuri desu."
+        },
+        {
+          "surface": "今日はいそがしいです。",
+          "reading": "きょうわいそがしいです。",
+          "translation": "I am busy today.",
+          "segments": [
+            {
+              "surface": "今日",
+              "reading": "きょう"
+            },
+            {
+              "surface": "は",
+              "reading": "わ"
+            },
+            {
+              "surface": "いそがしいです。"
+            }
+          ],
+          "romaji": "kyou wa isogashii desu."
+        }
+      ]
+    },
+    {
+      "id": "note-g06-negative",
+      "explanation": "Saying \"not\".\nい-adjectives: drop い and add くないです → たかくないです (not expensive). The exception: いい → よくないです.\nな-adjectives: add じゃないです (or じゃありません) → しずかじゃないです (not quiet).",
+      "examples": [
+        {
+          "surface": "このアプリはたかくないです。",
+          "reading": "このあぷりわたかくないです。",
+          "translation": "This app is not expensive.",
+          "segments": [
+            {
+              "surface": "このアプリ"
+            },
+            {
+              "surface": "は",
+              "reading": "わ"
+            },
+            {
+              "surface": "たかくないです。"
+            }
+          ],
+          "romaji": "kono apuri wa takakunai desu."
+        },
+        {
+          "surface": "今日はひまじゃないです。",
+          "reading": "きょうわひまじゃないです。",
+          "translation": "I am not free today.",
+          "segments": [
+            {
+              "surface": "今日",
+              "reading": "きょう"
+            },
+            {
+              "surface": "は",
+              "reading": "わ"
+            },
+            {
+              "surface": "ひまじゃないです。"
+            }
+          ],
+          "romaji": "kyou wa hima janai desu."
+        },
+        {
+          "surface": "天気はよくないです。",
+          "reading": "てんきわよくないです。",
+          "translation": "The weather is not good.",
+          "segments": [
+            {
+              "surface": "天気",
+              "reading": "てんき"
+            },
+            {
+              "surface": "は",
+              "reading": "わ"
+            },
+            {
+              "surface": "よくないです。"
+            }
+          ],
+          "romaji": "tenki wa yokunai desu."
+        }
+      ]
+    }
+  ]
+}

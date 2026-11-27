@@ -1,0 +1,479 @@
+{
+  "formatVersion": 1,
+  "contentVersion": 13,
+  "id": "practice-grammar-05-questions",
+  "topicId": "beginner-grammar",
+  "title": "Grammar 5 · Question words: なに・どこ・いつ・だれ・いくら",
+  "description": "Ask what, where, when, who, how much and what time, politely, and answer by replacing the question word.",
+  "review": {
+    "status": "reviewed",
+    "reviewerType": "agent",
+    "reviewDate": "2026-11-27",
+    "reviewNote": "beginner-course.md",
+    "provenance": "Independently authored beginner (JLPT N5-range) explanations, examples, prompts, options and feedback; basic Japanese grammar patterns, kanji readings and word meanings are linguistic facts.",
+    "rights": "publishable",
+    "rightsBasis": "Original agent-written prompts, examples, translations and explanations; no copied text, audio or third-party assets."
+  },
+  "reviewItems": [
+    {
+      "id": "review-g05-doko",
+      "targetKind": "exercise",
+      "targetId": "exercise-g05-doko",
+      "skill": "どこ asks where",
+      "direction": "situation-to-form"
+    },
+    {
+      "id": "review-g05-ikura",
+      "targetKind": "exercise",
+      "targetId": "exercise-g05-ikura",
+      "skill": "いくら asks how much",
+      "direction": "situation-to-form"
+    },
+    {
+      "id": "review-g05-nanji",
+      "targetKind": "exercise",
+      "targetId": "exercise-g05-nanji",
+      "skill": "なんじ asks what time",
+      "direction": "situation-to-form"
+    },
+    {
+      "id": "review-g05-dare",
+      "targetKind": "exercise",
+      "targetId": "exercise-g05-dare",
+      "skill": "だれ asks who",
+      "direction": "situation-to-form"
+    },
+    {
+      "id": "review-g05-itsu",
+      "targetKind": "exercise",
+      "targetId": "exercise-g05-itsu",
+      "skill": "いつ asks when",
+      "direction": "cue-to-fill"
+    },
+    {
+      "id": "review-g05-sumimasen",
+      "targetKind": "exercise",
+      "targetId": "exercise-g05-sumimasen",
+      "skill": "Start with すみません",
+      "direction": "situation-to-form"
+    },
+    {
+      "id": "review-g05-answer-time",
+      "targetKind": "exercise",
+      "targetId": "exercise-g05-answer-time",
+      "skill": "Answer なんじ with a time",
+      "direction": "situation-to-form"
+    },
+    {
+      "id": "review-g05-tantou",
+      "targetKind": "exercise",
+      "targetId": "exercise-g05-tantou",
+      "skill": "Ask who with だれ / どなた",
+      "direction": "cue-to-fill"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "exercise-g05-doko",
+      "type": "choice",
+      "prompt": "Ask where the toilet is: \"トイレは＿ですか。\"",
+      "options": [
+        {
+          "id": "option-g05-doko-a",
+          "text": {
+            "surface": "どこ",
+            "reading": "どこ",
+            "translation": "where",
+            "romaji": "doko"
+          }
+        },
+        {
+          "id": "option-g05-doko-b",
+          "text": {
+            "surface": "いつ",
+            "reading": "いつ",
+            "translation": "when",
+            "romaji": "itsu"
+          }
+        },
+        {
+          "id": "option-g05-doko-c",
+          "text": {
+            "surface": "だれ",
+            "reading": "だれ",
+            "translation": "who",
+            "romaji": "dare"
+          }
+        }
+      ],
+      "correctOptionId": "option-g05-doko-a",
+      "explanation": "どこ asks for a place."
+    },
+    {
+      "id": "exercise-g05-ikura",
+      "type": "choice",
+      "prompt": "At a shop, ask the price: \"これは＿ですか。\"",
+      "options": [
+        {
+          "id": "option-g05-ikura-c",
+          "text": {
+            "surface": "どこ",
+            "reading": "どこ",
+            "translation": "where",
+            "romaji": "doko"
+          }
+        },
+        {
+          "id": "option-g05-ikura-a",
+          "text": {
+            "surface": "いくら",
+            "reading": "いくら",
+            "translation": "how much",
+            "romaji": "ikura"
+          }
+        },
+        {
+          "id": "option-g05-ikura-b",
+          "text": {
+            "surface": "なんじ",
+            "reading": "なんじ",
+            "translation": "what time",
+            "romaji": "nanji"
+          }
+        }
+      ],
+      "correctOptionId": "option-g05-ikura-a",
+      "explanation": "いくら asks for a price."
+    },
+    {
+      "id": "exercise-g05-nanji",
+      "type": "choice",
+      "prompt": "Ask what time the meeting is: \"かいぎは＿ですか。\"",
+      "options": [
+        {
+          "id": "option-g05-nanji-b",
+          "text": {
+            "surface": "なに",
+            "reading": "なに",
+            "translation": "what",
+            "romaji": "nani"
+          }
+        },
+        {
+          "id": "option-g05-nanji-c",
+          "text": {
+            "surface": "どこ",
+            "reading": "どこ",
+            "translation": "where",
+            "romaji": "doko"
+          }
+        },
+        {
+          "id": "option-g05-nanji-a",
+          "text": {
+            "surface": "なんじ",
+            "reading": "なんじ",
+            "translation": "what time",
+            "romaji": "nanji"
+          }
+        }
+      ],
+      "correctOptionId": "option-g05-nanji-a",
+      "explanation": "なんじ asks for a clock time."
+    },
+    {
+      "id": "exercise-g05-dare",
+      "type": "choice",
+      "prompt": "Ask who that person over there is: \"あのひとは＿ですか。\"",
+      "options": [
+        {
+          "id": "option-g05-dare-a",
+          "text": {
+            "surface": "だれ",
+            "reading": "だれ",
+            "translation": "who",
+            "romaji": "dare"
+          }
+        },
+        {
+          "id": "option-g05-dare-b",
+          "text": {
+            "surface": "なに",
+            "reading": "なに",
+            "translation": "what",
+            "romaji": "nani"
+          }
+        },
+        {
+          "id": "option-g05-dare-c",
+          "text": {
+            "surface": "いくら",
+            "reading": "いくら",
+            "translation": "how much",
+            "romaji": "ikura"
+          }
+        }
+      ],
+      "correctOptionId": "option-g05-dare-a",
+      "explanation": "だれ asks for a person. どなた is the more polite version."
+    },
+    {
+      "id": "exercise-g05-itsu",
+      "type": "completion",
+      "prompt": "Ask when the release is.",
+      "template": "リリースは{blank}ですか。",
+      "acceptedAnswers": [
+        {
+          "surface": "いつ",
+          "reading": "いつ",
+          "translation": "when",
+          "romaji": "itsu"
+        }
+      ],
+      "expectedCompletedExample": {
+        "surface": "リリースはいつですか。",
+        "reading": "りりーすわいつですか。",
+        "translation": "When is the release?",
+        "segments": [
+          {
+            "surface": "リリース"
+          },
+          {
+            "surface": "は",
+            "reading": "わ"
+          },
+          {
+            "surface": "いつですか。"
+          }
+        ],
+        "romaji": "ririisu wa itsu desu ka."
+      },
+      "explanation": "いつ asks for a time or date."
+    },
+    {
+      "id": "exercise-g05-sumimasen",
+      "type": "choice",
+      "prompt": "What do you say before asking a stranger for directions?",
+      "options": [
+        {
+          "id": "option-g05-sumimasen-b",
+          "text": {
+            "surface": "いただきます",
+            "reading": "いただきます",
+            "translation": "said before eating",
+            "romaji": "itadakimasu"
+          }
+        },
+        {
+          "id": "option-g05-sumimasen-c",
+          "text": {
+            "surface": "おつかれさまです",
+            "reading": "おつかれさまです",
+            "translation": "thanks for your hard work (to colleagues)",
+            "romaji": "otsukaresama desu"
+          }
+        },
+        {
+          "id": "option-g05-sumimasen-a",
+          "text": {
+            "surface": "すみません",
+            "reading": "すみません",
+            "translation": "excuse me",
+            "romaji": "sumimasen"
+          }
+        }
+      ],
+      "correctOptionId": "option-g05-sumimasen-a",
+      "explanation": "すみません gets attention politely: すみません、えきはどこですか。"
+    },
+    {
+      "id": "exercise-g05-answer-time",
+      "type": "choice",
+      "prompt": "Someone asks \"かいぎはなんじですか。\" Choose the natural answer.",
+      "options": [
+        {
+          "id": "option-g05-answer-time-a",
+          "text": {
+            "surface": "さんじです。",
+            "reading": "さんじです。",
+            "translation": "It is at three.",
+            "romaji": "sanji desu."
+          }
+        },
+        {
+          "id": "option-g05-answer-time-b",
+          "text": {
+            "surface": "かいしゃです。",
+            "reading": "かいしゃです。",
+            "translation": "It is the company.",
+            "romaji": "kaisha desu."
+          }
+        },
+        {
+          "id": "option-g05-answer-time-c",
+          "text": {
+            "surface": "たなかさんです。",
+            "reading": "たなかさんです。",
+            "translation": "It is Tanaka-san.",
+            "romaji": "tanaka-san desu."
+          }
+        }
+      ],
+      "correctOptionId": "option-g05-answer-time-a",
+      "explanation": "なんじ asks for a time, so answer with a time: さんじです。"
+    },
+    {
+      "id": "exercise-g05-tantou",
+      "type": "completion",
+      "prompt": "Ask who is in charge (たんとう = person in charge). Use \"who\", or its more polite form.",
+      "template": "たんとうは{blank}ですか。",
+      "acceptedAnswers": [
+        {
+          "surface": "だれ",
+          "reading": "だれ",
+          "translation": "who",
+          "romaji": "dare"
+        },
+        {
+          "surface": "どなた",
+          "reading": "どなた",
+          "translation": "who (polite)",
+          "romaji": "donata"
+        }
+      ],
+      "expectedCompletedExample": {
+        "surface": "たんとうはだれですか。",
+        "reading": "たんとうわだれですか。",
+        "translation": "Who is in charge?",
+        "segments": [
+          {
+            "surface": "たんとう"
+          },
+          {
+            "surface": "は",
+            "reading": "わ"
+          },
+          {
+            "surface": "だれですか。"
+          }
+        ],
+        "romaji": "tantou wa dare desu ka."
+      },
+      "explanation": "だれ = who; どなた is the polite form, good at work."
+    }
+  ],
+  "grammarNotes": [
+    {
+      "id": "note-g05-words",
+      "explanation": "A question word sits where the answer will go; then add か.\nなに / なん what · どこ where · いつ when · だれ who (どなた is more polite) · いくら how much · なんじ what time · どうして why. The word order does not change: かいぎはなんじですか。",
+      "examples": [
+        {
+          "surface": "トイレはどこですか。",
+          "reading": "といれわどこですか。",
+          "translation": "Where is the toilet?",
+          "segments": [
+            {
+              "surface": "トイレ"
+            },
+            {
+              "surface": "は",
+              "reading": "わ"
+            },
+            {
+              "surface": "どこですか。"
+            }
+          ],
+          "romaji": "toire wa doko desu ka."
+        },
+        {
+          "surface": "会議は何時ですか。",
+          "reading": "かいぎわなんじですか。",
+          "translation": "What time is the meeting?",
+          "segments": [
+            {
+              "surface": "会議",
+              "reading": "かいぎ"
+            },
+            {
+              "surface": "は",
+              "reading": "わ"
+            },
+            {
+              "surface": "何時",
+              "reading": "なんじ"
+            },
+            {
+              "surface": "ですか。"
+            }
+          ],
+          "romaji": "kaigi wa nanji desu ka."
+        },
+        {
+          "surface": "これはいくらですか。",
+          "reading": "これわいくらですか。",
+          "translation": "How much is this?",
+          "segments": [
+            {
+              "surface": "これ"
+            },
+            {
+              "surface": "は",
+              "reading": "わ"
+            },
+            {
+              "surface": "いくらですか。"
+            }
+          ],
+          "romaji": "kore wa ikura desu ka."
+        }
+      ]
+    },
+    {
+      "id": "note-g05-asking",
+      "explanation": "Asking a stranger, and answering.\nStart with すみません (excuse me). To answer, put the answer where the question word was: えきはどこですか → えきはあそこです (it is over there).",
+      "examples": [
+        {
+          "surface": "すみません、駅はどこですか。",
+          "reading": "すみません、えきわどこですか。",
+          "translation": "Excuse me, where is the station?",
+          "segments": [
+            {
+              "surface": "すみません、"
+            },
+            {
+              "surface": "駅",
+              "reading": "えき"
+            },
+            {
+              "surface": "は",
+              "reading": "わ"
+            },
+            {
+              "surface": "どこですか。"
+            }
+          ],
+          "romaji": "sumimasen, eki wa doko desu ka."
+        },
+        {
+          "surface": "駅はあそこです。",
+          "reading": "えきわあそこです。",
+          "translation": "The station is over there.",
+          "segments": [
+            {
+              "surface": "駅",
+              "reading": "えき"
+            },
+            {
+              "surface": "は",
+              "reading": "わ"
+            },
+            {
+              "surface": "あそこです。"
+            }
+          ],
+          "romaji": "eki wa asoko desu."
+        }
+      ]
+    }
+  ]
+}
