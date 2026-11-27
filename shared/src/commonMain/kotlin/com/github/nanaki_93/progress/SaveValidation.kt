@@ -7,6 +7,8 @@ object SaveBounds {
     const val MAX_LEARNING_RECORDS = 1_000
     const val MAX_REVIEW_RECORDS = 5_000
     const val MAX_GLOSSARY_ENTRIES = 100
+    /** Ten years of daily study; the oldest days are dropped first. */
+    const val MAX_STUDY_DAYS = 3_660
     const val MAX_EXERCISES = 10
     const val MAX_SCHEDULE_COUNT = 1_000_000
     const val MAX_JSON_BYTES = 2 * 1024 * 1024
@@ -52,6 +54,12 @@ fun validateSave(snapshot: SaveEnvelope) {
         require(entry.reading.length <= 256 && entry.reading.none { it < ' ' }) { "Invalid glossary reading" }
         require(entry.meaning.isNotBlank() && entry.meaning.length <= 500 &&
             entry.meaning.none { it < ' ' && it != '\n' && it != '\t' }) { "Invalid glossary meaning" }
+    }
+
+    require(snapshot.studyDays.size <= SaveBounds.MAX_STUDY_DAYS) { "Too many study days" }
+    snapshot.studyDays.forEachIndexed { index, day ->
+        require(StudyCalendar.isValidDay(day)) { "Invalid study day" }
+        require(index == 0 || snapshot.studyDays[index - 1] < day) { "Study days must be ascending and unique" }
     }
 
     val lessons = HashSet<String>()

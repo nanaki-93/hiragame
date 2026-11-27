@@ -12,7 +12,10 @@ import com.github.nanaki_93.progress.SaveEnvelope
 import com.github.nanaki_93.progress.SavePreferences
 import com.github.nanaki_93.progress.SaveProblem
 import com.github.nanaki_93.progress.SavedColorMode
+import com.github.nanaki_93.progress.StudyCalendar
 import com.github.nanaki_93.progress.encodeSave
+import com.github.nanaki_93.progress.recordStudyDay
+import com.github.nanaki_93.progress.studiedBetween
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlin.random.Random
@@ -72,12 +75,15 @@ class LocalProgressOwner(
     private val clock: () -> Long,
     private val newSnapshotId: () -> String,
     private val legacyColorMode: () -> SavedColorMode? = { null },
+    /** The learner's local calendar day for an epoch time; null records no study days. */
+    private val localDay: ((Long) -> String)? = null,
 ) {
     constructor(store: ProgressStore, legacyColorMode: () -> SavedColorMode? = { null }) : this(
         store,
         { kotlin.js.Date.now().toLong() },
         { "snapshot_${Random.nextInt().toUInt().toString(16)}_${Random.nextInt().toUInt().toString(16)}" },
         legacyColorMode,
+        ::localCalendarDay,
     )
 
     private var acknowledgedRaw: String? = null
@@ -237,6 +243,15 @@ class LocalProgressOwner(
             candidate.revision != previous.snapshot.revision ||
             candidate.savedAtEpochMs != previous.snapshot.savedAtEpochMs || candidate == previous.snapshot
         ) return reject(SaveProblem.INVALID_SNAPSHOT)
+        // Any lesson, practice or review change marks today as a study day (once per day).
+        val studied = if (studiedBetween(previous.snapshot, candidate)) {
+            val day = try { localDay?.invoke(clock()) } catch (_: Throwable) { null }
+            if (day != null && StudyCalendar.isValidDay(day)) recordStudyDay(candidate, day) else candidate
+        } else candidate
+        return acceptCandidate(previous, studied)
+    }
+
+    private fun acceptCandidate(previous: LocalProgressState, candidate: SaveEnvelope): ProgressMutationResult {
         // Validate the entire candidate, including its serialized size, before publishing it.
         try {
             encodeSave(candidate)
@@ -506,4 +521,12 @@ class LocalProgressOwner(
         )
         return status
     }
+}
+
+/** The browser's local calendar date for an epoch time, as `YYYY-MM-DD`. */
+fun localCalendarDay(epochMs: Long): String {
+    val date = kotlin.js.Date(epochMs.toDouble())
+    val month = (date.getMonth() + 1).toString().padStart(2, '0')
+    val day = date.getDate().toString().padStart(2, '0')
+    return "${date.getFullYear().toString().padStart(4, '0')}-$month-$day"
 }

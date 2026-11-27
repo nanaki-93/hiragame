@@ -22,6 +22,7 @@ data class BackupPreview(
     val practiceCheckpointCount: Int,
     val reviewItemCount: Int,
     val glossaryEntryCount: Int = 0,
+    val studyDayCount: Int = 0,
 )
 
 /** Fixed categories only: no raw input, platform exception or parser diagnostic escapes. */
@@ -234,5 +235,6 @@ class BackupFlowCoordinator(
         practiceCheckpointCount = snapshot.practiceProgress.size,
         reviewItemCount = snapshot.reviewItems.size,
         glossaryEntryCount = snapshot.personalGlossary.size,
+        studyDayCount = snapshot.studyDays.size,
     )
 }

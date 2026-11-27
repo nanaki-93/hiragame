@@ -13,4 +13,6 @@ fun resetLearnerState(snapshot: SaveEnvelope, scope: ResetScope): SaveEnvelope =
     practiceProgress = emptyList(),
     reviewItems = emptyList(),
     personalGlossary = if (scope == ResetScope.PROGRESS_ONLY) snapshot.personalGlossary else emptyList(),
+    // Study days describe learning history, so both scopes start the daily path again.
+    studyDays = emptyList(),
 )

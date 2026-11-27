@@ -718,7 +718,7 @@ private fun RestorePreview(details: BackupPreview) {
     details.migratedFrom?.let { P { Text("Migrated from save schema $it in memory before review.") } }
     val prefs = details.preferences
     P { Text("Preferences: color mode ${prefs.colorMode.name.lowercase()}, readings ${prefs.showReadings}, translation ${prefs.showTranslation}, romaji ${prefs.showRomaji}.") }
-    P { Text("Lessons: ${details.lessonCount} (${details.completedLessonCount} completed); practice checkpoints: ${details.practiceCheckpointCount}; review items: ${details.reviewItemCount}; personal glossary entries: ${details.glossaryEntryCount}.") }
+    P { Text("Lessons: ${details.lessonCount} (${details.completedLessonCount} completed); practice checkpoints: ${details.practiceCheckpointCount}; review items: ${details.reviewItemCount}; personal glossary entries: ${details.glossaryEntryCount}; study days: ${details.studyDayCount}.") }
     P { Text("Unknown content IDs are retained. Availability against the current catalog was not checked; some saved records or checkpoints may not be usable until matching content returns. No due-review count was calculated.") }
 }
 

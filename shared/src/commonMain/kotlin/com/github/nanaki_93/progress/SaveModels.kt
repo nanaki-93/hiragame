@@ -17,6 +17,8 @@ data class SaveEnvelope(
     @SerialName("reviewItems") val reviewItems: List<ReviewItemProgress> = emptyList(),
     /** Explicitly saved personal notes, never approved curriculum or automatically graded items. */
     @SerialName("personalGlossary") val personalGlossary: List<GlossaryEntry> = emptyList(),
+    /** Local calendar days (YYYY-MM-DD, ascending) with any lesson, practice or review activity. */
+    @SerialName("studyDays") val studyDays: List<String> = emptyList(),
 )
 
 @Serializable
