@@ -26,7 +26,10 @@ import com.github.nanaki_93.practice.InvalidReason
 import com.github.nanaki_93.practice.PracticeAnswer
 import com.github.nanaki_93.practice.PracticeSession
 import com.github.nanaki_93.components.widgets.StudyWelcome
-import com.github.nanaki_93.components.widgets.TodayStudySection
+import com.github.nanaki_93.components.widgets.DailyPlanSection
+import com.github.nanaki_93.components.widgets.RoadToJapanPlan
+import com.github.nanaki_93.components.widgets.todayWindow
+import com.github.nanaki_93.content.projectDailyPlan
 import com.github.nanaki_93.components.widgets.StudyProgress
 import com.github.nanaki_93.components.widgets.FocusStudyHeading
 import com.github.nanaki_93.components.widgets.PrimaryButton
@@ -155,20 +158,22 @@ fun HomePage() {
                     val roadmap = projectZeroToJapanRoadmap(
                         current.content.catalog, current.availablePracticeSets, current.content.lessons, saved.snapshot,
                     )
-                    val dueCount = com.github.nanaki_93.review.reviewDueCount(
-                        com.github.nanaki_93.review.eligibleReviewCards(current.content.lessons.values, current.content.practiceSets.values, saved.snapshot),
-                        saved.snapshot, kotlin.js.Date.now().toLong(),
+                    val reviewCards = com.github.nanaki_93.review.eligibleReviewCards(
+                        current.content.lessons.values, current.content.practiceSets.values, saved.snapshot,
                     )
-                    val resumeLesson = saved.snapshot.lessonProgress
-                        .filter { it.completedAtEpochMs == null && current.content.lessons.containsKey(it.lessonId) }
-                        .maxByOrNull { it.updatedAtEpochMs }
-                        ?.let { it.lessonId to current.content.lessons.getValue(it.lessonId).title }
-                    TodayStudySection(roadmap, dueCount, resumeLesson) { setId, resumable ->
+                    val dueCount = com.github.nanaki_93.review.reviewDueCount(reviewCards, saved.snapshot, kotlin.js.Date.now().toLong())
+                    val newCount = reviewCards.count { card -> saved.snapshot.reviewItems.none { it.itemId == card.item.id } }
+                    val plan = projectDailyPlan(
+                        current.content.catalog, current.availablePracticeSets, current.content.lessons, saved.snapshot,
+                        todayWindow(), dueCount, newCount,
+                    )
+                    DailyPlanSection(plan, roadmap) { setId, resumable ->
                         if (resumable) coordinator.resume(setId) else coordinator.start(setId)
                     }
                     ZeroToJapanRoadmapSection(roadmap) { setId, resumable ->
                         if (resumable) coordinator.resume(setId) else coordinator.start(setId)
                     }
+                    RoadToJapanPlan(plan.stage)
                     ZeroBeginnerReferenceDesk()
                     Div(attrs = { classes("section-heading") }) {
                         H2 { Text("Practice your way") }

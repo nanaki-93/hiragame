@@ -79,12 +79,42 @@ private const val SUPPLEMENTAL_MEETING_LESSON_ID = "lesson-confirm-meeting-time"
 
 private val SCRIPT_TOPIC_IDS = setOf("kana-foundations", "katakana-foundations")
 
-private fun isPracticeCompleted(set: PracticeSet, snapshot: SaveEnvelope): Boolean {
+/** The four roadmap stages' documents, each in catalog (navigation) order. */
+internal data class CurriculumPartition(
+    val scriptSets: List<PracticeSet>,
+    val bridgeSets: List<PracticeSet>,
+    val lifeLessons: List<Lesson>,
+    val workplaceLessons: List<Lesson>,
+)
+
+/** The only curriculum ordering: catalog entry order, split into the four stages. */
+internal fun partitionCurriculum(
+    catalog: ContentCatalog,
+    practiceSets: Map<String, PracticeSet>,
+    lessons: Map<String, Lesson>,
+): CurriculumPartition {
+    val orderedPractice = catalog.entries.asSequence()
+        .filter { it.kind == DocumentKind.PRACTICE }
+        .mapNotNull { entry -> practiceSets[entry.id]?.takeIf { it.id == entry.id && it.exercises.isNotEmpty() } }
+        .toList()
+    val orderedLessons = catalog.entries.asSequence()
+        .filter { it.kind == DocumentKind.LESSON }
+        .mapNotNull { entry -> lessons[entry.id]?.takeIf { it.id == entry.id && it.topicId == entry.topicId } }
+        .toList()
+    return CurriculumPartition(
+        scriptSets = orderedPractice.filter { it.topicId in SCRIPT_TOPIC_IDS && it.id != ROMAJI_SEED_ID_ALIAS },
+        bridgeSets = orderedPractice.filter { it.topicId !in SCRIPT_TOPIC_IDS },
+        lifeLessons = orderedLessons.filter { it.topicId.startsWith("life-") },
+        workplaceLessons = orderedLessons.filter { !it.topicId.startsWith("life-") },
+    )
+}
+
+internal fun isPracticeCompleted(set: PracticeSet, snapshot: SaveEnvelope): Boolean {
     val record = snapshot.practiceProgress.firstOrNull { it.setId == set.id } ?: return false
     return restorePractice(1L, set, record) is PracticeRestoreResult.Restored && record.view == CheckpointView.COMPLETE
 }
 
-private fun isPracticeResumable(set: PracticeSet, snapshot: SaveEnvelope): Boolean {
+internal fun isPracticeResumable(set: PracticeSet, snapshot: SaveEnvelope): Boolean {
     val record = snapshot.practiceProgress.firstOrNull { it.setId == set.id } ?: return false
     return restorePractice(1L, set, record) is PracticeRestoreResult.Restored && record.view != CheckpointView.COMPLETE
 }
@@ -101,15 +131,7 @@ fun projectZeroToJapanRoadmap(
         .filter { it.kind == DocumentKind.PRACTICE }
         .mapNotNull { entry -> practiceSets[entry.id]?.takeIf { it.id == entry.id && it.exercises.isNotEmpty() } }
         .toList()
-    val orderedLessons = catalog.entries.asSequence()
-        .filter { it.kind == DocumentKind.LESSON }
-        .mapNotNull { entry -> lessons[entry.id]?.takeIf { it.id == entry.id && it.topicId == entry.topicId } }
-        .toList()
-
-    val scriptSets = orderedPractice.filter { it.topicId in SCRIPT_TOPIC_IDS && it.id != ROMAJI_SEED_ID_ALIAS }
-    val bridgeSets = orderedPractice.filter { it.topicId !in SCRIPT_TOPIC_IDS }
-    val lifeLessons = orderedLessons.filter { it.topicId.startsWith("life-") }
-    val workplaceLessons = orderedLessons.filter { !it.topicId.startsWith("life-") }
+    val (scriptSets, bridgeSets, lifeLessons, workplaceLessons) = partitionCurriculum(catalog, practiceSets, lessons)
 
     val lessonRecords = snapshot.lessonProgress.associateBy { it.lessonId }
 
