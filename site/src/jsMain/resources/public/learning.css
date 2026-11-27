@@ -331,3 +331,29 @@ button { display: inline-flex !important; align-items: center; justify-content: 
 /* Dialogue and preview passages stay readable without using the oversized quiz glyphs. */
 .lesson-page p > [lang="ja"]:not(.practice-japanese),
 .catalog-page p > [lang="ja"]:not(.practice-japanese) { font-size: 1.3rem; line-height: 2; }
+
+/* Built-in Kana keyboard & Romaji-to-Kana input assistant for learners without a Japanese IME. */
+.kana-assistant { margin: 8px 0 14px; padding: 12px 14px; background: var(--surface-subtle); border: 1px solid var(--color-border); border-radius: 9px; }
+.kana-toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
+.kana-toolbar-group { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.kana-mode-btn, .kana-tab-btn, .kana-action-btn, .kana-kanji-chip { margin: 0; padding: 6px 11px; min-height: 36px; border: 1px solid var(--color-border); border-radius: 6px; background: var(--surface-elevated); color: var(--color-text-secondary); font-size: 12px; font-weight: 550; }
+.kana-mode-btn--active, .kana-tab-btn--active { background: var(--color-accent-muted); border-color: var(--color-accent); color: var(--color-accent); font-weight: 650; }
+.kana-romaji-hint { margin: 8px 0 4px !important; font-size: 11px !important; }
+.kana-kanji-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 8px; padding: 8px 10px; background: var(--surface-green); border-radius: 7px; }
+.kana-kanji-label { font-size: 11px; font-weight: 650; color: var(--color-success); margin-right: 4px; }
+.kana-kanji-chip { border-color: var(--color-success); color: var(--color-text-primary); }
+.kana-pad { margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--color-border); }
+.kana-quick-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; margin-bottom: 10px; }
+.kana-quick-divider { width: 1px; height: 24px; background: var(--color-border); margin-inline: 4px; }
+.kana-tab-bar { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+.kana-rows-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.kana-key-group { display: flex; align-items: center; gap: 8px; padding: 6px 8px; background: var(--surface-elevated); border: 1px solid var(--color-border); border-radius: 7px; }
+.kana-key-group-label { flex: 0 0 54px; font-size: 11px; color: var(--color-text-secondary); line-height: 1.2; }
+.kana-key-row { display: flex; flex-wrap: wrap; gap: 4px; flex: 1; }
+.kana-key-btn { margin: 0; min-width: 38px; min-height: 38px; padding: 4px 8px; border: 1px solid var(--color-border); border-radius: 6px; background: var(--color-bg-primary); color: var(--color-text-primary); font: 500 1.15rem/1.2 var(--font-serif) !important; }
+.kana-key-btn:hover { border-color: var(--color-accent); background: var(--color-accent-muted); }
+.kana-key-btn--small { min-width: 34px; min-height: 34px; font-size: 1rem !important; background: var(--surface-elevated); }
+@media (max-width: 640px) {
+  .kana-rows-grid { grid-template-columns: 1fr; }
+  .kana-key-btn { min-width: 36px; min-height: 38px; flex: 1; }
+}

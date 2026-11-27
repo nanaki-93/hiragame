@@ -1,6 +1,7 @@
 package com.github.nanaki_93.pages
 
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
@@ -15,6 +16,8 @@ import com.github.nanaki_93.components.widgets.JapaneseAnswerInput
 import com.github.nanaki_93.components.widgets.JapanesePassage
 import com.github.nanaki_93.components.widgets.JapaneseResponseArea
 import com.github.nanaki_93.components.widgets.JapaneseSubmissionGuard
+import com.github.nanaki_93.components.widgets.LocalKanaInputHint
+import com.github.nanaki_93.practice.kanaInputHintFor
 import com.github.nanaki_93.components.widgets.JapaneseStudyText
 import com.github.nanaki_93.components.widgets.PreviewJapaneseText
 import com.github.nanaki_93.components.widgets.visibleAids
@@ -404,14 +407,14 @@ private fun LessonPrompt(
                         ?: Text(option.label.orEmpty())
                 }
             }
-            is ReadingExercise -> {
+            is ReadingExercise -> CompositionLocalProvider(LocalKanaInputHint provides kanaInputHintFor(exercise)) {
                 P { JapanesePassage(exercise.stimulus, visibleAids(exercise.stimulus, preferences, answerHidden = true).ruby, practiceTypography = false) }
                 Label(attrs = { attr("for", "lesson-response") }) {
                     Text(if (exercise.answerRepresentation == AnswerRepresentation.KANA) "Reading in kana" else "Reading in romaji")
                 }
                 JapaneseAnswerInput(draft, { draft = it }, guard, ::submit, inputId = "lesson-response")
             }
-            is CompletionExercise -> {
+            is CompletionExercise -> CompositionLocalProvider(LocalKanaInputHint provides kanaInputHintFor(exercise)) {
                 val parts = exercise.template.split("{blank}")
                 P { Span(attrs = { attr("lang", "ja"); style { property("overflow-wrap", "anywhere") } }) {
                     Text(parts[0]); Text("＿＿＿"); Text(parts[1])

@@ -1,6 +1,7 @@
 package com.github.nanaki_93.pages
 
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.SideEffect
 import androidx.compose.runtime.collectAsState
@@ -33,6 +34,8 @@ import com.github.nanaki_93.components.widgets.AuthoredFeedbackContent
 import com.github.nanaki_93.components.widgets.JapaneseAnswerInput
 import com.github.nanaki_93.components.widgets.JapaneseResponseArea
 import com.github.nanaki_93.components.widgets.JapaneseSubmissionGuard
+import com.github.nanaki_93.components.widgets.LocalKanaInputHint
+import com.github.nanaki_93.practice.kanaInputHintFor
 import com.github.nanaki_93.components.widgets.JapanesePassage
 import com.github.nanaki_93.components.widgets.JapaneseStudyText
 import com.github.nanaki_93.components.widgets.ZeroBeginnerReferenceDesk
@@ -789,7 +792,7 @@ private fun PracticePrompt(
                 }
             }
         }
-        is ReadingExercise -> {
+        is ReadingExercise -> CompositionLocalProvider(LocalKanaInputHint provides kanaInputHintFor(exercise)) {
             // Stimulus reading, ruby, meaning and romaji can all give away the typed answer.
             P { JapanesePassage(exercise.stimulus, showRuby = visibleAids(exercise.stimulus, studyAids, answerHidden = true).ruby) }
             Label(attrs = { attr("for", "practice-response") }) {
@@ -797,7 +800,7 @@ private fun PracticePrompt(
             }
             JapaneseAnswerInput(draft, { draft = it }, submissionGuard, ::submitPrompt)
         }
-        is CompletionExercise -> {
+        is CompletionExercise -> CompositionLocalProvider(LocalKanaInputHint provides kanaInputHintFor(exercise)) {
             val parts = exercise.template.split("{blank}")
             P { Span(attrs = { attr("lang", "ja"); classes("practice-japanese"); style { property("overflow-wrap", "anywhere") } }) {
                 Text(parts[0]); Text("＿＿＿"); Text(parts[1])

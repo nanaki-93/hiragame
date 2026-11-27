@@ -4,6 +4,7 @@ import androidx.compose.runtime.*
 import com.github.nanaki_93.content.*
 import com.github.nanaki_93.conversation.ConversationSession
 import com.github.nanaki_93.practice.PracticeAnswer
+import com.github.nanaki_93.practice.kanaInputHintFor
 import com.github.nanaki_93.progress.SavePreferences
 import org.jetbrains.compose.web.dom.*
 
@@ -42,7 +43,7 @@ fun GuidedConversation(lesson: Lesson, preferences: SavePreferences) {
                     P(attrs = { attr("lang", "ja") }) { Text(task.template.replace("{blank}", "＿＿＿")) }
                     var draft by remember { mutableStateOf("") }
                     val guard = remember { JapaneseSubmissionGuard() }
-                    if (current.pendingNodeId == null) {
+                    if (current.pendingNodeId == null) CompositionLocalProvider(LocalKanaInputHint provides kanaInputHintFor(task)) {
                         Label(attrs = { attr("for", "conversation-answer") }) { Text("Fill the blank") }
                         JapaneseAnswerInput(draft, { draft = it }, guard, {
                             if (guard.canSubmit(false)) session = session?.answer(revision, PracticeAnswer.Text(draft))
