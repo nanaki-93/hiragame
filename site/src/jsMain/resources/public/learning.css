@@ -353,6 +353,8 @@ button { display: inline-flex !important; align-items: center; justify-content: 
 .kana-key-btn { margin: 0; min-width: 38px; min-height: 38px; padding: 4px 8px; border: 1px solid var(--color-border); border-radius: 6px; background: var(--color-bg-primary); color: var(--color-text-primary); font: 500 1.15rem/1.2 var(--font-serif) !important; }
 .kana-key-btn:hover { border-color: var(--color-accent); background: var(--color-accent-muted); }
 .kana-key-btn--small { min-width: 34px; min-height: 34px; font-size: 1rem !important; background: var(--surface-elevated); }
+.kana-key-group--small { grid-column: 1 / -1; border-style: dashed; background: transparent; }
+.kana-key-group--small .kana-key-group-label { flex-basis: 80px; }
 @media (max-width: 640px) {
   .kana-rows-grid { grid-template-columns: 1fr; }
   .kana-key-btn { min-width: 36px; min-height: 38px; flex: 1; }

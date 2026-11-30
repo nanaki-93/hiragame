@@ -74,7 +74,7 @@ class PracticeEvaluationTest {
         assertEquals(kana.explanation, feedback.explanation)
         val romajiFeedback = graded(romaji, PracticeAnswer.Text(" i "), true) as AuthoredFeedback.Reading
         assertEquals(listOf(ReadingExpectedAnswer.Romaji("i"), ReadingExpectedAnswer.Romaji("ii")), romajiFeedback.acceptedAnswers)
-        for (input in listOf("I", "い", "i!", "ī")) {
+        for (input in listOf("い", "i!", "ī")) {
             graded(romaji, PracticeAnswer.Text(input), false)
         }
     }
@@ -126,7 +126,43 @@ class PracticeEvaluationTest {
         for (unlisted in listOf("a", "A", "aa", "ａ", "a-", "a \u0304", "a\u0304!")) {
             graded(macron, PracticeAnswer.Text(unlisted), false)
         }
-        graded(romaji, PracticeAnswer.Text("I"), false)
+        graded(romaji, PracticeAnswer.Text("I"), true) // Letter case is not a reading mistake.
+    }
+
+    @Test fun kanaAnswersMayBeTypedInLatinLettersButNeverChangeSpelling() {
+        for ((authored, typed) in listOf(
+            "あ" to "a", "あ" to " A ", "い" to "i", "か" to "ka", "し" to "shi", "し" to "si", "ん" to "n",
+            "を" to "wo", "ぢ" to "di", "づ" to "du", "きゃ" to "kya", "かった" to "katta", "こうこう" to "koukou",
+            "ア" to "a", "カ" to "ka", "キャ" to "kya", "コート" to "ko-to",
+        )) {
+            graded(singleKanaReading(authored), PracticeAnswer.Text(typed), true)
+        }
+        // Latin letters spell one kana string; they are not a sound-alike or a shortcut around spelling.
+        for ((authored, typed) in listOf(
+            "あ" to "i", "お" to "wo", "を" to "o", "ぢ" to "ji", "づ" to "zu", "きゃ" to "kiya",
+            "かった" to "kata", "コート" to "kooto", "こうこう" to "kookou", "あ" to "aa", "はい。" to "hai",
+        )) {
+            graded(singleKanaReading(authored), PracticeAnswer.Text(typed), false)
+        }
+        // A fill that is not kana (code, kanji) stays exact.
+        val fill = CompletionExercise(
+            "fill", "Fill", "{blank}です", listOf(JapaneseText("これ", "これ", translation = "this")),
+            JapaneseText("これです", "これです", translation = "It is this."), "Explanation",
+        )
+        graded(fill, PracticeAnswer.Text("kore"), true)
+        graded(fill, PracticeAnswer.Text("sore"), false)
+    }
+
+    @Test fun nearMissNamesTheRightSoundInTheWrongSizeOrScript() {
+        assertEquals(NearMiss.SMALL_OR_FULL_SIZE, nearMiss(singleKanaReading("あ"), "ぁ"))
+        assertEquals(NearMiss.SMALL_OR_FULL_SIZE, nearMiss(singleKanaReading("きゃ"), "きや"))
+        assertEquals(NearMiss.SMALL_OR_FULL_SIZE, nearMiss(singleKanaReading("ア"), "ァ"))
+        assertEquals(NearMiss.OTHER_SCRIPT, nearMiss(singleKanaReading("ア"), "あ"))
+        assertEquals(NearMiss.OTHER_SCRIPT, nearMiss(singleKanaReading("か"), " カ "))
+        for ((authored, typed) in listOf("あ" to "あ", "あ" to "い", "あ" to "", "じ" to "ぢ")) {
+            assertEquals(null, nearMiss(singleKanaReading(authored), typed))
+        }
+        assertEquals(null, nearMiss(romaji, "ぃ"))
     }
 
     @Test fun completionTrimsOnlyBoundariesAndPreservesCodeWidthPunctuationAndComposition() {

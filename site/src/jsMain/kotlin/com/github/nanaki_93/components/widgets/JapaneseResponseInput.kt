@@ -32,7 +32,8 @@ import org.w3c.dom.events.Event
 
 internal val LocalKanaInputHint = compositionLocalOf { KanaInputHint() }
 
-private var sessionRomajiTypingEnabled by mutableStateOf(false)
+// On from the start: a learner without a Japanese keyboard types "ka" and gets か.
+private var sessionRomajiTypingEnabled by mutableStateOf(true)
 private var sessionKanaPadOpen by mutableStateOf(true)
 
 /** Composition events belong to one prompt, never the save or the reducer. */
@@ -87,7 +88,7 @@ private fun KanaInputAssistant(
                     attr("aria-pressed", "$romajiEnabled")
                     onClick { onRomajiEnabled(!romajiEnabled) }
                 }) {
-                    Text("Romaji → ${if (script == KanaScript.KATAKANA) "ア" else "あ"}: ${if (romajiEnabled) "ON" else "OFF"}")
+                    Text("Letters → kana: ${if (romajiEnabled) "on" else "off"}")
                 }
                 Button(attrs = {
                     attr("type", "button")
@@ -98,15 +99,15 @@ private fun KanaInputAssistant(
                         sessionKanaPadOpen = padOpen
                     }
                 }) {
-                    Text(if (padOpen) "Hide kana pad" else "Show kana pad")
+                    Text(if (padOpen) "Hide the signs" else "Show the signs")
                 }
             }
         }
 
-        if (romajiEnabled) {
-            P(attrs = { classes("muted", "kana-romaji-hint") }) {
-                Text("Romaji typing is active (${if (script == KanaScript.KATAKANA) "Katakana" else "Hiragana"}): type on your keyboard (e.g. ka → ${if (script == KanaScript.KATAKANA) "カ" else "か"}, '-' → ー, double consonant → ${if (script == KanaScript.KATAKANA) "ッ" else "っ"}).Switch script above anytime.")
-            }
+        P(attrs = { classes("muted", "kana-romaji-hint") }) {
+            val sample = if (script == KanaScript.KATAKANA) "カ" else "か"
+            Text(if (romajiEnabled) "Type the sound in letters and it turns into kana (ka → $sample), or pick the sign below."
+            else "Letters stay as you type them. Pick the signs below, or use your own Japanese keyboard.")
         }
 
         if (hint.allowKanjiSuggestions) {
@@ -161,15 +162,6 @@ private fun KanaInputAssistant(
                         if (draft.isEmpty()) disabled()
                         onClick { onDraft("") }
                     }) { Text("Clear") }
-                    Span(attrs = { classes("kana-quick-divider"); attr("aria-hidden", "true") })
-                    for (mark in quickSmallAndMarks(script)) {
-                        Button(attrs = {
-                            attr("type", "button")
-                            attr("lang", "ja")
-                            classes("kana-key-btn", "kana-key-btn--small")
-                            onClick { onDraft((draft + mark).take(maxLength)) }
-                        }) { Text(mark) }
-                    }
                 }
 
                 Div(attrs = { classes("kana-tab-bar") }) {
@@ -203,6 +195,21 @@ private fun KanaInputAssistant(
                                         onClick { onDraft((draft + sign).take(maxLength)) }
                                     }) { Text(sign) }
                                 }
+                            }
+                        }
+                    }
+                    // Small signs look like the full-size ones, so they sit apart and say what they are.
+                    Div(attrs = { classes("kana-key-group", "kana-key-group--small") }) {
+                        Span(attrs = { classes("kana-key-group-label") }) { Text("Small signs") }
+                        Div(attrs = { classes("kana-key-row") }) {
+                            for (mark in quickSmallAndMarks(script)) {
+                                Button(attrs = {
+                                    attr("type", "button")
+                                    attr("lang", "ja")
+                                    attr("title", if (mark == "ー") "Long vowel mark" else "Small $mark, used in combinations")
+                                    classes("kana-key-btn", "kana-key-btn--small")
+                                    onClick { onDraft((draft + mark).take(maxLength)) }
+                                }) { Text(mark) }
                             }
                         }
                     }

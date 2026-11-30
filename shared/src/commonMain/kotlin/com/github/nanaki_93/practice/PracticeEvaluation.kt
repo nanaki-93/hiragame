@@ -81,12 +81,46 @@ fun authoredFeedback(exercise: Exercise): AuthoredFeedback = when (exercise) {
     )
 }
 
-/** Reading comparison accepts canonical equivalence, never inferred spellings or transliteration. */
+/**
+ * Reading comparison accepts canonical equivalence, never inferred spellings. Two things a learner
+ * without a Japanese keyboard does are not spelling mistakes: romaji answers ignore letter case,
+ * and a kana answer may be typed in Latin letters (a -> あ, ka -> か), which the romaji table spells out.
+ */
 internal enum class AnswerNormalization { KANA_READING, ROMAJI_READING, EXACT_FILL }
 
 internal fun normalizeAnswer(value: String, policy: AnswerNormalization): String = when (policy) {
-    AnswerNormalization.KANA_READING, AnswerNormalization.ROMAJI_READING -> normalizeNfc(value.trim())
+    AnswerNormalization.KANA_READING -> normalizeNfc(value.trim())
+    AnswerNormalization.ROMAJI_READING -> normalizeNfc(value.trim()).lowercase()
     AnswerNormalization.EXACT_FILL -> value.trim()
+}
+
+private fun isKana(ch: Char): Boolean = ch in '\u3041'..'\u3096' || isKatakanaChar(ch) || ch == 'ー'
+private fun isLatinLetter(ch: Char): Boolean = ch in 'a'..'z' || ch in 'A'..'Z'
+
+/** The submitted Latin letters spell exactly this kana answer, in the answer's own script. */
+internal fun spellsKanaInLatin(submitted: String, authoredKana: String): Boolean {
+    val typed = submitted.trim()
+    if (typed.none(::isLatinLetter) || authoredKana.isEmpty() || !authoredKana.all(::isKana)) return false
+    val script = if (authoredKana.any(::isKatakanaChar)) KanaScript.KATAKANA else KanaScript.HIRAGANA
+    return finalizeRomajiInput(typed, script) == authoredKana
+}
+
+/** Why a typed kana answer was wrong when the learner had the right sound. Never changes the grade. */
+enum class NearMiss { SMALL_OR_FULL_SIZE, OTHER_SCRIPT }
+
+fun nearMiss(exercise: Exercise, typed: String): NearMiss? {
+    val expected = when (exercise) {
+        is ReadingExercise -> exercise.acceptedAnswers.filterIsInstance<KanaReadingAnswer>().map { it.text.surface }
+        is CompletionExercise -> exercise.acceptedAnswers.map { it.surface }
+        else -> emptyList()
+    }.map(::normalizeNfc)
+    val answer = normalizeNfc(typed.trim())
+    if (answer.isEmpty() || answer in expected) return null
+    return when {
+        expected.any { toFullSizeKana(it) == toFullSizeKana(answer) } -> NearMiss.SMALL_OR_FULL_SIZE
+        expected.any { toHiragana(it) == toHiragana(answer) } -> NearMiss.OTHER_SCRIPT
+        else -> null
+    }
 }
 
 fun evaluate(exercise: Exercise, answer: PracticeAnswer): EvaluationResult = when (exercise) {
@@ -112,7 +146,9 @@ fun evaluate(exercise: Exercise, answer: PracticeAnswer): EvaluationResult = whe
                         is KanaReadingAnswer -> it.text.surface
                         is RomajiReadingAnswer -> it.text
                     }
-                    normalizeAnswer(authored, policy) == submitted
+                    val expected = normalizeAnswer(authored, policy)
+                    expected == submitted ||
+                        (policy == AnswerNormalization.KANA_READING && spellsKanaInLatin(submitted, expected))
                 }, authoredFeedback(exercise))
             }
         }
@@ -123,8 +159,9 @@ fun evaluate(exercise: Exercise, answer: PracticeAnswer): EvaluationResult = whe
             answer.value.isBlank() -> EvaluationResult.Invalid(InvalidReason.BLANK_INPUT)
             else -> EvaluationResult.Objective(
                 exercise.acceptedAnswers.any {
-                    normalizeAnswer(it.surface, AnswerNormalization.EXACT_FILL) ==
-                        normalizeAnswer(answer.value, AnswerNormalization.EXACT_FILL)
+                    val expected = normalizeAnswer(it.surface, AnswerNormalization.EXACT_FILL)
+                    val submitted = normalizeAnswer(answer.value, AnswerNormalization.EXACT_FILL)
+                    expected == submitted || spellsKanaInLatin(submitted, expected)
                 }, authoredFeedback(exercise),
             )
         }

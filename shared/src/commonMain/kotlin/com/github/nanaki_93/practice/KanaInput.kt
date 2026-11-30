@@ -174,6 +174,13 @@ private val SMALL_KANA_MAP: Map<Char, Char> = buildMap {
     put('ケ', 'ヶ'); put('ヶ', 'ケ')
 }
 
+/** Small kana (ぁ, っ, ゃ, …) as their full-size signs; everything else unchanged. */
+fun toFullSizeKana(text: String): String = buildString(text.length) {
+    for (ch in text) append(if (ch in SMALL_SIGNS) SMALL_KANA_MAP[ch] ?: ch else ch)
+}
+
+private val SMALL_SIGNS: Set<Char> = "ぁぃぅぇぉっゃゅょゎァィゥェォッャュョヮヵヶ".toSet()
+
 fun toggleDakuten(draft: String): String {
     if (draft.isEmpty()) return draft
     val last = draft.last()
