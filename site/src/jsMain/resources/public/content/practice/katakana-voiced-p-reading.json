@@ -55,7 +55,7 @@
     {
       "type": "reading",
       "id": "exercise-kv-reading-30d1",
-      "prompt": "From the Latin-letter spelling cue below, type the katakana sign (not romaji). For same-sound signs use the specified base sign.",
+      "prompt": "Write this sound in katakana.",
       "stimulus": {
         "surface": "pa",
         "reading": "pa",
@@ -73,12 +73,12 @@
           }
         }
       ],
-      "explanation": "The cue pa is written パ. Katakana semi-voiced sign conventionally cued as pa. Only this authored katakana spelling is accepted."
+      "explanation": "“pa” is written パ: ハ with the small circle ゜."
     },
     {
       "type": "reading",
       "id": "exercise-kv-reading-30d4",
-      "prompt": "From the Latin-letter spelling cue below, type the katakana sign (not romaji). For same-sound signs use the specified base sign.",
+      "prompt": "Write this sound in katakana.",
       "stimulus": {
         "surface": "pi",
         "reading": "pi",
@@ -96,12 +96,12 @@
           }
         }
       ],
-      "explanation": "The cue pi is written ピ. Katakana semi-voiced sign conventionally cued as pi. Only this authored katakana spelling is accepted."
+      "explanation": "“pi” is written ピ: ヒ with the small circle ゜."
     },
     {
       "type": "reading",
       "id": "exercise-kv-reading-30d7",
-      "prompt": "From the Latin-letter spelling cue below, type the katakana sign (not romaji). For same-sound signs use the specified base sign.",
+      "prompt": "Write this sound in katakana.",
       "stimulus": {
         "surface": "pu",
         "reading": "pu",
@@ -119,12 +119,12 @@
           }
         }
       ],
-      "explanation": "The cue pu is written プ. Katakana semi-voiced sign conventionally cued as pu. Only this authored katakana spelling is accepted."
+      "explanation": "“pu” is written プ: フ with the small circle ゜."
     },
     {
       "type": "reading",
       "id": "exercise-kv-reading-30da",
-      "prompt": "From the Latin-letter spelling cue below, type the katakana sign (not romaji). For same-sound signs use the specified base sign.",
+      "prompt": "Write this sound in katakana.",
       "stimulus": {
         "surface": "pe",
         "reading": "pe",
@@ -142,12 +142,12 @@
           }
         }
       ],
-      "explanation": "The cue pe is written ペ. Katakana semi-voiced sign conventionally cued as pe. Only this authored katakana spelling is accepted."
+      "explanation": "“pe” is written ペ: ヘ with the small circle ゜."
     },
     {
       "type": "reading",
       "id": "exercise-kv-reading-30dd",
-      "prompt": "From the Latin-letter spelling cue below, type the katakana sign (not romaji). For same-sound signs use the specified base sign.",
+      "prompt": "Write this sound in katakana.",
       "stimulus": {
         "surface": "po",
         "reading": "po",
@@ -165,7 +165,7 @@
           }
         }
       ],
-      "explanation": "The cue po is written ポ. Katakana semi-voiced sign conventionally cued as po. Only this authored katakana spelling is accepted."
+      "explanation": "“po” is written ポ: ホ with the small circle ゜."
     }
   ]
 }

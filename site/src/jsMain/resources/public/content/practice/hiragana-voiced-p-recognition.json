@@ -55,7 +55,7 @@
     {
       "type": "choice",
       "id": "exercise-hv-recognition-3071",
-      "prompt": "Which hiragana sign matches the conventional pa cue with the semi-voiced mark?",
+      "prompt": "Which hiragana is “pa”? Look for the small circle (゜).",
       "options": [
         {
           "id": "option-hv-3071-for-3071",
@@ -86,12 +86,12 @@
         }
       ],
       "correctOptionId": "option-hv-3071-for-3071",
-      "explanation": "The written target is ぱ. Hiragana sign for the semi-voiced pa reading. Similar-sounding signs are not interchangeable spellings."
+      "explanation": "ぱ is “pa”: は with the small circle ゜."
     },
     {
       "type": "choice",
       "id": "exercise-hv-recognition-3074",
-      "prompt": "Which hiragana sign matches the conventional pi cue with the semi-voiced mark?",
+      "prompt": "Which hiragana is “pi”? Look for the small circle (゜).",
       "options": [
         {
           "id": "option-hv-3077-for-3074",
@@ -122,12 +122,12 @@
         }
       ],
       "correctOptionId": "option-hv-3074-for-3074",
-      "explanation": "The written target is ぴ. Hiragana sign for the semi-voiced pi reading. Similar-sounding signs are not interchangeable spellings."
+      "explanation": "ぴ is “pi”: ひ with the small circle ゜."
     },
     {
       "type": "choice",
       "id": "exercise-hv-recognition-3077",
-      "prompt": "Which hiragana sign matches the conventional pu cue with the semi-voiced mark?",
+      "prompt": "Which hiragana is “pu”? Look for the small circle (゜).",
       "options": [
         {
           "id": "option-hv-307d-for-3077",
@@ -158,12 +158,12 @@
         }
       ],
       "correctOptionId": "option-hv-3077-for-3077",
-      "explanation": "The written target is ぷ. Hiragana sign for the semi-voiced pu reading. Similar-sounding signs are not interchangeable spellings."
+      "explanation": "ぷ is “pu”: ふ with the small circle ゜."
     },
     {
       "type": "choice",
       "id": "exercise-hv-recognition-307a",
-      "prompt": "Which hiragana sign matches the conventional pe cue with the semi-voiced mark?",
+      "prompt": "Which hiragana is “pe”? Look for the small circle (゜).",
       "options": [
         {
           "id": "option-hv-307a-for-307a",
@@ -194,12 +194,12 @@
         }
       ],
       "correctOptionId": "option-hv-307a-for-307a",
-      "explanation": "The written target is ぺ. Hiragana sign for the semi-voiced pe reading. Similar-sounding signs are not interchangeable spellings."
+      "explanation": "ぺ is “pe”: へ with the small circle ゜."
     },
     {
       "type": "choice",
       "id": "exercise-hv-recognition-307d",
-      "prompt": "Which hiragana sign matches the conventional po cue with the semi-voiced mark?",
+      "prompt": "Which hiragana is “po”? Look for the small circle (゜).",
       "options": [
         {
           "id": "option-hv-3071-for-307d",
@@ -230,7 +230,7 @@
         }
       ],
       "correctOptionId": "option-hv-307d-for-307d",
-      "explanation": "The written target is ぽ. Hiragana sign for the semi-voiced po reading. Similar-sounding signs are not interchangeable spellings."
+      "explanation": "ぽ is “po”: ほ with the small circle ゜."
     }
   ]
 }

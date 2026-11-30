@@ -83,7 +83,7 @@
     {
       "type": "choice",
       "id": "exercise-hc-recognition-306b-3083",
-      "prompt": "Which written hiragana uses the ni base sign + small ya (nya)? Compare small and full-sized kana.",
+      "prompt": "Which hiragana is “nya”? It is ni with a small ya.",
       "options": [
         {
           "id": "option-hc-recognition-306b-3083-0",
@@ -112,12 +112,12 @@
         }
       ],
       "correctOptionId": "option-hc-recognition-306b-3083-0",
-      "explanation": "にゃ is nya: ni base sign + small ya. にや uses a full-sized kana, so it is a different spelling."
+      "explanation": "にゃ is “nya”: に with a small ゃ. にや, with a full-size や, is two separate sounds."
     },
     {
       "type": "choice",
       "id": "exercise-hc-recognition-306b-3085",
-      "prompt": "Which written hiragana uses the ni base sign + small yu (nyu)? Compare small and full-sized kana.",
+      "prompt": "Which hiragana is “nyu”? It is ni with a small yu.",
       "options": [
         {
           "id": "option-hc-recognition-306b-3085-0",
@@ -146,12 +146,12 @@
         }
       ],
       "correctOptionId": "option-hc-recognition-306b-3085-2",
-      "explanation": "にゅ is nyu: ni base sign + small yu. にゆ uses a full-sized kana, so it is a different spelling."
+      "explanation": "にゅ is “nyu”: に with a small ゅ. にゆ, with a full-size ゆ, is two separate sounds."
     },
     {
       "type": "choice",
       "id": "exercise-hc-recognition-306b-3087",
-      "prompt": "Which written hiragana uses the ni base sign + small yo (nyo)? Compare small and full-sized kana.",
+      "prompt": "Which hiragana is “nyo”? It is ni with a small yo.",
       "options": [
         {
           "id": "option-hc-recognition-306b-3087-0",
@@ -180,12 +180,12 @@
         }
       ],
       "correctOptionId": "option-hc-recognition-306b-3087-0",
-      "explanation": "にょ is nyo: ni base sign + small yo. によ uses a full-sized kana, so it is a different spelling."
+      "explanation": "にょ is “nyo”: に with a small ょ. によ, with a full-size よ, is two separate sounds."
     },
     {
       "type": "choice",
       "id": "exercise-hc-recognition-3072-3083",
-      "prompt": "Which written hiragana uses the hi base sign + small ya (hya)? Compare small and full-sized kana.",
+      "prompt": "Which hiragana is “hya”? It is hi with a small ya.",
       "options": [
         {
           "id": "option-hc-recognition-3072-3083-0",
@@ -214,12 +214,12 @@
         }
       ],
       "correctOptionId": "option-hc-recognition-3072-3083-2",
-      "explanation": "ひゃ is hya: hi base sign + small ya. ひや uses a full-sized kana, so it is a different spelling."
+      "explanation": "ひゃ is “hya”: ひ with a small ゃ. ひや, with a full-size や, is two separate sounds."
     },
     {
       "type": "choice",
       "id": "exercise-hc-recognition-3072-3085",
-      "prompt": "Which written hiragana uses the hi base sign + small yu (hyu)? Compare small and full-sized kana.",
+      "prompt": "Which hiragana is “hyu”? It is hi with a small yu.",
       "options": [
         {
           "id": "option-hc-recognition-3072-3085-0",
@@ -248,12 +248,12 @@
         }
       ],
       "correctOptionId": "option-hc-recognition-3072-3085-0",
-      "explanation": "ひゅ is hyu: hi base sign + small yu. ひゆ uses a full-sized kana, so it is a different spelling."
+      "explanation": "ひゅ is “hyu”: ひ with a small ゅ. ひゆ, with a full-size ゆ, is two separate sounds."
     },
     {
       "type": "choice",
       "id": "exercise-hc-recognition-3072-3087",
-      "prompt": "Which written hiragana uses the hi base sign + small yo (hyo)? Compare small and full-sized kana.",
+      "prompt": "Which hiragana is “hyo”? It is hi with a small yo.",
       "options": [
         {
           "id": "option-hc-recognition-3072-3087-0",
@@ -282,12 +282,12 @@
         }
       ],
       "correctOptionId": "option-hc-recognition-3072-3087-2",
-      "explanation": "ひょ is hyo: hi base sign + small yo. ひよ uses a full-sized kana, so it is a different spelling."
+      "explanation": "ひょ is “hyo”: ひ with a small ょ. ひよ, with a full-size よ, is two separate sounds."
     },
     {
       "type": "choice",
       "id": "exercise-hc-recognition-307f-3083",
-      "prompt": "Which written hiragana uses the mi base sign + small ya (mya)? Compare small and full-sized kana.",
+      "prompt": "Which hiragana is “mya”? It is mi with a small ya.",
       "options": [
         {
           "id": "option-hc-recognition-307f-3083-0",
@@ -316,12 +316,12 @@
         }
       ],
       "correctOptionId": "option-hc-recognition-307f-3083-0",
-      "explanation": "みゃ is mya: mi base sign + small ya. みや uses a full-sized kana, so it is a different spelling."
+      "explanation": "みゃ is “mya”: み with a small ゃ. みや, with a full-size や, is two separate sounds."
     },
     {
       "type": "choice",
       "id": "exercise-hc-recognition-307f-3085",
-      "prompt": "Which written hiragana uses the mi base sign + small yu (myu)? Compare small and full-sized kana.",
+      "prompt": "Which hiragana is “myu”? It is mi with a small yu.",
       "options": [
         {
           "id": "option-hc-recognition-307f-3085-0",
@@ -350,12 +350,12 @@
         }
       ],
       "correctOptionId": "option-hc-recognition-307f-3085-2",
-      "explanation": "みゅ is myu: mi base sign + small yu. みゆ uses a full-sized kana, so it is a different spelling."
+      "explanation": "みゅ is “myu”: み with a small ゅ. みゆ, with a full-size ゆ, is two separate sounds."
     },
     {
       "type": "choice",
       "id": "exercise-hc-recognition-307f-3087",
-      "prompt": "Which written hiragana uses the mi base sign + small yo (myo)? Compare small and full-sized kana.",
+      "prompt": "Which hiragana is “myo”? It is mi with a small yo.",
       "options": [
         {
           "id": "option-hc-recognition-307f-3087-0",
@@ -384,7 +384,7 @@
         }
       ],
       "correctOptionId": "option-hc-recognition-307f-3087-0",
-      "explanation": "みょ is myo: mi base sign + small yo. みよ uses a full-sized kana, so it is a different spelling."
+      "explanation": "みょ is “myo”: み with a small ょ. みよ, with a full-size よ, is two separate sounds."
     }
   ]
 }

@@ -90,7 +90,7 @@
     {
       "type": "reading",
       "id": "exercise-hb-reading-306a",
-      "prompt": "From the Latin-letter cue below, recall and type its hiragana spelling (not romaji).",
+      "prompt": "Write this sound in hiragana.",
       "stimulus": {
         "surface": "na",
         "reading": "na",
@@ -108,12 +108,12 @@
           }
         }
       ],
-      "explanation": "The hiragana spelling for the cue na is な. Hiragana sign for the basic na reading. Only this authored kana spelling is accepted; this is not a pronunciation-equivalence test."
+      "explanation": "“na” is written な."
     },
     {
       "type": "reading",
       "id": "exercise-hb-reading-306b",
-      "prompt": "From the Latin-letter cue below, recall and type its hiragana spelling (not romaji).",
+      "prompt": "Write this sound in hiragana.",
       "stimulus": {
         "surface": "ni",
         "reading": "ni",
@@ -131,12 +131,12 @@
           }
         }
       ],
-      "explanation": "The hiragana spelling for the cue ni is に. Hiragana sign for the basic ni reading. Only this authored kana spelling is accepted; this is not a pronunciation-equivalence test."
+      "explanation": "“ni” is written に."
     },
     {
       "type": "reading",
       "id": "exercise-hb-reading-306c",
-      "prompt": "From the Latin-letter cue below, recall and type its hiragana spelling (not romaji).",
+      "prompt": "Write this sound in hiragana.",
       "stimulus": {
         "surface": "nu",
         "reading": "nu",
@@ -154,12 +154,12 @@
           }
         }
       ],
-      "explanation": "The hiragana spelling for the cue nu is ぬ. Hiragana sign for the basic nu reading. Only this authored kana spelling is accepted; this is not a pronunciation-equivalence test."
+      "explanation": "“nu” is written ぬ."
     },
     {
       "type": "reading",
       "id": "exercise-hb-reading-306d",
-      "prompt": "From the Latin-letter cue below, recall and type its hiragana spelling (not romaji).",
+      "prompt": "Write this sound in hiragana.",
       "stimulus": {
         "surface": "ne",
         "reading": "ne",
@@ -177,12 +177,12 @@
           }
         }
       ],
-      "explanation": "The hiragana spelling for the cue ne is ね. Hiragana sign for the basic ne reading. Only this authored kana spelling is accepted; this is not a pronunciation-equivalence test."
+      "explanation": "“ne” is written ね."
     },
     {
       "type": "reading",
       "id": "exercise-hb-reading-306e",
-      "prompt": "From the Latin-letter cue below, recall and type its hiragana spelling (not romaji).",
+      "prompt": "Write this sound in hiragana.",
       "stimulus": {
         "surface": "no",
         "reading": "no",
@@ -200,12 +200,12 @@
           }
         }
       ],
-      "explanation": "The hiragana spelling for the cue no is の. Hiragana sign for the basic no reading. Only this authored kana spelling is accepted; this is not a pronunciation-equivalence test."
+      "explanation": "“no” is written の."
     },
     {
       "type": "reading",
       "id": "exercise-hb-reading-306f",
-      "prompt": "From the Latin-letter cue below, recall and type its hiragana spelling (not romaji).",
+      "prompt": "Write this sound in hiragana.",
       "stimulus": {
         "surface": "ha",
         "reading": "ha",
@@ -223,12 +223,12 @@
           }
         }
       ],
-      "explanation": "The hiragana spelling for the cue ha is は. Hiragana sign for the topic particle は, written ha but pronounced wa in that use. Only this authored kana spelling is accepted; this is not a pronunciation-equivalence test."
+      "explanation": "“ha” is written は. As the topic particle, は is written ha but said wa."
     },
     {
       "type": "reading",
       "id": "exercise-hb-reading-3072",
-      "prompt": "From the Latin-letter cue below, recall and type its hiragana spelling (not romaji).",
+      "prompt": "Write this sound in hiragana.",
       "stimulus": {
         "surface": "hi",
         "reading": "hi",
@@ -246,12 +246,12 @@
           }
         }
       ],
-      "explanation": "The hiragana spelling for the cue hi is ひ. Hiragana sign for the basic hi reading. Only this authored kana spelling is accepted; this is not a pronunciation-equivalence test."
+      "explanation": "“hi” is written ひ."
     },
     {
       "type": "reading",
       "id": "exercise-hb-reading-3075",
-      "prompt": "From the Latin-letter cue below, recall and type its hiragana spelling (not romaji).",
+      "prompt": "Write this sound in hiragana.",
       "stimulus": {
         "surface": "fu",
         "reading": "fu",
@@ -269,12 +269,12 @@
           }
         }
       ],
-      "explanation": "The hiragana spelling for the cue fu is ふ. Hiragana sign for the basic fu reading. Only this authored kana spelling is accepted; this is not a pronunciation-equivalence test."
+      "explanation": "“fu” is written ふ."
     },
     {
       "type": "reading",
       "id": "exercise-hb-reading-3078",
-      "prompt": "From the Latin-letter cue below, recall and type its hiragana spelling (not romaji).",
+      "prompt": "Write this sound in hiragana.",
       "stimulus": {
         "surface": "he",
         "reading": "he",
@@ -292,12 +292,12 @@
           }
         }
       ],
-      "explanation": "The hiragana spelling for the cue he is へ. Hiragana sign for the direction particle へ, written he but pronounced e in that use. Only this authored kana spelling is accepted; this is not a pronunciation-equivalence test."
+      "explanation": "“he” is written へ. As the direction particle, へ is written he but said e."
     },
     {
       "type": "reading",
       "id": "exercise-hb-reading-307b",
-      "prompt": "From the Latin-letter cue below, recall and type its hiragana spelling (not romaji).",
+      "prompt": "Write this sound in hiragana.",
       "stimulus": {
         "surface": "ho",
         "reading": "ho",
@@ -315,7 +315,7 @@
           }
         }
       ],
-      "explanation": "The hiragana spelling for the cue ho is ほ. Hiragana sign for the basic ho reading. Only this authored kana spelling is accepted; this is not a pronunciation-equivalence test."
+      "explanation": "“ho” is written ほ."
     }
   ]
 }

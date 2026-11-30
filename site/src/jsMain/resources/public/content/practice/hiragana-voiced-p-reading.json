@@ -55,7 +55,7 @@
     {
       "type": "reading",
       "id": "exercise-hv-reading-3071",
-      "prompt": "From the Latin-letter cue below, type its hiragana spelling (not romaji). For same-sound signs use the specified base sign.",
+      "prompt": "Write this sound in hiragana.",
       "stimulus": {
         "surface": "pa",
         "reading": "pa",
@@ -73,12 +73,12 @@
           }
         }
       ],
-      "explanation": "pa is written ぱ. Hiragana sign for the semi-voiced pa reading. Only this authored kana spelling is accepted, not a sound-alike."
+      "explanation": "“pa” is written ぱ: は with the small circle ゜."
     },
     {
       "type": "reading",
       "id": "exercise-hv-reading-3074",
-      "prompt": "From the Latin-letter cue below, type its hiragana spelling (not romaji). For same-sound signs use the specified base sign.",
+      "prompt": "Write this sound in hiragana.",
       "stimulus": {
         "surface": "pi",
         "reading": "pi",
@@ -96,12 +96,12 @@
           }
         }
       ],
-      "explanation": "pi is written ぴ. Hiragana sign for the semi-voiced pi reading. Only this authored kana spelling is accepted, not a sound-alike."
+      "explanation": "“pi” is written ぴ: ひ with the small circle ゜."
     },
     {
       "type": "reading",
       "id": "exercise-hv-reading-3077",
-      "prompt": "From the Latin-letter cue below, type its hiragana spelling (not romaji). For same-sound signs use the specified base sign.",
+      "prompt": "Write this sound in hiragana.",
       "stimulus": {
         "surface": "pu",
         "reading": "pu",
@@ -119,12 +119,12 @@
           }
         }
       ],
-      "explanation": "pu is written ぷ. Hiragana sign for the semi-voiced pu reading. Only this authored kana spelling is accepted, not a sound-alike."
+      "explanation": "“pu” is written ぷ: ふ with the small circle ゜."
     },
     {
       "type": "reading",
       "id": "exercise-hv-reading-307a",
-      "prompt": "From the Latin-letter cue below, type its hiragana spelling (not romaji). For same-sound signs use the specified base sign.",
+      "prompt": "Write this sound in hiragana.",
       "stimulus": {
         "surface": "pe",
         "reading": "pe",
@@ -142,12 +142,12 @@
           }
         }
       ],
-      "explanation": "pe is written ぺ. Hiragana sign for the semi-voiced pe reading. Only this authored kana spelling is accepted, not a sound-alike."
+      "explanation": "“pe” is written ぺ: へ with the small circle ゜."
     },
     {
       "type": "reading",
       "id": "exercise-hv-reading-307d",
-      "prompt": "From the Latin-letter cue below, type its hiragana spelling (not romaji). For same-sound signs use the specified base sign.",
+      "prompt": "Write this sound in hiragana.",
       "stimulus": {
         "surface": "po",
         "reading": "po",
@@ -165,7 +165,7 @@
           }
         }
       ],
-      "explanation": "po is written ぽ. Hiragana sign for the semi-voiced po reading. Only this authored kana spelling is accepted, not a sound-alike."
+      "explanation": "“po” is written ぽ: ほ with the small circle ゜."
     }
   ]
 }

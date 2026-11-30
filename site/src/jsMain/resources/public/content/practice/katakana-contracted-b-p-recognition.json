@@ -62,8 +62,8 @@
     {
       "type": "choice",
       "id": "exercise-kc-recognition-30d3-30e3",
-      "prompt": "Which katakana spelling uses the ビ base sign + small ya (bya)? Compare small and full-sized kana.",
-      "explanation": "ビャ is the contracted bya spelling. Small ャ joins ビ; ビヤ uses full-sized ヤ. These written forms are not interchangeable.",
+      "prompt": "Which katakana is “bya”? It is ビ with a small ya.",
+      "explanation": "ビャ is “bya”: ビ with a small ャ. ビヤ, with a full-size ヤ, is two separate sounds.",
       "options": [
         {
           "id": "option-kc-30d3-30e3-0",
@@ -96,8 +96,8 @@
     {
       "type": "choice",
       "id": "exercise-kc-recognition-30d3-30e5",
-      "prompt": "Which katakana spelling uses the ビ base sign + small yu (byu)? Compare small and full-sized kana.",
-      "explanation": "ビュ is the contracted byu spelling. Small ュ joins ビ; ビユ uses full-sized ユ. These written forms are not interchangeable.",
+      "prompt": "Which katakana is “byu”? It is ビ with a small yu.",
+      "explanation": "ビュ is “byu”: ビ with a small ュ. ビユ, with a full-size ユ, is two separate sounds.",
       "options": [
         {
           "id": "option-kc-30d3-30e5-0",
@@ -130,8 +130,8 @@
     {
       "type": "choice",
       "id": "exercise-kc-recognition-30d3-30e7",
-      "prompt": "Which katakana spelling uses the ビ base sign + small yo (byo)? Compare small and full-sized kana.",
-      "explanation": "ビョ is the contracted byo spelling. Small ョ joins ビ; ビヨ uses full-sized ヨ. These written forms are not interchangeable.",
+      "prompt": "Which katakana is “byo”? It is ビ with a small yo.",
+      "explanation": "ビョ is “byo”: ビ with a small ョ. ビヨ, with a full-size ヨ, is two separate sounds.",
       "options": [
         {
           "id": "option-kc-30d3-30e7-0",
@@ -164,8 +164,8 @@
     {
       "type": "choice",
       "id": "exercise-kc-recognition-30d4-30e3",
-      "prompt": "Which katakana spelling uses the ピ base sign + small ya (pya)? Compare small and full-sized kana.",
-      "explanation": "ピャ is the contracted pya spelling. Small ャ joins ピ; ピヤ uses full-sized ヤ. These written forms are not interchangeable.",
+      "prompt": "Which katakana is “pya”? It is ピ with a small ya.",
+      "explanation": "ピャ is “pya”: ピ with a small ャ. ピヤ, with a full-size ヤ, is two separate sounds.",
       "options": [
         {
           "id": "option-kc-30d4-30e3-0",
@@ -198,8 +198,8 @@
     {
       "type": "choice",
       "id": "exercise-kc-recognition-30d4-30e5",
-      "prompt": "Which katakana spelling uses the ピ base sign + small yu (pyu)? Compare small and full-sized kana.",
-      "explanation": "ピュ is the contracted pyu spelling. Small ュ joins ピ; ピユ uses full-sized ユ. These written forms are not interchangeable.",
+      "prompt": "Which katakana is “pyu”? It is ピ with a small yu.",
+      "explanation": "ピュ is “pyu”: ピ with a small ュ. ピユ, with a full-size ユ, is two separate sounds.",
       "options": [
         {
           "id": "option-kc-30d4-30e5-0",
@@ -232,8 +232,8 @@
     {
       "type": "choice",
       "id": "exercise-kc-recognition-30d4-30e7",
-      "prompt": "Which katakana spelling uses the ピ base sign + small yo (pyo)? Compare small and full-sized kana.",
-      "explanation": "ピョ is the contracted pyo spelling. Small ョ joins ピ; ピヨ uses full-sized ヨ. These written forms are not interchangeable.",
+      "prompt": "Which katakana is “pyo”? It is ピ with a small yo.",
+      "explanation": "ピョ is “pyo”: ピ with a small ョ. ピヨ, with a full-size ヨ, is two separate sounds.",
       "options": [
         {
           "id": "option-kc-30d4-30e7-0",

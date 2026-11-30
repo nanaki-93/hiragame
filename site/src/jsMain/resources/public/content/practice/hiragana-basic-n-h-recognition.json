@@ -90,7 +90,7 @@
     {
       "type": "choice",
       "id": "exercise-hb-recognition-306a",
-      "prompt": "Which hiragana sign has the basic reading conventionally written na in romaji?",
+      "prompt": "Which hiragana is “na”?",
       "options": [
         {
           "id": "option-hb-306a-for-306a",
@@ -121,12 +121,12 @@
         }
       ],
       "correctOptionId": "option-hb-306a-for-306a",
-      "explanation": "な is the hiragana spelling for this target. Hiragana sign for the basic na reading. Other spellings are not interchangeable just because a sound can overlap in context."
+      "explanation": "な is “na”."
     },
     {
       "type": "choice",
       "id": "exercise-hb-recognition-306b",
-      "prompt": "Which hiragana sign has the basic reading conventionally written ni in romaji?",
+      "prompt": "Which hiragana is “ni”?",
       "options": [
         {
           "id": "option-hb-306c-for-306b",
@@ -157,12 +157,12 @@
         }
       ],
       "correctOptionId": "option-hb-306b-for-306b",
-      "explanation": "に is the hiragana spelling for this target. Hiragana sign for the basic ni reading. Other spellings are not interchangeable just because a sound can overlap in context."
+      "explanation": "に is “ni”."
     },
     {
       "type": "choice",
       "id": "exercise-hb-recognition-306c",
-      "prompt": "Which hiragana sign has the basic reading conventionally written nu in romaji?",
+      "prompt": "Which hiragana is “nu”?",
       "options": [
         {
           "id": "option-hb-306e-for-306c",
@@ -193,12 +193,12 @@
         }
       ],
       "correctOptionId": "option-hb-306c-for-306c",
-      "explanation": "ぬ is the hiragana spelling for this target. Hiragana sign for the basic nu reading. Other spellings are not interchangeable just because a sound can overlap in context."
+      "explanation": "ぬ is “nu”."
     },
     {
       "type": "choice",
       "id": "exercise-hb-recognition-306d",
-      "prompt": "Which hiragana sign has the basic reading conventionally written ne in romaji?",
+      "prompt": "Which hiragana is “ne”?",
       "options": [
         {
           "id": "option-hb-306d-for-306d",
@@ -229,12 +229,12 @@
         }
       ],
       "correctOptionId": "option-hb-306d-for-306d",
-      "explanation": "ね is the hiragana spelling for this target. Hiragana sign for the basic ne reading. Other spellings are not interchangeable just because a sound can overlap in context."
+      "explanation": "ね is “ne”."
     },
     {
       "type": "choice",
       "id": "exercise-hb-recognition-306e",
-      "prompt": "Which hiragana sign has the basic reading conventionally written no in romaji?",
+      "prompt": "Which hiragana is “no”?",
       "options": [
         {
           "id": "option-hb-306f-for-306e",
@@ -265,12 +265,12 @@
         }
       ],
       "correctOptionId": "option-hb-306e-for-306e",
-      "explanation": "の is the hiragana spelling for this target. Hiragana sign for the basic no reading. Other spellings are not interchangeable just because a sound can overlap in context."
+      "explanation": "の is “no”."
     },
     {
       "type": "choice",
       "id": "exercise-hb-recognition-306f",
-      "prompt": "Choose the hiragana spelling of the topic particle (pronounced /wa/ there), not the independent wa sign.",
+      "prompt": "Which hiragana writes the topic particle? It is said “wa” there, but it is not the usual wa sign.",
       "options": [
         {
           "id": "option-hb-306a-for-306f",
@@ -301,12 +301,12 @@
         }
       ],
       "correctOptionId": "option-hb-306f-for-306f",
-      "explanation": "は is the hiragana spelling for this target. Hiragana sign for the topic particle は, written ha but pronounced wa in that use. Other spellings are not interchangeable just because a sound can overlap in context."
+      "explanation": "は is “ha”. As the topic particle, は is written ha but said wa."
     },
     {
       "type": "choice",
       "id": "exercise-hb-recognition-3072",
-      "prompt": "Which hiragana sign has the basic reading conventionally written hi in romaji?",
+      "prompt": "Which hiragana is “hi”?",
       "options": [
         {
           "id": "option-hb-3072-for-3072",
@@ -337,12 +337,12 @@
         }
       ],
       "correctOptionId": "option-hb-3072-for-3072",
-      "explanation": "ひ is the hiragana spelling for this target. Hiragana sign for the basic hi reading. Other spellings are not interchangeable just because a sound can overlap in context."
+      "explanation": "ひ is “hi”."
     },
     {
       "type": "choice",
       "id": "exercise-hb-recognition-3075",
-      "prompt": "Which hiragana sign has the basic reading conventionally written fu in romaji?",
+      "prompt": "Which hiragana is “fu”?",
       "options": [
         {
           "id": "option-hb-3078-for-3075",
@@ -373,12 +373,12 @@
         }
       ],
       "correctOptionId": "option-hb-3075-for-3075",
-      "explanation": "ふ is the hiragana spelling for this target. Hiragana sign for the basic fu reading. Other spellings are not interchangeable just because a sound can overlap in context."
+      "explanation": "ふ is “fu”."
     },
     {
       "type": "choice",
       "id": "exercise-hb-recognition-3078",
-      "prompt": "Choose the hiragana spelling of the direction particle (pronounced /e/ there), not the independent e sign.",
+      "prompt": "Which hiragana writes the direction particle? It is said “e” there, but it is not the usual e sign.",
       "options": [
         {
           "id": "option-hb-306a-for-3078",
@@ -409,12 +409,12 @@
         }
       ],
       "correctOptionId": "option-hb-3078-for-3078",
-      "explanation": "へ is the hiragana spelling for this target. Hiragana sign for the direction particle へ, written he but pronounced e in that use. Other spellings are not interchangeable just because a sound can overlap in context."
+      "explanation": "へ is “he”. As the direction particle, へ is written he but said e."
     },
     {
       "type": "choice",
       "id": "exercise-hb-recognition-307b",
-      "prompt": "Which hiragana sign has the basic reading conventionally written ho in romaji?",
+      "prompt": "Which hiragana is “ho”?",
       "options": [
         {
           "id": "option-hb-307b-for-307b",
@@ -445,7 +445,7 @@
         }
       ],
       "correctOptionId": "option-hb-307b-for-307b",
-      "explanation": "ほ is the hiragana spelling for this target. Hiragana sign for the basic ho reading. Other spellings are not interchangeable just because a sound can overlap in context."
+      "explanation": "ほ is “ho”."
     }
   ]
 }

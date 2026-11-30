@@ -76,7 +76,7 @@
     {
       "type": "reading",
       "id": "exercise-hb-reading-307e",
-      "prompt": "From the Latin-letter cue below, recall and type its hiragana spelling (not romaji).",
+      "prompt": "Write this sound in hiragana.",
       "stimulus": {
         "surface": "ma",
         "reading": "ma",
@@ -94,12 +94,12 @@
           }
         }
       ],
-      "explanation": "The hiragana spelling for the cue ma is ま. Hiragana sign for the basic ma reading. Only this authored kana spelling is accepted; this is not a pronunciation-equivalence test."
+      "explanation": "“ma” is written ま."
     },
     {
       "type": "reading",
       "id": "exercise-hb-reading-307f",
-      "prompt": "From the Latin-letter cue below, recall and type its hiragana spelling (not romaji).",
+      "prompt": "Write this sound in hiragana.",
       "stimulus": {
         "surface": "mi",
         "reading": "mi",
@@ -117,12 +117,12 @@
           }
         }
       ],
-      "explanation": "The hiragana spelling for the cue mi is み. Hiragana sign for the basic mi reading. Only this authored kana spelling is accepted; this is not a pronunciation-equivalence test."
+      "explanation": "“mi” is written み."
     },
     {
       "type": "reading",
       "id": "exercise-hb-reading-3080",
-      "prompt": "From the Latin-letter cue below, recall and type its hiragana spelling (not romaji).",
+      "prompt": "Write this sound in hiragana.",
       "stimulus": {
         "surface": "mu",
         "reading": "mu",
@@ -140,12 +140,12 @@
           }
         }
       ],
-      "explanation": "The hiragana spelling for the cue mu is む. Hiragana sign for the basic mu reading. Only this authored kana spelling is accepted; this is not a pronunciation-equivalence test."
+      "explanation": "“mu” is written む."
     },
     {
       "type": "reading",
       "id": "exercise-hb-reading-3081",
-      "prompt": "From the Latin-letter cue below, recall and type its hiragana spelling (not romaji).",
+      "prompt": "Write this sound in hiragana.",
       "stimulus": {
         "surface": "me",
         "reading": "me",
@@ -163,12 +163,12 @@
           }
         }
       ],
-      "explanation": "The hiragana spelling for the cue me is め. Hiragana sign for the basic me reading. Only this authored kana spelling is accepted; this is not a pronunciation-equivalence test."
+      "explanation": "“me” is written め."
     },
     {
       "type": "reading",
       "id": "exercise-hb-reading-3082",
-      "prompt": "From the Latin-letter cue below, recall and type its hiragana spelling (not romaji).",
+      "prompt": "Write this sound in hiragana.",
       "stimulus": {
         "surface": "mo",
         "reading": "mo",
@@ -186,12 +186,12 @@
           }
         }
       ],
-      "explanation": "The hiragana spelling for the cue mo is も. Hiragana sign for the basic mo reading. Only this authored kana spelling is accepted; this is not a pronunciation-equivalence test."
+      "explanation": "“mo” is written も."
     },
     {
       "type": "reading",
       "id": "exercise-hb-reading-3084",
-      "prompt": "From the Latin-letter cue below, recall and type its hiragana spelling (not romaji).",
+      "prompt": "Write this sound in hiragana.",
       "stimulus": {
         "surface": "ya",
         "reading": "ya",
@@ -209,12 +209,12 @@
           }
         }
       ],
-      "explanation": "The hiragana spelling for the cue ya is や. Hiragana sign for the basic ya reading. Only this authored kana spelling is accepted; this is not a pronunciation-equivalence test."
+      "explanation": "“ya” is written や."
     },
     {
       "type": "reading",
       "id": "exercise-hb-reading-3086",
-      "prompt": "From the Latin-letter cue below, recall and type its hiragana spelling (not romaji).",
+      "prompt": "Write this sound in hiragana.",
       "stimulus": {
         "surface": "yu",
         "reading": "yu",
@@ -232,12 +232,12 @@
           }
         }
       ],
-      "explanation": "The hiragana spelling for the cue yu is ゆ. Hiragana sign for the basic yu reading. Only this authored kana spelling is accepted; this is not a pronunciation-equivalence test."
+      "explanation": "“yu” is written ゆ."
     },
     {
       "type": "reading",
       "id": "exercise-hb-reading-3088",
-      "prompt": "From the Latin-letter cue below, recall and type its hiragana spelling (not romaji).",
+      "prompt": "Write this sound in hiragana.",
       "stimulus": {
         "surface": "yo",
         "reading": "yo",
@@ -255,7 +255,7 @@
           }
         }
       ],
-      "explanation": "The hiragana spelling for the cue yo is よ. Hiragana sign for the basic yo reading. Only this authored kana spelling is accepted; this is not a pronunciation-equivalence test."
+      "explanation": "“yo” is written よ."
     }
   ]
 }

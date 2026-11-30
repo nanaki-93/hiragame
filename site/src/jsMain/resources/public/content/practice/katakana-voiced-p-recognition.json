@@ -55,7 +55,7 @@
     {
       "type": "choice",
       "id": "exercise-kv-recognition-30d1",
-      "prompt": "Which katakana sign matches the conventional pa spelling cue?",
+      "prompt": "Which katakana is “pa”? Look for the small circle (゜).",
       "options": [
         {
           "id": "option-kv-30d1-for-30d1",
@@ -86,12 +86,12 @@
         }
       ],
       "correctOptionId": "option-kv-30d1-for-30d1",
-      "explanation": "The written target is パ. Katakana semi-voiced sign conventionally cued as pa. Only this option ID is correct; similar-sounding spellings are not interchangeable."
+      "explanation": "パ is “pa”: ハ with the small circle ゜."
     },
     {
       "type": "choice",
       "id": "exercise-kv-recognition-30d4",
-      "prompt": "Which katakana sign matches the conventional pi spelling cue?",
+      "prompt": "Which katakana is “pi”? Look for the small circle (゜).",
       "options": [
         {
           "id": "option-kv-30d4-for-30d4",
@@ -122,12 +122,12 @@
         }
       ],
       "correctOptionId": "option-kv-30d4-for-30d4",
-      "explanation": "The written target is ピ. Katakana semi-voiced sign conventionally cued as pi. Only this option ID is correct; similar-sounding spellings are not interchangeable."
+      "explanation": "ピ is “pi”: ヒ with the small circle ゜."
     },
     {
       "type": "choice",
       "id": "exercise-kv-recognition-30d7",
-      "prompt": "Which katakana sign matches the conventional pu spelling cue?",
+      "prompt": "Which katakana is “pu”? Look for the small circle (゜).",
       "options": [
         {
           "id": "option-kv-30d7-for-30d7",
@@ -158,12 +158,12 @@
         }
       ],
       "correctOptionId": "option-kv-30d7-for-30d7",
-      "explanation": "The written target is プ. Katakana semi-voiced sign conventionally cued as pu. Only this option ID is correct; similar-sounding spellings are not interchangeable."
+      "explanation": "プ is “pu”: フ with the small circle ゜."
     },
     {
       "type": "choice",
       "id": "exercise-kv-recognition-30da",
-      "prompt": "Which katakana sign matches the conventional pe spelling cue?",
+      "prompt": "Which katakana is “pe”? Look for the small circle (゜).",
       "options": [
         {
           "id": "option-kv-30da-for-30da",
@@ -194,12 +194,12 @@
         }
       ],
       "correctOptionId": "option-kv-30da-for-30da",
-      "explanation": "The written target is ペ. Katakana semi-voiced sign conventionally cued as pe. Only this option ID is correct; similar-sounding spellings are not interchangeable."
+      "explanation": "ペ is “pe”: ヘ with the small circle ゜."
     },
     {
       "type": "choice",
       "id": "exercise-kv-recognition-30dd",
-      "prompt": "Which katakana sign matches the conventional po spelling cue?",
+      "prompt": "Which katakana is “po”? Look for the small circle (゜).",
       "options": [
         {
           "id": "option-kv-30dd-for-30dd",
@@ -230,7 +230,7 @@
         }
       ],
       "correctOptionId": "option-kv-30dd-for-30dd",
-      "explanation": "The written target is ポ. Katakana semi-voiced sign conventionally cued as po. Only this option ID is correct; similar-sounding spellings are not interchangeable."
+      "explanation": "ポ is “po”: ホ with the small circle ゜."
     }
   ]
 }

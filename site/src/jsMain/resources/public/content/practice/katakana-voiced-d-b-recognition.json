@@ -90,7 +90,7 @@
     {
       "type": "choice",
       "id": "exercise-kv-recognition-30c0",
-      "prompt": "Which katakana sign matches the conventional da spelling cue?",
+      "prompt": "Which katakana is “da”?",
       "options": [
         {
           "id": "option-kv-30c0-for-30c0",
@@ -121,12 +121,12 @@
         }
       ],
       "correctOptionId": "option-kv-30c0-for-30c0",
-      "explanation": "The written target is ダ. Katakana voiced sign conventionally cued as da. Only this option ID is correct; similar-sounding spellings are not interchangeable."
+      "explanation": "ダ is “da”: タ with the voiced mark ゛."
     },
     {
       "type": "choice",
       "id": "exercise-kv-recognition-30c2",
-      "prompt": "Which katakana is the voiced spelling of the chi base sign? Choose by written base, not sound alone.",
+      "prompt": "Which katakana is the chi sign with the voiced mark (゛)? Two signs share this sound, so go by the spelling.",
       "options": [
         {
           "id": "option-kv-30c2-for-30c2",
@@ -157,12 +157,12 @@
         }
       ],
       "correctOptionId": "option-kv-30c2-for-30c2",
-      "explanation": "The written target is ヂ. Katakana ヂ is the voiced spelling of チ (the chi base sign); sound alone does not fix its spelling. Only this option ID is correct; similar-sounding spellings are not interchangeable."
+      "explanation": "ヂ is “di”. ヂ is チ with the voiced mark ゛. ジ sounds the same but is built on シ."
     },
     {
       "type": "choice",
       "id": "exercise-kv-recognition-30c5",
-      "prompt": "Which katakana is the voiced spelling of the tsu base sign? Choose by written base, not sound alone.",
+      "prompt": "Which katakana is the tsu sign with the voiced mark (゛)? Two signs share this sound, so go by the spelling.",
       "options": [
         {
           "id": "option-kv-30c5-for-30c5",
@@ -193,12 +193,12 @@
         }
       ],
       "correctOptionId": "option-kv-30c5-for-30c5",
-      "explanation": "The written target is ヅ. Katakana ヅ is the voiced spelling of ツ (the tsu base sign); sound alone does not fix its spelling. Only this option ID is correct; similar-sounding spellings are not interchangeable."
+      "explanation": "ヅ is “du”. ヅ is ツ with the voiced mark ゛. ズ sounds the same but is built on ス."
     },
     {
       "type": "choice",
       "id": "exercise-kv-recognition-30c7",
-      "prompt": "Which katakana sign matches the conventional de spelling cue?",
+      "prompt": "Which katakana is “de”?",
       "options": [
         {
           "id": "option-kv-30c7-for-30c7",
@@ -229,12 +229,12 @@
         }
       ],
       "correctOptionId": "option-kv-30c7-for-30c7",
-      "explanation": "The written target is デ. Katakana voiced sign conventionally cued as de. Only this option ID is correct; similar-sounding spellings are not interchangeable."
+      "explanation": "デ is “de”: テ with the voiced mark ゛."
     },
     {
       "type": "choice",
       "id": "exercise-kv-recognition-30c9",
-      "prompt": "Which katakana sign matches the conventional do spelling cue?",
+      "prompt": "Which katakana is “do”?",
       "options": [
         {
           "id": "option-kv-30c9-for-30c9",
@@ -265,12 +265,12 @@
         }
       ],
       "correctOptionId": "option-kv-30c9-for-30c9",
-      "explanation": "The written target is ド. Katakana voiced sign conventionally cued as do. Only this option ID is correct; similar-sounding spellings are not interchangeable."
+      "explanation": "ド is “do”: ト with the voiced mark ゛."
     },
     {
       "type": "choice",
       "id": "exercise-kv-recognition-30d0",
-      "prompt": "Which katakana sign matches the conventional ba spelling cue?",
+      "prompt": "Which katakana is “ba”?",
       "options": [
         {
           "id": "option-kv-30d0-for-30d0",
@@ -301,12 +301,12 @@
         }
       ],
       "correctOptionId": "option-kv-30d0-for-30d0",
-      "explanation": "The written target is バ. Katakana voiced sign conventionally cued as ba. Only this option ID is correct; similar-sounding spellings are not interchangeable."
+      "explanation": "バ is “ba”: ハ with the voiced mark ゛."
     },
     {
       "type": "choice",
       "id": "exercise-kv-recognition-30d3",
-      "prompt": "Which katakana sign matches the conventional bi spelling cue?",
+      "prompt": "Which katakana is “bi”?",
       "options": [
         {
           "id": "option-kv-30d3-for-30d3",
@@ -337,12 +337,12 @@
         }
       ],
       "correctOptionId": "option-kv-30d3-for-30d3",
-      "explanation": "The written target is ビ. Katakana voiced sign conventionally cued as bi. Only this option ID is correct; similar-sounding spellings are not interchangeable."
+      "explanation": "ビ is “bi”: ヒ with the voiced mark ゛."
     },
     {
       "type": "choice",
       "id": "exercise-kv-recognition-30d6",
-      "prompt": "Which katakana sign matches the conventional bu spelling cue?",
+      "prompt": "Which katakana is “bu”?",
       "options": [
         {
           "id": "option-kv-30d6-for-30d6",
@@ -373,12 +373,12 @@
         }
       ],
       "correctOptionId": "option-kv-30d6-for-30d6",
-      "explanation": "The written target is ブ. Katakana voiced sign conventionally cued as bu. Only this option ID is correct; similar-sounding spellings are not interchangeable."
+      "explanation": "ブ is “bu”: フ with the voiced mark ゛."
     },
     {
       "type": "choice",
       "id": "exercise-kv-recognition-30d9",
-      "prompt": "Which katakana sign matches the conventional be spelling cue?",
+      "prompt": "Which katakana is “be”?",
       "options": [
         {
           "id": "option-kv-30d9-for-30d9",
@@ -409,12 +409,12 @@
         }
       ],
       "correctOptionId": "option-kv-30d9-for-30d9",
-      "explanation": "The written target is ベ. Katakana voiced sign conventionally cued as be. Only this option ID is correct; similar-sounding spellings are not interchangeable."
+      "explanation": "ベ is “be”: ヘ with the voiced mark ゛."
     },
     {
       "type": "choice",
       "id": "exercise-kv-recognition-30dc",
-      "prompt": "Which katakana sign matches the conventional bo spelling cue?",
+      "prompt": "Which katakana is “bo”?",
       "options": [
         {
           "id": "option-kv-30dc-for-30dc",
@@ -445,7 +445,7 @@
         }
       ],
       "correctOptionId": "option-kv-30dc-for-30dc",
-      "explanation": "The written target is ボ. Katakana voiced sign conventionally cued as bo. Only this option ID is correct; similar-sounding spellings are not interchangeable."
+      "explanation": "ボ is “bo”: ホ with the voiced mark ゛."
     }
   ]
 }

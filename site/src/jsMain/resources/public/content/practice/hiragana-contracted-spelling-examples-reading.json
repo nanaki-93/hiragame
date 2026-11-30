@@ -87,7 +87,7 @@
           }
         }
       ],
-      "explanation": "こうこう means high school. Both long o spellings in this word use おう; do not replace う with お. The contrast こおこう is not accepted."
+      "explanation": "こうこう means high school. Both long o spellings in this word use おう; do not replace う with お. Not こおこう."
     },
     {
       "type": "reading",
@@ -110,7 +110,7 @@
           }
         }
       ],
-      "explanation": "おおきい means large; big. The first long o here is written おお, not おう. The contrast おうきい is not accepted."
+      "explanation": "おおきい means large; big. The first long o here is written おお, not おう. Not おうきい."
     },
     {
       "type": "reading",
@@ -133,7 +133,7 @@
           }
         }
       ],
-      "explanation": "かった means bought (past of かう). The small っ doubles the following consonant; かた is a different spelling. The contrast かた is not accepted."
+      "explanation": "かった means bought (past of かう). The small っ doubles the following consonant; かた is a different spelling."
     },
     {
       "type": "reading",
@@ -156,7 +156,7 @@
           }
         }
       ],
-      "explanation": "しゃしん means photograph. Small ゃ combines with し; full-sized や would change the spelling. The contrast しやしん is not accepted."
+      "explanation": "しゃしん means photograph. Small ゃ combines with し; full-sized や would change the spelling. Not しやしん."
     },
     {
       "type": "reading",
@@ -179,7 +179,7 @@
           }
         }
       ],
-      "explanation": "きゃく means guest. Small ゃ combines with き; full-sized や would change the spelling. The contrast きやく is not accepted."
+      "explanation": "きゃく means guest. Small ゃ combines with き; full-sized や would change the spelling. Not きやく."
     },
     {
       "type": "reading",
@@ -202,7 +202,7 @@
           }
         }
       ],
-      "explanation": "きゅう means nine. Small ゅ combines with き; full-sized ゆ would change the spelling. The contrast きゆう is not accepted."
+      "explanation": "きゅう means nine. Small ゅ combines with き; full-sized ゆ would change the spelling. Not きゆう."
     },
     {
       "type": "reading",
@@ -225,7 +225,7 @@
           }
         }
       ],
-      "explanation": "きょう means today. Small ょ combines with き; full-sized よ would change the spelling. The contrast きよう is not accepted."
+      "explanation": "きょう means today. Small ょ combines with き; full-sized よ would change the spelling. Not きよう."
     }
   ]
 }

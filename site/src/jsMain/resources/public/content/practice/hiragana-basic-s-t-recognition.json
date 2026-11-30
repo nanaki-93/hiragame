@@ -90,7 +90,7 @@
     {
       "type": "choice",
       "id": "exercise-hb-recognition-3055",
-      "prompt": "Which hiragana sign has the basic reading conventionally written sa in romaji?",
+      "prompt": "Which hiragana is “sa”?",
       "options": [
         {
           "id": "option-hb-3055-for-3055",
@@ -121,12 +121,12 @@
         }
       ],
       "correctOptionId": "option-hb-3055-for-3055",
-      "explanation": "さ is the hiragana spelling for this target. Hiragana sign for the basic sa reading. Other spellings are not interchangeable just because a sound can overlap in context."
+      "explanation": "さ is “sa”."
     },
     {
       "type": "choice",
       "id": "exercise-hb-recognition-3057",
-      "prompt": "Which hiragana sign has the basic reading conventionally written shi in romaji?",
+      "prompt": "Which hiragana is “shi”?",
       "options": [
         {
           "id": "option-hb-3059-for-3057",
@@ -157,12 +157,12 @@
         }
       ],
       "correctOptionId": "option-hb-3057-for-3057",
-      "explanation": "し is the hiragana spelling for this target. Hiragana sign for the basic shi reading. Other spellings are not interchangeable just because a sound can overlap in context."
+      "explanation": "し is “shi”."
     },
     {
       "type": "choice",
       "id": "exercise-hb-recognition-3059",
-      "prompt": "Which hiragana sign has the basic reading conventionally written su in romaji?",
+      "prompt": "Which hiragana is “su”?",
       "options": [
         {
           "id": "option-hb-305d-for-3059",
@@ -193,12 +193,12 @@
         }
       ],
       "correctOptionId": "option-hb-3059-for-3059",
-      "explanation": "す is the hiragana spelling for this target. Hiragana sign for the basic su reading. Other spellings are not interchangeable just because a sound can overlap in context."
+      "explanation": "す is “su”."
     },
     {
       "type": "choice",
       "id": "exercise-hb-recognition-305b",
-      "prompt": "Which hiragana sign has the basic reading conventionally written se in romaji?",
+      "prompt": "Which hiragana is “se”?",
       "options": [
         {
           "id": "option-hb-305b-for-305b",
@@ -229,12 +229,12 @@
         }
       ],
       "correctOptionId": "option-hb-305b-for-305b",
-      "explanation": "せ is the hiragana spelling for this target. Hiragana sign for the basic se reading. Other spellings are not interchangeable just because a sound can overlap in context."
+      "explanation": "せ is “se”."
     },
     {
       "type": "choice",
       "id": "exercise-hb-recognition-305d",
-      "prompt": "Which hiragana sign has the basic reading conventionally written so in romaji?",
+      "prompt": "Which hiragana is “so”?",
       "options": [
         {
           "id": "option-hb-305f-for-305d",
@@ -265,12 +265,12 @@
         }
       ],
       "correctOptionId": "option-hb-305d-for-305d",
-      "explanation": "そ is the hiragana spelling for this target. Hiragana sign for the basic so reading. Other spellings are not interchangeable just because a sound can overlap in context."
+      "explanation": "そ is “so”."
     },
     {
       "type": "choice",
       "id": "exercise-hb-recognition-305f",
-      "prompt": "Which hiragana sign has the basic reading conventionally written ta in romaji?",
+      "prompt": "Which hiragana is “ta”?",
       "options": [
         {
           "id": "option-hb-3064-for-305f",
@@ -301,12 +301,12 @@
         }
       ],
       "correctOptionId": "option-hb-305f-for-305f",
-      "explanation": "た is the hiragana spelling for this target. Hiragana sign for the basic ta reading. Other spellings are not interchangeable just because a sound can overlap in context."
+      "explanation": "た is “ta”."
     },
     {
       "type": "choice",
       "id": "exercise-hb-recognition-3061",
-      "prompt": "Which hiragana sign has the basic reading conventionally written chi in romaji?",
+      "prompt": "Which hiragana is “chi”?",
       "options": [
         {
           "id": "option-hb-3061-for-3061",
@@ -337,12 +337,12 @@
         }
       ],
       "correctOptionId": "option-hb-3061-for-3061",
-      "explanation": "ち is the hiragana spelling for this target. Hiragana sign for the basic chi reading. Other spellings are not interchangeable just because a sound can overlap in context."
+      "explanation": "ち is “chi”."
     },
     {
       "type": "choice",
       "id": "exercise-hb-recognition-3064",
-      "prompt": "Which hiragana sign has the basic reading conventionally written tsu in romaji?",
+      "prompt": "Which hiragana is “tsu”?",
       "options": [
         {
           "id": "option-hb-3066-for-3064",
@@ -373,12 +373,12 @@
         }
       ],
       "correctOptionId": "option-hb-3064-for-3064",
-      "explanation": "つ is the hiragana spelling for this target. Hiragana sign for the basic tsu reading. Other spellings are not interchangeable just because a sound can overlap in context."
+      "explanation": "つ is “tsu”."
     },
     {
       "type": "choice",
       "id": "exercise-hb-recognition-3066",
-      "prompt": "Which hiragana sign has the basic reading conventionally written te in romaji?",
+      "prompt": "Which hiragana is “te”?",
       "options": [
         {
           "id": "option-hb-3055-for-3066",
@@ -409,12 +409,12 @@
         }
       ],
       "correctOptionId": "option-hb-3066-for-3066",
-      "explanation": "て is the hiragana spelling for this target. Hiragana sign for the basic te reading. Other spellings are not interchangeable just because a sound can overlap in context."
+      "explanation": "て is “te”."
     },
     {
       "type": "choice",
       "id": "exercise-hb-recognition-3068",
-      "prompt": "Which hiragana sign has the basic reading conventionally written to in romaji?",
+      "prompt": "Which hiragana is “to”?",
       "options": [
         {
           "id": "option-hb-3068-for-3068",
@@ -445,7 +445,7 @@
         }
       ],
       "correctOptionId": "option-hb-3068-for-3068",
-      "explanation": "と is the hiragana spelling for this target. Hiragana sign for the basic to reading. Other spellings are not interchangeable just because a sound can overlap in context."
+      "explanation": "と is “to”."
     }
   ]
 }

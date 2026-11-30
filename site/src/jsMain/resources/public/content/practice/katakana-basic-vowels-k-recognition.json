@@ -90,7 +90,7 @@
     {
       "type": "choice",
       "id": "exercise-kb-recognition-30a2",
-      "prompt": "Which katakana sign has the basic reading conventionally written a in Latin letters?",
+      "prompt": "Which katakana is “a”?",
       "options": [
         {
           "id": "option-kb-30a2-for-30a2",
@@ -121,12 +121,12 @@
         }
       ],
       "correctOptionId": "option-kb-30a2-for-30a2",
-      "explanation": "ア is the katakana sign for the written a cue. Katakana sign for the basic a reading. Different written forms are not interchangeable by sound alone."
+      "explanation": "ア is “a”."
     },
     {
       "type": "choice",
       "id": "exercise-kb-recognition-30a4",
-      "prompt": "Which katakana sign has the basic reading conventionally written i in Latin letters?",
+      "prompt": "Which katakana is “i”?",
       "options": [
         {
           "id": "option-kb-30a6-for-30a4",
@@ -157,12 +157,12 @@
         }
       ],
       "correctOptionId": "option-kb-30a4-for-30a4",
-      "explanation": "イ is the katakana sign for the written i cue. Katakana sign for the basic i reading. Different written forms are not interchangeable by sound alone."
+      "explanation": "イ is “i”."
     },
     {
       "type": "choice",
       "id": "exercise-kb-recognition-30a6",
-      "prompt": "Which katakana sign has the basic reading conventionally written u in Latin letters?",
+      "prompt": "Which katakana is “u”?",
       "options": [
         {
           "id": "option-kb-30aa-for-30a6",
@@ -193,12 +193,12 @@
         }
       ],
       "correctOptionId": "option-kb-30a6-for-30a6",
-      "explanation": "ウ is the katakana sign for the written u cue. Katakana sign for the basic u reading. Different written forms are not interchangeable by sound alone."
+      "explanation": "ウ is “u”."
     },
     {
       "type": "choice",
       "id": "exercise-kb-recognition-30a8",
-      "prompt": "Which katakana sign has the basic reading conventionally written e in Latin letters?",
+      "prompt": "Which katakana is “e”?",
       "options": [
         {
           "id": "option-kb-30a8-for-30a8",
@@ -229,12 +229,12 @@
         }
       ],
       "correctOptionId": "option-kb-30a8-for-30a8",
-      "explanation": "エ is the katakana sign for the written e cue. Katakana sign for the basic e reading. Different written forms are not interchangeable by sound alone."
+      "explanation": "エ is “e”."
     },
     {
       "type": "choice",
       "id": "exercise-kb-recognition-30aa",
-      "prompt": "Which katakana sign has the basic reading conventionally written o in Latin letters?",
+      "prompt": "Which katakana is “o”?",
       "options": [
         {
           "id": "option-kb-30f2-for-30aa",
@@ -265,12 +265,12 @@
         }
       ],
       "correctOptionId": "option-kb-30aa-for-30aa",
-      "explanation": "オ is the katakana sign for the written o cue. Katakana sign for the basic o reading. Different written forms are not interchangeable by sound alone."
+      "explanation": "オ is “o”."
     },
     {
       "type": "choice",
       "id": "exercise-kb-recognition-30ab",
-      "prompt": "Which katakana sign has the basic reading conventionally written ka in Latin letters?",
+      "prompt": "Which katakana is “ka”?",
       "options": [
         {
           "id": "option-kb-30af-for-30ab",
@@ -301,12 +301,12 @@
         }
       ],
       "correctOptionId": "option-kb-30ab-for-30ab",
-      "explanation": "カ is the katakana sign for the written ka cue. Katakana sign for the basic ka reading. Different written forms are not interchangeable by sound alone."
+      "explanation": "カ is “ka”."
     },
     {
       "type": "choice",
       "id": "exercise-kb-recognition-30ad",
-      "prompt": "Which katakana sign has the basic reading conventionally written ki in Latin letters?",
+      "prompt": "Which katakana is “ki”?",
       "options": [
         {
           "id": "option-kb-30ad-for-30ad",
@@ -337,12 +337,12 @@
         }
       ],
       "correctOptionId": "option-kb-30ad-for-30ad",
-      "explanation": "キ is the katakana sign for the written ki cue. Katakana sign for the basic ki reading. Different written forms are not interchangeable by sound alone."
+      "explanation": "キ is “ki”."
     },
     {
       "type": "choice",
       "id": "exercise-kb-recognition-30af",
-      "prompt": "Which katakana sign has the basic reading conventionally written ku in Latin letters?",
+      "prompt": "Which katakana is “ku”?",
       "options": [
         {
           "id": "option-kb-30b1-for-30af",
@@ -373,12 +373,12 @@
         }
       ],
       "correctOptionId": "option-kb-30af-for-30af",
-      "explanation": "ク is the katakana sign for the written ku cue. Katakana sign for the basic ku reading. Different written forms are not interchangeable by sound alone."
+      "explanation": "ク is “ku”."
     },
     {
       "type": "choice",
       "id": "exercise-kb-recognition-30b1",
-      "prompt": "Which katakana sign has the basic reading conventionally written ke in Latin letters?",
+      "prompt": "Which katakana is “ke”?",
       "options": [
         {
           "id": "option-kb-30a2-for-30b1",
@@ -409,12 +409,12 @@
         }
       ],
       "correctOptionId": "option-kb-30b1-for-30b1",
-      "explanation": "ケ is the katakana sign for the written ke cue. Katakana sign for the basic ke reading. Different written forms are not interchangeable by sound alone."
+      "explanation": "ケ is “ke”."
     },
     {
       "type": "choice",
       "id": "exercise-kb-recognition-30b3",
-      "prompt": "Which katakana sign has the basic reading conventionally written ko in Latin letters?",
+      "prompt": "Which katakana is “ko”?",
       "options": [
         {
           "id": "option-kb-30b3-for-30b3",
@@ -445,7 +445,7 @@
         }
       ],
       "correctOptionId": "option-kb-30b3-for-30b3",
-      "explanation": "コ is the katakana sign for the written ko cue. Katakana sign for the basic ko reading. Different written forms are not interchangeable by sound alone."
+      "explanation": "コ is “ko”."
     }
   ]
 }

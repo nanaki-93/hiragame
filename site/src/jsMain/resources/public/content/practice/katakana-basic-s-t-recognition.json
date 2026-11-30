@@ -90,7 +90,7 @@
     {
       "type": "choice",
       "id": "exercise-kb-recognition-30b5",
-      "prompt": "Which katakana sign has the basic reading conventionally written sa in Latin letters?",
+      "prompt": "Which katakana is “sa”?",
       "options": [
         {
           "id": "option-kb-30b5-for-30b5",
@@ -121,12 +121,12 @@
         }
       ],
       "correctOptionId": "option-kb-30b5-for-30b5",
-      "explanation": "サ is the katakana sign for the written sa cue. Katakana sign for the basic sa reading. Different written forms are not interchangeable by sound alone."
+      "explanation": "サ is “sa”."
     },
     {
       "type": "choice",
       "id": "exercise-kb-recognition-30b7",
-      "prompt": "Which katakana sign has the basic reading conventionally written shi in Latin letters?",
+      "prompt": "Which katakana is “shi”?",
       "options": [
         {
           "id": "option-kb-30b9-for-30b7",
@@ -157,12 +157,12 @@
         }
       ],
       "correctOptionId": "option-kb-30b7-for-30b7",
-      "explanation": "シ is the katakana sign for the written shi cue. Katakana sign for the basic shi reading. Different written forms are not interchangeable by sound alone."
+      "explanation": "シ is “shi”."
     },
     {
       "type": "choice",
       "id": "exercise-kb-recognition-30b9",
-      "prompt": "Which katakana sign has the basic reading conventionally written su in Latin letters?",
+      "prompt": "Which katakana is “su”?",
       "options": [
         {
           "id": "option-kb-30bd-for-30b9",
@@ -193,12 +193,12 @@
         }
       ],
       "correctOptionId": "option-kb-30b9-for-30b9",
-      "explanation": "ス is the katakana sign for the written su cue. Katakana sign for the basic su reading. Different written forms are not interchangeable by sound alone."
+      "explanation": "ス is “su”."
     },
     {
       "type": "choice",
       "id": "exercise-kb-recognition-30bb",
-      "prompt": "Which katakana sign has the basic reading conventionally written se in Latin letters?",
+      "prompt": "Which katakana is “se”?",
       "options": [
         {
           "id": "option-kb-30bb-for-30bb",
@@ -229,12 +229,12 @@
         }
       ],
       "correctOptionId": "option-kb-30bb-for-30bb",
-      "explanation": "セ is the katakana sign for the written se cue. Katakana sign for the basic se reading. Different written forms are not interchangeable by sound alone."
+      "explanation": "セ is “se”."
     },
     {
       "type": "choice",
       "id": "exercise-kb-recognition-30bd",
-      "prompt": "Which katakana sign has the basic reading conventionally written so in Latin letters?",
+      "prompt": "Which katakana is “so”?",
       "options": [
         {
           "id": "option-kb-30bf-for-30bd",
@@ -265,12 +265,12 @@
         }
       ],
       "correctOptionId": "option-kb-30bd-for-30bd",
-      "explanation": "ソ is the katakana sign for the written so cue. Katakana sign for the basic so reading. Different written forms are not interchangeable by sound alone."
+      "explanation": "ソ is “so”."
     },
     {
       "type": "choice",
       "id": "exercise-kb-recognition-30bf",
-      "prompt": "Which katakana sign has the basic reading conventionally written ta in Latin letters?",
+      "prompt": "Which katakana is “ta”?",
       "options": [
         {
           "id": "option-kb-30c4-for-30bf",
@@ -301,12 +301,12 @@
         }
       ],
       "correctOptionId": "option-kb-30bf-for-30bf",
-      "explanation": "タ is the katakana sign for the written ta cue. Katakana sign for the basic ta reading. Different written forms are not interchangeable by sound alone."
+      "explanation": "タ is “ta”."
     },
     {
       "type": "choice",
       "id": "exercise-kb-recognition-30c1",
-      "prompt": "Which katakana sign has the basic reading conventionally written chi in Latin letters?",
+      "prompt": "Which katakana is “chi”?",
       "options": [
         {
           "id": "option-kb-30c1-for-30c1",
@@ -337,12 +337,12 @@
         }
       ],
       "correctOptionId": "option-kb-30c1-for-30c1",
-      "explanation": "チ is the katakana sign for the written chi cue. Katakana sign for the basic chi reading. Different written forms are not interchangeable by sound alone."
+      "explanation": "チ is “chi”."
     },
     {
       "type": "choice",
       "id": "exercise-kb-recognition-30c4",
-      "prompt": "Which katakana sign has the basic reading conventionally written tsu in Latin letters?",
+      "prompt": "Which katakana is “tsu”?",
       "options": [
         {
           "id": "option-kb-30c6-for-30c4",
@@ -373,12 +373,12 @@
         }
       ],
       "correctOptionId": "option-kb-30c4-for-30c4",
-      "explanation": "ツ is the katakana sign for the written tsu cue. Katakana sign for the basic tsu reading. Different written forms are not interchangeable by sound alone."
+      "explanation": "ツ is “tsu”."
     },
     {
       "type": "choice",
       "id": "exercise-kb-recognition-30c6",
-      "prompt": "Which katakana sign has the basic reading conventionally written te in Latin letters?",
+      "prompt": "Which katakana is “te”?",
       "options": [
         {
           "id": "option-kb-30b5-for-30c6",
@@ -409,12 +409,12 @@
         }
       ],
       "correctOptionId": "option-kb-30c6-for-30c6",
-      "explanation": "テ is the katakana sign for the written te cue. Katakana sign for the basic te reading. Different written forms are not interchangeable by sound alone."
+      "explanation": "テ is “te”."
     },
     {
       "type": "choice",
       "id": "exercise-kb-recognition-30c8",
-      "prompt": "Which katakana sign has the basic reading conventionally written to in Latin letters?",
+      "prompt": "Which katakana is “to”?",
       "options": [
         {
           "id": "option-kb-30c8-for-30c8",
@@ -445,7 +445,7 @@
         }
       ],
       "correctOptionId": "option-kb-30c8-for-30c8",
-      "explanation": "ト is the katakana sign for the written to cue. Katakana sign for the basic to reading. Different written forms are not interchangeable by sound alone."
+      "explanation": "ト is “to”."
     }
   ]
 }

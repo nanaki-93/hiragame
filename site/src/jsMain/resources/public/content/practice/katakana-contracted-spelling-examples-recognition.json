@@ -70,7 +70,7 @@
       "type": "choice",
       "id": "exercise-kc-example-recognition-coat",
       "prompt": "Which katakana spelling means “coat” (kooto)? The ー lengthens the o; コト omits it.",
-      "explanation": "コート means coat. The ー lengthens the o; コト omits it. The contrast コト is not accepted.",
+      "explanation": "コート means coat. The ー lengthens the o; コト omits it.",
       "options": [
         {
           "id": "option-kc-coat-0",
@@ -96,7 +96,7 @@
       "type": "choice",
       "id": "exercise-kc-example-recognition-cake",
       "prompt": "Which katakana spelling means “cake” (keeki)? The ー lengthens the e; ケキ omits it.",
-      "explanation": "ケーキ means cake. The ー lengthens the e; ケキ omits it. The contrast ケキ is not accepted.",
+      "explanation": "ケーキ means cake. The ー lengthens the e; ケキ omits it.",
       "options": [
         {
           "id": "option-kc-cake-0",
@@ -122,7 +122,7 @@
       "type": "choice",
       "id": "exercise-kc-example-recognition-cup",
       "prompt": "Which katakana spelling means “cup” (kappu)? Small ッ marks a doubled following consonant; カプ omits it.",
-      "explanation": "カップ means cup. Small ッ marks a doubled following consonant; カプ omits it. The contrast カプ is not accepted.",
+      "explanation": "カップ means cup. Small ッ marks a doubled following consonant; カプ omits it.",
       "options": [
         {
           "id": "option-kc-cup-0",
@@ -148,7 +148,7 @@
       "type": "choice",
       "id": "exercise-kc-example-recognition-shirt",
       "prompt": "Which katakana spelling means “shirt” (shatsu)? Small ャ joins シ; シヤツ uses full-sized ヤ.",
-      "explanation": "シャツ means shirt. Small ャ joins シ; シヤツ uses full-sized ヤ. The contrast シヤツ is not accepted.",
+      "explanation": "シャツ means shirt. Small ャ joins シ; シヤツ uses full-sized ヤ.",
       "options": [
         {
           "id": "option-kc-shirt-0",
@@ -174,7 +174,7 @@
       "type": "choice",
       "id": "exercise-kc-example-recognition-cabbage",
       "prompt": "Which katakana spelling means “cabbage” (kyabetsu)? Small ャ joins キ; キヤベツ uses full-sized ヤ.",
-      "explanation": "キャベツ means cabbage. Small ャ joins キ; キヤベツ uses full-sized ヤ. The contrast キヤベツ is not accepted.",
+      "explanation": "キャベツ means cabbage. Small ャ joins キ; キヤベツ uses full-sized ヤ.",
       "options": [
         {
           "id": "option-kc-cabbage-0",
@@ -200,7 +200,7 @@
       "type": "choice",
       "id": "exercise-kc-example-recognition-cube",
       "prompt": "Which katakana spelling means “cube” (kyuubu)? Small ュ joins キ; キユーブ uses full-sized ユ. The ー lengthens u.",
-      "explanation": "キューブ means cube. Small ュ joins キ; キユーブ uses full-sized ユ. The ー lengthens u. The contrast キユーブ is not accepted.",
+      "explanation": "キューブ means cube. Small ュ joins キ; キユーブ uses full-sized ユ. The ー lengthens u.",
       "options": [
         {
           "id": "option-kc-cube-0",
@@ -226,7 +226,7 @@
       "type": "choice",
       "id": "exercise-kc-example-recognition-chocolate",
       "prompt": "Which katakana spelling means “chocolate” (choko)? Small ョ joins チ; チヨコ uses full-sized ヨ.",
-      "explanation": "チョコ means chocolate. Small ョ joins チ; チヨコ uses full-sized ヨ. The contrast チヨコ is not accepted.",
+      "explanation": "チョコ means chocolate. Small ョ joins チ; チヨコ uses full-sized ヨ.",
       "options": [
         {
           "id": "option-kc-chocolate-0",

@@ -83,8 +83,8 @@
     {
       "type": "reading",
       "id": "exercise-kc-reading-30ad-30e3",
-      "prompt": "Type the contracted katakana kya using the キ base sign and a small kana. Do not use a full-sized kana.",
-      "explanation": "キャ is the contracted kya spelling. Small ャ joins キ; キヤ uses full-sized ヤ. These written forms are not interchangeable.",
+      "prompt": "Write “kya” in katakana: キ and a small sign.",
+      "explanation": "“kya” is written キャ: キ with a small ャ. キヤ, with a full-size ヤ, is two separate sounds.",
       "stimulus": {
         "surface": "kya — キ base sign + small kana",
         "reading": "kya — キ base sign + small kana",
@@ -106,8 +106,8 @@
     {
       "type": "reading",
       "id": "exercise-kc-reading-30ad-30e5",
-      "prompt": "Type the contracted katakana kyu using the キ base sign and a small kana. Do not use a full-sized kana.",
-      "explanation": "キュ is the contracted kyu spelling. Small ュ joins キ; キユ uses full-sized ユ. These written forms are not interchangeable.",
+      "prompt": "Write “kyu” in katakana: キ and a small sign.",
+      "explanation": "“kyu” is written キュ: キ with a small ュ. キユ, with a full-size ユ, is two separate sounds.",
       "stimulus": {
         "surface": "kyu — キ base sign + small kana",
         "reading": "kyu — キ base sign + small kana",
@@ -129,8 +129,8 @@
     {
       "type": "reading",
       "id": "exercise-kc-reading-30ad-30e7",
-      "prompt": "Type the contracted katakana kyo using the キ base sign and a small kana. Do not use a full-sized kana.",
-      "explanation": "キョ is the contracted kyo spelling. Small ョ joins キ; キヨ uses full-sized ヨ. These written forms are not interchangeable.",
+      "prompt": "Write “kyo” in katakana: キ and a small sign.",
+      "explanation": "“kyo” is written キョ: キ with a small ョ. キヨ, with a full-size ヨ, is two separate sounds.",
       "stimulus": {
         "surface": "kyo — キ base sign + small kana",
         "reading": "kyo — キ base sign + small kana",
@@ -152,8 +152,8 @@
     {
       "type": "reading",
       "id": "exercise-kc-reading-30b7-30e3",
-      "prompt": "Type the contracted katakana sha using the シ base sign and a small kana. Do not use a full-sized kana.",
-      "explanation": "シャ is the contracted sha spelling. Small ャ joins シ; シヤ uses full-sized ヤ. These written forms are not interchangeable.",
+      "prompt": "Write “sha” in katakana: シ and a small sign.",
+      "explanation": "“sha” is written シャ: シ with a small ャ. シヤ, with a full-size ヤ, is two separate sounds.",
       "stimulus": {
         "surface": "sha — シ base sign + small kana",
         "reading": "sha — シ base sign + small kana",
@@ -175,8 +175,8 @@
     {
       "type": "reading",
       "id": "exercise-kc-reading-30b7-30e5",
-      "prompt": "Type the contracted katakana shu using the シ base sign and a small kana. Do not use a full-sized kana.",
-      "explanation": "シュ is the contracted shu spelling. Small ュ joins シ; シユ uses full-sized ユ. These written forms are not interchangeable.",
+      "prompt": "Write “shu” in katakana: シ and a small sign.",
+      "explanation": "“shu” is written シュ: シ with a small ュ. シユ, with a full-size ユ, is two separate sounds.",
       "stimulus": {
         "surface": "shu — シ base sign + small kana",
         "reading": "shu — シ base sign + small kana",
@@ -198,8 +198,8 @@
     {
       "type": "reading",
       "id": "exercise-kc-reading-30b7-30e7",
-      "prompt": "Type the contracted katakana sho using the シ base sign and a small kana. Do not use a full-sized kana.",
-      "explanation": "ショ is the contracted sho spelling. Small ョ joins シ; シヨ uses full-sized ヨ. These written forms are not interchangeable.",
+      "prompt": "Write “sho” in katakana: シ and a small sign.",
+      "explanation": "“sho” is written ショ: シ with a small ョ. シヨ, with a full-size ヨ, is two separate sounds.",
       "stimulus": {
         "surface": "sho — シ base sign + small kana",
         "reading": "sho — シ base sign + small kana",
@@ -221,8 +221,8 @@
     {
       "type": "reading",
       "id": "exercise-kc-reading-30c1-30e3",
-      "prompt": "Type the contracted katakana cha using the チ base sign and a small kana. Do not use a full-sized kana.",
-      "explanation": "チャ is the contracted cha spelling. Small ャ joins チ; チヤ uses full-sized ヤ. These written forms are not interchangeable.",
+      "prompt": "Write “cha” in katakana: チ and a small sign.",
+      "explanation": "“cha” is written チャ: チ with a small ャ. チヤ, with a full-size ヤ, is two separate sounds.",
       "stimulus": {
         "surface": "cha — チ base sign + small kana",
         "reading": "cha — チ base sign + small kana",
@@ -244,8 +244,8 @@
     {
       "type": "reading",
       "id": "exercise-kc-reading-30c1-30e5",
-      "prompt": "Type the contracted katakana chu using the チ base sign and a small kana. Do not use a full-sized kana.",
-      "explanation": "チュ is the contracted chu spelling. Small ュ joins チ; チユ uses full-sized ユ. These written forms are not interchangeable.",
+      "prompt": "Write “chu” in katakana: チ and a small sign.",
+      "explanation": "“chu” is written チュ: チ with a small ュ. チユ, with a full-size ユ, is two separate sounds.",
       "stimulus": {
         "surface": "chu — チ base sign + small kana",
         "reading": "chu — チ base sign + small kana",
@@ -267,8 +267,8 @@
     {
       "type": "reading",
       "id": "exercise-kc-reading-30c1-30e7",
-      "prompt": "Type the contracted katakana cho using the チ base sign and a small kana. Do not use a full-sized kana.",
-      "explanation": "チョ is the contracted cho spelling. Small ョ joins チ; チヨ uses full-sized ヨ. These written forms are not interchangeable.",
+      "prompt": "Write “cho” in katakana: チ and a small sign.",
+      "explanation": "“cho” is written チョ: チ with a small ョ. チヨ, with a full-size ヨ, is two separate sounds.",
       "stimulus": {
         "surface": "cho — チ base sign + small kana",
         "reading": "cho — チ base sign + small kana",

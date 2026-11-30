@@ -76,7 +76,7 @@
     {
       "type": "choice",
       "id": "exercise-hb-recognition-3089",
-      "prompt": "Which hiragana sign has the basic reading conventionally written ra in romaji?",
+      "prompt": "Which hiragana is “ra”?",
       "options": [
         {
           "id": "option-hb-3089-for-3089",
@@ -107,12 +107,12 @@
         }
       ],
       "correctOptionId": "option-hb-3089-for-3089",
-      "explanation": "ら is the hiragana spelling for this target. Hiragana sign for the basic ra reading. Other spellings are not interchangeable just because a sound can overlap in context."
+      "explanation": "ら is “ra”."
     },
     {
       "type": "choice",
       "id": "exercise-hb-recognition-308a",
-      "prompt": "Which hiragana sign has the basic reading conventionally written ri in romaji?",
+      "prompt": "Which hiragana is “ri”?",
       "options": [
         {
           "id": "option-hb-308b-for-308a",
@@ -143,12 +143,12 @@
         }
       ],
       "correctOptionId": "option-hb-308a-for-308a",
-      "explanation": "り is the hiragana spelling for this target. Hiragana sign for the basic ri reading. Other spellings are not interchangeable just because a sound can overlap in context."
+      "explanation": "り is “ri”."
     },
     {
       "type": "choice",
       "id": "exercise-hb-recognition-308b",
-      "prompt": "Which hiragana sign has the basic reading conventionally written ru in romaji?",
+      "prompt": "Which hiragana is “ru”?",
       "options": [
         {
           "id": "option-hb-308d-for-308b",
@@ -179,12 +179,12 @@
         }
       ],
       "correctOptionId": "option-hb-308b-for-308b",
-      "explanation": "る is the hiragana spelling for this target. Hiragana sign for the basic ru reading. Other spellings are not interchangeable just because a sound can overlap in context."
+      "explanation": "る is “ru”."
     },
     {
       "type": "choice",
       "id": "exercise-hb-recognition-308c",
-      "prompt": "Which hiragana sign has the basic reading conventionally written re in romaji?",
+      "prompt": "Which hiragana is “re”?",
       "options": [
         {
           "id": "option-hb-308c-for-308c",
@@ -215,12 +215,12 @@
         }
       ],
       "correctOptionId": "option-hb-308c-for-308c",
-      "explanation": "れ is the hiragana spelling for this target. Hiragana sign for the basic re reading. Other spellings are not interchangeable just because a sound can overlap in context."
+      "explanation": "れ is “re”."
     },
     {
       "type": "choice",
       "id": "exercise-hb-recognition-308d",
-      "prompt": "Which hiragana sign has the basic reading conventionally written ro in romaji?",
+      "prompt": "Which hiragana is “ro”?",
       "options": [
         {
           "id": "option-hb-308f-for-308d",
@@ -251,12 +251,12 @@
         }
       ],
       "correctOptionId": "option-hb-308d-for-308d",
-      "explanation": "ろ is the hiragana spelling for this target. Hiragana sign for the basic ro reading. Other spellings are not interchangeable just because a sound can overlap in context."
+      "explanation": "ろ is “ro”."
     },
     {
       "type": "choice",
       "id": "exercise-hb-recognition-308f",
-      "prompt": "Which hiragana sign has the basic reading conventionally written wa in romaji?",
+      "prompt": "Which hiragana is “wa”?",
       "options": [
         {
           "id": "option-hb-3093-for-308f",
@@ -287,12 +287,12 @@
         }
       ],
       "correctOptionId": "option-hb-308f-for-308f",
-      "explanation": "わ is the hiragana spelling for this target. Hiragana sign for the basic wa reading. Other spellings are not interchangeable just because a sound can overlap in context."
+      "explanation": "わ is “wa”."
     },
     {
       "type": "choice",
       "id": "exercise-hb-recognition-3092",
-      "prompt": "Choose the hiragana spelling of the object particle (often pronounced /o/), not the independent o sign.",
+      "prompt": "Which hiragana writes the object particle? It is often said “o” there, but it is not the usual o sign.",
       "options": [
         {
           "id": "option-hb-3092-for-3092",
@@ -323,12 +323,12 @@
         }
       ],
       "correctOptionId": "option-hb-3092-for-3092",
-      "explanation": "を is the hiragana spelling for this target. Hiragana sign for the object particle を, conventionally romanized wo but often pronounced o. Other spellings are not interchangeable just because a sound can overlap in context."
+      "explanation": "を is “wo”. を is the object particle: romanized wo, but often said o."
     },
     {
       "type": "choice",
       "id": "exercise-hb-recognition-3093",
-      "prompt": "Which hiragana sign is the moraic nasal conventionally written n in romaji?",
+      "prompt": "Which hiragana is “n”, the n sound on its own?",
       "options": [
         {
           "id": "option-hb-3089-for-3093",
@@ -359,7 +359,7 @@
         }
       ],
       "correctOptionId": "option-hb-3093-for-3093",
-      "explanation": "ん is the hiragana spelling for this target. Hiragana sign for the moraic nasal ん, conventionally written n in romaji. Other spellings are not interchangeable just because a sound can overlap in context."
+      "explanation": "ん is “n”. ん is the n sound on its own, with no vowel after it."
     }
   ]
 }

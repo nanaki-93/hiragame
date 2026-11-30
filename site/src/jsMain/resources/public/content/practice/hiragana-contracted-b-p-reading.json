@@ -62,7 +62,7 @@
     {
       "type": "reading",
       "id": "exercise-hc-reading-3073-3083",
-      "prompt": "Type the contracted hiragana spelling in kana, not Latin letters. The cue names the base and small kana.",
+      "prompt": "Write this combined sound in hiragana: one sign and a small ya, yu or yo.",
       "stimulus": {
         "surface": "bya (bi base sign + small ya)",
         "reading": "bya (bi base sign + small ya)",
@@ -80,12 +80,12 @@
           }
         }
       ],
-      "explanation": "Write びゃ for bya (bi base sign + small ya). A full-sized ya would change the spelling; only this authored kana answer is accepted."
+      "explanation": "“bya” is written びゃ: び with a small ゃ. びや, with a full-size や, is two separate sounds."
     },
     {
       "type": "reading",
       "id": "exercise-hc-reading-3073-3085",
-      "prompt": "Type the contracted hiragana spelling in kana, not Latin letters. The cue names the base and small kana.",
+      "prompt": "Write this combined sound in hiragana: one sign and a small ya, yu or yo.",
       "stimulus": {
         "surface": "byu (bi base sign + small yu)",
         "reading": "byu (bi base sign + small yu)",
@@ -103,12 +103,12 @@
           }
         }
       ],
-      "explanation": "Write びゅ for byu (bi base sign + small yu). A full-sized yu would change the spelling; only this authored kana answer is accepted."
+      "explanation": "“byu” is written びゅ: び with a small ゅ. びゆ, with a full-size ゆ, is two separate sounds."
     },
     {
       "type": "reading",
       "id": "exercise-hc-reading-3073-3087",
-      "prompt": "Type the contracted hiragana spelling in kana, not Latin letters. The cue names the base and small kana.",
+      "prompt": "Write this combined sound in hiragana: one sign and a small ya, yu or yo.",
       "stimulus": {
         "surface": "byo (bi base sign + small yo)",
         "reading": "byo (bi base sign + small yo)",
@@ -126,12 +126,12 @@
           }
         }
       ],
-      "explanation": "Write びょ for byo (bi base sign + small yo). A full-sized yo would change the spelling; only this authored kana answer is accepted."
+      "explanation": "“byo” is written びょ: び with a small ょ. びよ, with a full-size よ, is two separate sounds."
     },
     {
       "type": "reading",
       "id": "exercise-hc-reading-3074-3083",
-      "prompt": "Type the contracted hiragana spelling in kana, not Latin letters. The cue names the base and small kana.",
+      "prompt": "Write this combined sound in hiragana: one sign and a small ya, yu or yo.",
       "stimulus": {
         "surface": "pya (pi base sign + small ya)",
         "reading": "pya (pi base sign + small ya)",
@@ -149,12 +149,12 @@
           }
         }
       ],
-      "explanation": "Write ぴゃ for pya (pi base sign + small ya). A full-sized ya would change the spelling; only this authored kana answer is accepted."
+      "explanation": "“pya” is written ぴゃ: ぴ with a small ゃ. ぴや, with a full-size や, is two separate sounds."
     },
     {
       "type": "reading",
       "id": "exercise-hc-reading-3074-3085",
-      "prompt": "Type the contracted hiragana spelling in kana, not Latin letters. The cue names the base and small kana.",
+      "prompt": "Write this combined sound in hiragana: one sign and a small ya, yu or yo.",
       "stimulus": {
         "surface": "pyu (pi base sign + small yu)",
         "reading": "pyu (pi base sign + small yu)",
@@ -172,12 +172,12 @@
           }
         }
       ],
-      "explanation": "Write ぴゅ for pyu (pi base sign + small yu). A full-sized yu would change the spelling; only this authored kana answer is accepted."
+      "explanation": "“pyu” is written ぴゅ: ぴ with a small ゅ. ぴゆ, with a full-size ゆ, is two separate sounds."
     },
     {
       "type": "reading",
       "id": "exercise-hc-reading-3074-3087",
-      "prompt": "Type the contracted hiragana spelling in kana, not Latin letters. The cue names the base and small kana.",
+      "prompt": "Write this combined sound in hiragana: one sign and a small ya, yu or yo.",
       "stimulus": {
         "surface": "pyo (pi base sign + small yo)",
         "reading": "pyo (pi base sign + small yo)",
@@ -195,7 +195,7 @@
           }
         }
       ],
-      "explanation": "Write ぴょ for pyo (pi base sign + small yo). A full-sized yo would change the spelling; only this authored kana answer is accepted."
+      "explanation": "“pyo” is written ぴょ: ぴ with a small ょ. ぴよ, with a full-size よ, is two separate sounds."
     }
   ]
 }

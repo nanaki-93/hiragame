@@ -90,7 +90,7 @@
     {
       "type": "choice",
       "id": "exercise-hv-recognition-3060",
-      "prompt": "Which hiragana sign matches the conventional da cue?",
+      "prompt": "Which hiragana is “da”?",
       "options": [
         {
           "id": "option-hv-3060-for-3060",
@@ -121,12 +121,12 @@
         }
       ],
       "correctOptionId": "option-hv-3060-for-3060",
-      "explanation": "The written target is だ. Hiragana sign for the da reading. Similar-sounding signs are not interchangeable spellings."
+      "explanation": "だ is “da”: た with the voiced mark ゛."
     },
     {
       "type": "choice",
       "id": "exercise-hv-recognition-3062",
-      "prompt": "Which hiragana is the voiced spelling of the chi sign? Compare written forms, not just the sound.",
+      "prompt": "Which hiragana is the chi sign with the voiced mark (゛)? Two signs share this sound, so go by the spelling.",
       "options": [
         {
           "id": "option-hv-3058-for-3062",
@@ -157,12 +157,12 @@
         }
       ],
       "correctOptionId": "option-hv-3062-for-3062",
-      "explanation": "The written target is ぢ. Hiragana ぢ: the voiced spelling of ち, conventionally cued as di; spelling is not inferred from sound alone. Similar-sounding signs are not interchangeable spellings."
+      "explanation": "ぢ is “di”. ぢ is ち with the voiced mark ゛. じ sounds the same but is built on し."
     },
     {
       "type": "choice",
       "id": "exercise-hv-recognition-3065",
-      "prompt": "Which hiragana is the voiced spelling of the tsu sign? Compare written forms, not just the sound.",
+      "prompt": "Which hiragana is the tsu sign with the voiced mark (゛)? Two signs share this sound, so go by the spelling.",
       "options": [
         {
           "id": "option-hv-3067-for-3065",
@@ -193,12 +193,12 @@
         }
       ],
       "correctOptionId": "option-hv-3065-for-3065",
-      "explanation": "The written target is づ. Hiragana づ: the voiced spelling of つ, conventionally cued as du; spelling is not inferred from sound alone. Similar-sounding signs are not interchangeable spellings."
+      "explanation": "づ is “du”. づ is つ with the voiced mark ゛. ず sounds the same but is built on す."
     },
     {
       "type": "choice",
       "id": "exercise-hv-recognition-3067",
-      "prompt": "Which hiragana sign matches the conventional de cue?",
+      "prompt": "Which hiragana is “de”?",
       "options": [
         {
           "id": "option-hv-3067-for-3067",
@@ -229,12 +229,12 @@
         }
       ],
       "correctOptionId": "option-hv-3067-for-3067",
-      "explanation": "The written target is で. Hiragana sign for the de reading. Similar-sounding signs are not interchangeable spellings."
+      "explanation": "で is “de”: て with the voiced mark ゛."
     },
     {
       "type": "choice",
       "id": "exercise-hv-recognition-3069",
-      "prompt": "Which hiragana sign matches the conventional do cue?",
+      "prompt": "Which hiragana is “do”?",
       "options": [
         {
           "id": "option-hv-3070-for-3069",
@@ -265,12 +265,12 @@
         }
       ],
       "correctOptionId": "option-hv-3069-for-3069",
-      "explanation": "The written target is ど. Hiragana sign for the do reading. Similar-sounding signs are not interchangeable spellings."
+      "explanation": "ど is “do”: と with the voiced mark ゛."
     },
     {
       "type": "choice",
       "id": "exercise-hv-recognition-3070",
-      "prompt": "Which hiragana sign matches the conventional ba cue?",
+      "prompt": "Which hiragana is “ba”?",
       "options": [
         {
           "id": "option-hv-3076-for-3070",
@@ -301,12 +301,12 @@
         }
       ],
       "correctOptionId": "option-hv-3070-for-3070",
-      "explanation": "The written target is ば. Hiragana sign for the ba reading. Similar-sounding signs are not interchangeable spellings."
+      "explanation": "ば is “ba”: は with the voiced mark ゛."
     },
     {
       "type": "choice",
       "id": "exercise-hv-recognition-3073",
-      "prompt": "Which hiragana sign matches the conventional bi cue?",
+      "prompt": "Which hiragana is “bi”?",
       "options": [
         {
           "id": "option-hv-3073-for-3073",
@@ -337,12 +337,12 @@
         }
       ],
       "correctOptionId": "option-hv-3073-for-3073",
-      "explanation": "The written target is び. Hiragana sign for the bi reading. Similar-sounding signs are not interchangeable spellings."
+      "explanation": "び is “bi”: ひ with the voiced mark ゛."
     },
     {
       "type": "choice",
       "id": "exercise-hv-recognition-3076",
-      "prompt": "Which hiragana sign matches the conventional bu cue?",
+      "prompt": "Which hiragana is “bu”?",
       "options": [
         {
           "id": "option-hv-3079-for-3076",
@@ -373,12 +373,12 @@
         }
       ],
       "correctOptionId": "option-hv-3076-for-3076",
-      "explanation": "The written target is ぶ. Hiragana sign for the bu reading. Similar-sounding signs are not interchangeable spellings."
+      "explanation": "ぶ is “bu”: ふ with the voiced mark ゛."
     },
     {
       "type": "choice",
       "id": "exercise-hv-recognition-3079",
-      "prompt": "Which hiragana sign matches the conventional be cue?",
+      "prompt": "Which hiragana is “be”?",
       "options": [
         {
           "id": "option-hv-3060-for-3079",
@@ -409,12 +409,12 @@
         }
       ],
       "correctOptionId": "option-hv-3079-for-3079",
-      "explanation": "The written target is べ. Hiragana sign for the be reading. Similar-sounding signs are not interchangeable spellings."
+      "explanation": "べ is “be”: へ with the voiced mark ゛."
     },
     {
       "type": "choice",
       "id": "exercise-hv-recognition-307c",
-      "prompt": "Which hiragana sign matches the conventional bo cue?",
+      "prompt": "Which hiragana is “bo”?",
       "options": [
         {
           "id": "option-hv-307c-for-307c",
@@ -445,7 +445,7 @@
         }
       ],
       "correctOptionId": "option-hv-307c-for-307c",
-      "explanation": "The written target is ぼ. Hiragana sign for the bo reading. Similar-sounding signs are not interchangeable spellings."
+      "explanation": "ぼ is “bo”: ほ with the voiced mark ゛."
     }
   ]
 }

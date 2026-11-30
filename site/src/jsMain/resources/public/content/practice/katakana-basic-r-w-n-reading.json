@@ -76,7 +76,7 @@
     {
       "type": "reading",
       "id": "exercise-kb-reading-30e9",
-      "prompt": "From the Latin-letter spelling cue below, recall and type its katakana sign (not romaji).",
+      "prompt": "Write this sound in katakana.",
       "stimulus": {
         "surface": "ra",
         "reading": "ra",
@@ -94,12 +94,12 @@
           }
         }
       ],
-      "explanation": "The katakana spelling for written ra is ラ. Katakana sign for the basic ra reading. Only the authored katakana spelling is accepted; hiragana is not an alias."
+      "explanation": "“ra” is written ラ."
     },
     {
       "type": "reading",
       "id": "exercise-kb-reading-30ea",
-      "prompt": "From the Latin-letter spelling cue below, recall and type its katakana sign (not romaji).",
+      "prompt": "Write this sound in katakana.",
       "stimulus": {
         "surface": "ri",
         "reading": "ri",
@@ -117,12 +117,12 @@
           }
         }
       ],
-      "explanation": "The katakana spelling for written ri is リ. Katakana sign for the basic ri reading. Only the authored katakana spelling is accepted; hiragana is not an alias."
+      "explanation": "“ri” is written リ."
     },
     {
       "type": "reading",
       "id": "exercise-kb-reading-30eb",
-      "prompt": "From the Latin-letter spelling cue below, recall and type its katakana sign (not romaji).",
+      "prompt": "Write this sound in katakana.",
       "stimulus": {
         "surface": "ru",
         "reading": "ru",
@@ -140,12 +140,12 @@
           }
         }
       ],
-      "explanation": "The katakana spelling for written ru is ル. Katakana sign for the basic ru reading. Only the authored katakana spelling is accepted; hiragana is not an alias."
+      "explanation": "“ru” is written ル."
     },
     {
       "type": "reading",
       "id": "exercise-kb-reading-30ec",
-      "prompt": "From the Latin-letter spelling cue below, recall and type its katakana sign (not romaji).",
+      "prompt": "Write this sound in katakana.",
       "stimulus": {
         "surface": "re",
         "reading": "re",
@@ -163,12 +163,12 @@
           }
         }
       ],
-      "explanation": "The katakana spelling for written re is レ. Katakana sign for the basic re reading. Only the authored katakana spelling is accepted; hiragana is not an alias."
+      "explanation": "“re” is written レ."
     },
     {
       "type": "reading",
       "id": "exercise-kb-reading-30ed",
-      "prompt": "From the Latin-letter spelling cue below, recall and type its katakana sign (not romaji).",
+      "prompt": "Write this sound in katakana.",
       "stimulus": {
         "surface": "ro",
         "reading": "ro",
@@ -186,12 +186,12 @@
           }
         }
       ],
-      "explanation": "The katakana spelling for written ro is ロ. Katakana sign for the basic ro reading. Only the authored katakana spelling is accepted; hiragana is not an alias."
+      "explanation": "“ro” is written ロ."
     },
     {
       "type": "reading",
       "id": "exercise-kb-reading-30ef",
-      "prompt": "From the Latin-letter spelling cue below, recall and type its katakana sign (not romaji).",
+      "prompt": "Write this sound in katakana.",
       "stimulus": {
         "surface": "wa",
         "reading": "wa",
@@ -209,12 +209,12 @@
           }
         }
       ],
-      "explanation": "The katakana spelling for written wa is ワ. Katakana sign for the basic wa reading. Only the authored katakana spelling is accepted; hiragana is not an alias."
+      "explanation": "“wa” is written ワ."
     },
     {
       "type": "reading",
       "id": "exercise-kb-reading-30f2",
-      "prompt": "From the Latin-letter spelling cue below, recall and type its katakana sign (not romaji).",
+      "prompt": "Write this sound in katakana.",
       "stimulus": {
         "surface": "wo",
         "reading": "wo",
@@ -232,12 +232,12 @@
           }
         }
       ],
-      "explanation": "The katakana spelling for written wo is ヲ. Katakana sign conventionally written wo (often pronounced o); this is a spelling cue. Only the authored katakana spelling is accepted; hiragana is not an alias."
+      "explanation": "“wo” is written ヲ. ヲ is romanized wo, but often said o."
     },
     {
       "type": "reading",
       "id": "exercise-kb-reading-30f3",
-      "prompt": "From the Latin-letter spelling cue below, recall and type its katakana sign (not romaji).",
+      "prompt": "Write this sound in katakana.",
       "stimulus": {
         "surface": "n",
         "reading": "n",
@@ -255,7 +255,7 @@
           }
         }
       ],
-      "explanation": "The katakana spelling for written n is ン. Katakana sign for the basic n reading. Only the authored katakana spelling is accepted; hiragana is not an alias."
+      "explanation": "“n” is written ン."
     }
   ]
 }

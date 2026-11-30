@@ -121,7 +121,7 @@ class FoundationalContentTests(unittest.TestCase):
                     else:
                         self.assertEqual('kana', ex['answerRepresentation'])
                         self.assertEqual('romaji-cue-to-kana', items[ex['id']]['direction'])
-                        self.assertIn('Latin-letter cue', ex['prompt'])
+                        self.assertIn('in hiragana', ex['prompt'])
                         stimulus = ex['stimulus']
                         self.assertEqual(cues[target], stimulus['surface'])
                         self.assertEqual(cues[target], stimulus['reading'])

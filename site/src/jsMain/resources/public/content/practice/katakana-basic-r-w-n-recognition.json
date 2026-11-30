@@ -76,7 +76,7 @@
     {
       "type": "choice",
       "id": "exercise-kb-recognition-30e9",
-      "prompt": "Which katakana sign has the basic reading conventionally written ra in Latin letters?",
+      "prompt": "Which katakana is “ra”?",
       "options": [
         {
           "id": "option-kb-30e9-for-30e9",
@@ -107,12 +107,12 @@
         }
       ],
       "correctOptionId": "option-kb-30e9-for-30e9",
-      "explanation": "ラ is the katakana sign for the written ra cue. Katakana sign for the basic ra reading. Different written forms are not interchangeable by sound alone."
+      "explanation": "ラ is “ra”."
     },
     {
       "type": "choice",
       "id": "exercise-kb-recognition-30ea",
-      "prompt": "Which katakana sign has the basic reading conventionally written ri in Latin letters?",
+      "prompt": "Which katakana is “ri”?",
       "options": [
         {
           "id": "option-kb-30eb-for-30ea",
@@ -143,12 +143,12 @@
         }
       ],
       "correctOptionId": "option-kb-30ea-for-30ea",
-      "explanation": "リ is the katakana sign for the written ri cue. Katakana sign for the basic ri reading. Different written forms are not interchangeable by sound alone."
+      "explanation": "リ is “ri”."
     },
     {
       "type": "choice",
       "id": "exercise-kb-recognition-30eb",
-      "prompt": "Which katakana sign has the basic reading conventionally written ru in Latin letters?",
+      "prompt": "Which katakana is “ru”?",
       "options": [
         {
           "id": "option-kb-30ed-for-30eb",
@@ -179,12 +179,12 @@
         }
       ],
       "correctOptionId": "option-kb-30eb-for-30eb",
-      "explanation": "ル is the katakana sign for the written ru cue. Katakana sign for the basic ru reading. Different written forms are not interchangeable by sound alone."
+      "explanation": "ル is “ru”."
     },
     {
       "type": "choice",
       "id": "exercise-kb-recognition-30ec",
-      "prompt": "Which katakana sign has the basic reading conventionally written re in Latin letters?",
+      "prompt": "Which katakana is “re”?",
       "options": [
         {
           "id": "option-kb-30ec-for-30ec",
@@ -215,12 +215,12 @@
         }
       ],
       "correctOptionId": "option-kb-30ec-for-30ec",
-      "explanation": "レ is the katakana sign for the written re cue. Katakana sign for the basic re reading. Different written forms are not interchangeable by sound alone."
+      "explanation": "レ is “re”."
     },
     {
       "type": "choice",
       "id": "exercise-kb-recognition-30ed",
-      "prompt": "Which katakana sign has the basic reading conventionally written ro in Latin letters?",
+      "prompt": "Which katakana is “ro”?",
       "options": [
         {
           "id": "option-kb-30ef-for-30ed",
@@ -251,12 +251,12 @@
         }
       ],
       "correctOptionId": "option-kb-30ed-for-30ed",
-      "explanation": "ロ is the katakana sign for the written ro cue. Katakana sign for the basic ro reading. Different written forms are not interchangeable by sound alone."
+      "explanation": "ロ is “ro”."
     },
     {
       "type": "choice",
       "id": "exercise-kb-recognition-30ef",
-      "prompt": "Which katakana sign has the basic reading conventionally written wa in Latin letters?",
+      "prompt": "Which katakana is “wa”?",
       "options": [
         {
           "id": "option-kb-30f3-for-30ef",
@@ -287,12 +287,12 @@
         }
       ],
       "correctOptionId": "option-kb-30ef-for-30ef",
-      "explanation": "ワ is the katakana sign for the written wa cue. Katakana sign for the basic wa reading. Different written forms are not interchangeable by sound alone."
+      "explanation": "ワ is “wa”."
     },
     {
       "type": "choice",
       "id": "exercise-kb-recognition-30f2",
-      "prompt": "Which katakana sign is conventionally written wo rather than o? Choose by spelling, not sound.",
+      "prompt": "Which katakana is “wo”? It sounds like o, so go by the spelling.",
       "options": [
         {
           "id": "option-kb-30f2-for-30f2",
@@ -323,12 +323,12 @@
         }
       ],
       "correctOptionId": "option-kb-30f2-for-30f2",
-      "explanation": "ヲ is the katakana sign for the written wo cue. Katakana sign conventionally written wo (often pronounced o); this is a spelling cue. Different written forms are not interchangeable by sound alone."
+      "explanation": "ヲ is “wo”. ヲ is romanized wo, but often said o."
     },
     {
       "type": "choice",
       "id": "exercise-kb-recognition-30f3",
-      "prompt": "Which katakana sign has the basic reading conventionally written n in Latin letters?",
+      "prompt": "Which katakana is “n”?",
       "options": [
         {
           "id": "option-kb-30e9-for-30f3",
@@ -359,7 +359,7 @@
         }
       ],
       "correctOptionId": "option-kb-30f3-for-30f3",
-      "explanation": "ン is the katakana sign for the written n cue. Katakana sign for the basic n reading. Different written forms are not interchangeable by sound alone."
+      "explanation": "ン is “n”."
     }
   ]
 }

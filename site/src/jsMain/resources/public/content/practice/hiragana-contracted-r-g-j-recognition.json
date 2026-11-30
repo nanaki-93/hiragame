@@ -83,7 +83,7 @@
     {
       "type": "choice",
       "id": "exercise-hc-recognition-308a-3083",
-      "prompt": "Which written hiragana uses the ri base sign + small ya (rya)? Compare small and full-sized kana.",
+      "prompt": "Which hiragana is “rya”? It is ri with a small ya.",
       "options": [
         {
           "id": "option-hc-recognition-308a-3083-0",
@@ -112,12 +112,12 @@
         }
       ],
       "correctOptionId": "option-hc-recognition-308a-3083-0",
-      "explanation": "りゃ is rya: ri base sign + small ya. りや uses a full-sized kana, so it is a different spelling."
+      "explanation": "りゃ is “rya”: り with a small ゃ. りや, with a full-size や, is two separate sounds."
     },
     {
       "type": "choice",
       "id": "exercise-hc-recognition-308a-3085",
-      "prompt": "Which written hiragana uses the ri base sign + small yu (ryu)? Compare small and full-sized kana.",
+      "prompt": "Which hiragana is “ryu”? It is ri with a small yu.",
       "options": [
         {
           "id": "option-hc-recognition-308a-3085-0",
@@ -146,12 +146,12 @@
         }
       ],
       "correctOptionId": "option-hc-recognition-308a-3085-2",
-      "explanation": "りゅ is ryu: ri base sign + small yu. りゆ uses a full-sized kana, so it is a different spelling."
+      "explanation": "りゅ is “ryu”: り with a small ゅ. りゆ, with a full-size ゆ, is two separate sounds."
     },
     {
       "type": "choice",
       "id": "exercise-hc-recognition-308a-3087",
-      "prompt": "Which written hiragana uses the ri base sign + small yo (ryo)? Compare small and full-sized kana.",
+      "prompt": "Which hiragana is “ryo”? It is ri with a small yo.",
       "options": [
         {
           "id": "option-hc-recognition-308a-3087-0",
@@ -180,12 +180,12 @@
         }
       ],
       "correctOptionId": "option-hc-recognition-308a-3087-0",
-      "explanation": "りょ is ryo: ri base sign + small yo. りよ uses a full-sized kana, so it is a different spelling."
+      "explanation": "りょ is “ryo”: り with a small ょ. りよ, with a full-size よ, is two separate sounds."
     },
     {
       "type": "choice",
       "id": "exercise-hc-recognition-304e-3083",
-      "prompt": "Which written hiragana uses the gi base sign + small ya (gya)? Compare small and full-sized kana.",
+      "prompt": "Which hiragana is “gya”? It is gi with a small ya.",
       "options": [
         {
           "id": "option-hc-recognition-304e-3083-0",
@@ -214,12 +214,12 @@
         }
       ],
       "correctOptionId": "option-hc-recognition-304e-3083-2",
-      "explanation": "ぎゃ is gya: gi base sign + small ya. ぎや uses a full-sized kana, so it is a different spelling."
+      "explanation": "ぎゃ is “gya”: ぎ with a small ゃ. ぎや, with a full-size や, is two separate sounds."
     },
     {
       "type": "choice",
       "id": "exercise-hc-recognition-304e-3085",
-      "prompt": "Which written hiragana uses the gi base sign + small yu (gyu)? Compare small and full-sized kana.",
+      "prompt": "Which hiragana is “gyu”? It is gi with a small yu.",
       "options": [
         {
           "id": "option-hc-recognition-304e-3085-0",
@@ -248,12 +248,12 @@
         }
       ],
       "correctOptionId": "option-hc-recognition-304e-3085-0",
-      "explanation": "ぎゅ is gyu: gi base sign + small yu. ぎゆ uses a full-sized kana, so it is a different spelling."
+      "explanation": "ぎゅ is “gyu”: ぎ with a small ゅ. ぎゆ, with a full-size ゆ, is two separate sounds."
     },
     {
       "type": "choice",
       "id": "exercise-hc-recognition-304e-3087",
-      "prompt": "Which written hiragana uses the gi base sign + small yo (gyo)? Compare small and full-sized kana.",
+      "prompt": "Which hiragana is “gyo”? It is gi with a small yo.",
       "options": [
         {
           "id": "option-hc-recognition-304e-3087-0",
@@ -282,12 +282,12 @@
         }
       ],
       "correctOptionId": "option-hc-recognition-304e-3087-2",
-      "explanation": "ぎょ is gyo: gi base sign + small yo. ぎよ uses a full-sized kana, so it is a different spelling."
+      "explanation": "ぎょ is “gyo”: ぎ with a small ょ. ぎよ, with a full-size よ, is two separate sounds."
     },
     {
       "type": "choice",
       "id": "exercise-hc-recognition-3058-3083",
-      "prompt": "Which written hiragana uses the ji (voiced shi) base sign + small ya (ja)? Compare small and full-sized kana.",
+      "prompt": "Which hiragana is “ja”? It is ji with a small ya.",
       "options": [
         {
           "id": "option-hc-recognition-3058-3083-0",
@@ -316,12 +316,12 @@
         }
       ],
       "correctOptionId": "option-hc-recognition-3058-3083-0",
-      "explanation": "じゃ is ja: ji (voiced shi) base sign + small ya. じや uses a full-sized kana, so it is a different spelling."
+      "explanation": "じゃ is “ja”: じ with a small ゃ. じや, with a full-size や, is two separate sounds."
     },
     {
       "type": "choice",
       "id": "exercise-hc-recognition-3058-3085",
-      "prompt": "Which written hiragana uses the ji (voiced shi) base sign + small yu (ju)? Compare small and full-sized kana.",
+      "prompt": "Which hiragana is “ju”? It is ji with a small yu.",
       "options": [
         {
           "id": "option-hc-recognition-3058-3085-0",
@@ -350,12 +350,12 @@
         }
       ],
       "correctOptionId": "option-hc-recognition-3058-3085-2",
-      "explanation": "じゅ is ju: ji (voiced shi) base sign + small yu. じゆ uses a full-sized kana, so it is a different spelling."
+      "explanation": "じゅ is “ju”: じ with a small ゅ. じゆ, with a full-size ゆ, is two separate sounds."
     },
     {
       "type": "choice",
       "id": "exercise-hc-recognition-3058-3087",
-      "prompt": "Which written hiragana uses the ji (voiced shi) base sign + small yo (jo)? Compare small and full-sized kana.",
+      "prompt": "Which hiragana is “jo”? It is ji with a small yo.",
       "options": [
         {
           "id": "option-hc-recognition-3058-3087-0",
@@ -384,7 +384,7 @@
         }
       ],
       "correctOptionId": "option-hc-recognition-3058-3087-0",
-      "explanation": "じょ is jo: ji (voiced shi) base sign + small yo. じよ uses a full-sized kana, so it is a different spelling."
+      "explanation": "じょ is “jo”: じ with a small ょ. じよ, with a full-size よ, is two separate sounds."
     }
   ]
 }

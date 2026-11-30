@@ -90,7 +90,7 @@
     {
       "type": "choice",
       "id": "exercise-hb-recognition-3042",
-      "prompt": "Which hiragana sign has the basic reading conventionally written a in romaji?",
+      "prompt": "Which hiragana is “a”?",
       "options": [
         {
           "id": "option-hb-3042-for-3042",
@@ -121,12 +121,12 @@
         }
       ],
       "correctOptionId": "option-hb-3042-for-3042",
-      "explanation": "あ is the hiragana spelling for this target. Hiragana sign for the basic a reading. Other spellings are not interchangeable just because a sound can overlap in context."
+      "explanation": "あ is “a”."
     },
     {
       "type": "choice",
       "id": "exercise-hb-recognition-3044",
-      "prompt": "Which hiragana sign has the basic reading conventionally written i in romaji?",
+      "prompt": "Which hiragana is “i”?",
       "options": [
         {
           "id": "option-hb-3046-for-3044",
@@ -157,12 +157,12 @@
         }
       ],
       "correctOptionId": "option-hb-3044-for-3044",
-      "explanation": "い is the hiragana spelling for this target. Hiragana sign for the basic i reading. Other spellings are not interchangeable just because a sound can overlap in context."
+      "explanation": "い is “i”."
     },
     {
       "type": "choice",
       "id": "exercise-hb-recognition-3046",
-      "prompt": "Which hiragana sign has the basic reading conventionally written u in romaji?",
+      "prompt": "Which hiragana is “u”?",
       "options": [
         {
           "id": "option-hb-304a-for-3046",
@@ -193,12 +193,12 @@
         }
       ],
       "correctOptionId": "option-hb-3046-for-3046",
-      "explanation": "う is the hiragana spelling for this target. Hiragana sign for the basic u reading. Other spellings are not interchangeable just because a sound can overlap in context."
+      "explanation": "う is “u”."
     },
     {
       "type": "choice",
       "id": "exercise-hb-recognition-3048",
-      "prompt": "Which hiragana sign has the basic reading conventionally written e in romaji?",
+      "prompt": "Which hiragana is “e”?",
       "options": [
         {
           "id": "option-hb-3048-for-3048",
@@ -229,12 +229,12 @@
         }
       ],
       "correctOptionId": "option-hb-3048-for-3048",
-      "explanation": "え is the hiragana spelling for this target. Hiragana sign for the basic e reading. Other spellings are not interchangeable just because a sound can overlap in context."
+      "explanation": "え is “e”."
     },
     {
       "type": "choice",
       "id": "exercise-hb-recognition-304a",
-      "prompt": "Which hiragana sign has the basic reading conventionally written o in romaji?",
+      "prompt": "Which hiragana is “o”?",
       "options": [
         {
           "id": "option-hb-304b-for-304a",
@@ -265,12 +265,12 @@
         }
       ],
       "correctOptionId": "option-hb-304a-for-304a",
-      "explanation": "お is the hiragana spelling for this target. Hiragana sign for the basic o reading. Other spellings are not interchangeable just because a sound can overlap in context."
+      "explanation": "お is “o”."
     },
     {
       "type": "choice",
       "id": "exercise-hb-recognition-304b",
-      "prompt": "Which hiragana sign has the basic reading conventionally written ka in romaji?",
+      "prompt": "Which hiragana is “ka”?",
       "options": [
         {
           "id": "option-hb-304f-for-304b",
@@ -301,12 +301,12 @@
         }
       ],
       "correctOptionId": "option-hb-304b-for-304b",
-      "explanation": "か is the hiragana spelling for this target. Hiragana sign for the basic ka reading. Other spellings are not interchangeable just because a sound can overlap in context."
+      "explanation": "か is “ka”."
     },
     {
       "type": "choice",
       "id": "exercise-hb-recognition-304d",
-      "prompt": "Which hiragana sign has the basic reading conventionally written ki in romaji?",
+      "prompt": "Which hiragana is “ki”?",
       "options": [
         {
           "id": "option-hb-304d-for-304d",
@@ -337,12 +337,12 @@
         }
       ],
       "correctOptionId": "option-hb-304d-for-304d",
-      "explanation": "き is the hiragana spelling for this target. Hiragana sign for the basic ki reading. Other spellings are not interchangeable just because a sound can overlap in context."
+      "explanation": "き is “ki”."
     },
     {
       "type": "choice",
       "id": "exercise-hb-recognition-304f",
-      "prompt": "Which hiragana sign has the basic reading conventionally written ku in romaji?",
+      "prompt": "Which hiragana is “ku”?",
       "options": [
         {
           "id": "option-hb-3051-for-304f",
@@ -373,12 +373,12 @@
         }
       ],
       "correctOptionId": "option-hb-304f-for-304f",
-      "explanation": "く is the hiragana spelling for this target. Hiragana sign for the basic ku reading. Other spellings are not interchangeable just because a sound can overlap in context."
+      "explanation": "く is “ku”."
     },
     {
       "type": "choice",
       "id": "exercise-hb-recognition-3051",
-      "prompt": "Which hiragana sign has the basic reading conventionally written ke in romaji?",
+      "prompt": "Which hiragana is “ke”?",
       "options": [
         {
           "id": "option-hb-3042-for-3051",
@@ -409,12 +409,12 @@
         }
       ],
       "correctOptionId": "option-hb-3051-for-3051",
-      "explanation": "け is the hiragana spelling for this target. Hiragana sign for the basic ke reading. Other spellings are not interchangeable just because a sound can overlap in context."
+      "explanation": "け is “ke”."
     },
     {
       "type": "choice",
       "id": "exercise-hb-recognition-3053",
-      "prompt": "Which hiragana sign has the basic reading conventionally written ko in romaji?",
+      "prompt": "Which hiragana is “ko”?",
       "options": [
         {
           "id": "option-hb-3053-for-3053",
@@ -445,7 +445,7 @@
         }
       ],
       "correctOptionId": "option-hb-3053-for-3053",
-      "explanation": "こ is the hiragana spelling for this target. Hiragana sign for the basic ko reading. Other spellings are not interchangeable just because a sound can overlap in context."
+      "explanation": "こ is “ko”."
     }
   ]
 }

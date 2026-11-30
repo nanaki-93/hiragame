@@ -83,7 +83,7 @@
     {
       "type": "choice",
       "id": "exercise-hc-recognition-304d-3083",
-      "prompt": "Which written hiragana uses the ki base sign + small ya (kya)? Compare small and full-sized kana.",
+      "prompt": "Which hiragana is “kya”? It is ki with a small ya.",
       "options": [
         {
           "id": "option-hc-recognition-304d-3083-0",
@@ -112,12 +112,12 @@
         }
       ],
       "correctOptionId": "option-hc-recognition-304d-3083-0",
-      "explanation": "きゃ is kya: ki base sign + small ya. きや uses a full-sized kana, so it is a different spelling."
+      "explanation": "きゃ is “kya”: き with a small ゃ. きや, with a full-size や, is two separate sounds."
     },
     {
       "type": "choice",
       "id": "exercise-hc-recognition-304d-3085",
-      "prompt": "Which written hiragana uses the ki base sign + small yu (kyu)? Compare small and full-sized kana.",
+      "prompt": "Which hiragana is “kyu”? It is ki with a small yu.",
       "options": [
         {
           "id": "option-hc-recognition-304d-3085-0",
@@ -146,12 +146,12 @@
         }
       ],
       "correctOptionId": "option-hc-recognition-304d-3085-2",
-      "explanation": "きゅ is kyu: ki base sign + small yu. きゆ uses a full-sized kana, so it is a different spelling."
+      "explanation": "きゅ is “kyu”: き with a small ゅ. きゆ, with a full-size ゆ, is two separate sounds."
     },
     {
       "type": "choice",
       "id": "exercise-hc-recognition-304d-3087",
-      "prompt": "Which written hiragana uses the ki base sign + small yo (kyo)? Compare small and full-sized kana.",
+      "prompt": "Which hiragana is “kyo”? It is ki with a small yo.",
       "options": [
         {
           "id": "option-hc-recognition-304d-3087-0",
@@ -180,12 +180,12 @@
         }
       ],
       "correctOptionId": "option-hc-recognition-304d-3087-0",
-      "explanation": "きょ is kyo: ki base sign + small yo. きよ uses a full-sized kana, so it is a different spelling."
+      "explanation": "きょ is “kyo”: き with a small ょ. きよ, with a full-size よ, is two separate sounds."
     },
     {
       "type": "choice",
       "id": "exercise-hc-recognition-3057-3083",
-      "prompt": "Which written hiragana uses the shi base sign + small ya (sha)? Compare small and full-sized kana.",
+      "prompt": "Which hiragana is “sha”? It is shi with a small ya.",
       "options": [
         {
           "id": "option-hc-recognition-3057-3083-0",
@@ -214,12 +214,12 @@
         }
       ],
       "correctOptionId": "option-hc-recognition-3057-3083-2",
-      "explanation": "しゃ is sha: shi base sign + small ya. しや uses a full-sized kana, so it is a different spelling."
+      "explanation": "しゃ is “sha”: し with a small ゃ. しや, with a full-size や, is two separate sounds."
     },
     {
       "type": "choice",
       "id": "exercise-hc-recognition-3057-3085",
-      "prompt": "Which written hiragana uses the shi base sign + small yu (shu)? Compare small and full-sized kana.",
+      "prompt": "Which hiragana is “shu”? It is shi with a small yu.",
       "options": [
         {
           "id": "option-hc-recognition-3057-3085-0",
@@ -248,12 +248,12 @@
         }
       ],
       "correctOptionId": "option-hc-recognition-3057-3085-0",
-      "explanation": "しゅ is shu: shi base sign + small yu. しゆ uses a full-sized kana, so it is a different spelling."
+      "explanation": "しゅ is “shu”: し with a small ゅ. しゆ, with a full-size ゆ, is two separate sounds."
     },
     {
       "type": "choice",
       "id": "exercise-hc-recognition-3057-3087",
-      "prompt": "Which written hiragana uses the shi base sign + small yo (sho)? Compare small and full-sized kana.",
+      "prompt": "Which hiragana is “sho”? It is shi with a small yo.",
       "options": [
         {
           "id": "option-hc-recognition-3057-3087-0",
@@ -282,12 +282,12 @@
         }
       ],
       "correctOptionId": "option-hc-recognition-3057-3087-2",
-      "explanation": "しょ is sho: shi base sign + small yo. しよ uses a full-sized kana, so it is a different spelling."
+      "explanation": "しょ is “sho”: し with a small ょ. しよ, with a full-size よ, is two separate sounds."
     },
     {
       "type": "choice",
       "id": "exercise-hc-recognition-3061-3083",
-      "prompt": "Which written hiragana uses the chi base sign + small ya (cha)? Compare small and full-sized kana.",
+      "prompt": "Which hiragana is “cha”? It is chi with a small ya.",
       "options": [
         {
           "id": "option-hc-recognition-3061-3083-0",
@@ -316,12 +316,12 @@
         }
       ],
       "correctOptionId": "option-hc-recognition-3061-3083-0",
-      "explanation": "ちゃ is cha: chi base sign + small ya. ちや uses a full-sized kana, so it is a different spelling."
+      "explanation": "ちゃ is “cha”: ち with a small ゃ. ちや, with a full-size や, is two separate sounds."
     },
     {
       "type": "choice",
       "id": "exercise-hc-recognition-3061-3085",
-      "prompt": "Which written hiragana uses the chi base sign + small yu (chu)? Compare small and full-sized kana.",
+      "prompt": "Which hiragana is “chu”? It is chi with a small yu.",
       "options": [
         {
           "id": "option-hc-recognition-3061-3085-0",
@@ -350,12 +350,12 @@
         }
       ],
       "correctOptionId": "option-hc-recognition-3061-3085-2",
-      "explanation": "ちゅ is chu: chi base sign + small yu. ちゆ uses a full-sized kana, so it is a different spelling."
+      "explanation": "ちゅ is “chu”: ち with a small ゅ. ちゆ, with a full-size ゆ, is two separate sounds."
     },
     {
       "type": "choice",
       "id": "exercise-hc-recognition-3061-3087",
-      "prompt": "Which written hiragana uses the chi base sign + small yo (cho)? Compare small and full-sized kana.",
+      "prompt": "Which hiragana is “cho”? It is chi with a small yo.",
       "options": [
         {
           "id": "option-hc-recognition-3061-3087-0",
@@ -384,7 +384,7 @@
         }
       ],
       "correctOptionId": "option-hc-recognition-3061-3087-0",
-      "explanation": "ちょ is cho: chi base sign + small yo. ちよ uses a full-sized kana, so it is a different spelling."
+      "explanation": "ちょ is “cho”: ち with a small ょ. ちよ, with a full-size よ, is two separate sounds."
     }
   ]
 }

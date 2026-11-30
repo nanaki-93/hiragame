@@ -90,7 +90,7 @@
     {
       "type": "reading",
       "id": "exercise-hv-reading-3060",
-      "prompt": "From the Latin-letter cue below, type its hiragana spelling (not romaji). For same-sound signs use the specified base sign.",
+      "prompt": "Write this sound in hiragana.",
       "stimulus": {
         "surface": "da",
         "reading": "da",
@@ -108,12 +108,12 @@
           }
         }
       ],
-      "explanation": "da is written だ. Hiragana sign for the da reading. Only this authored kana spelling is accepted, not a sound-alike."
+      "explanation": "“da” is written だ: た with the voiced mark ゛."
     },
     {
       "type": "reading",
       "id": "exercise-hv-reading-3062",
-      "prompt": "From the Latin-letter cue below, type its hiragana spelling (not romaji). For same-sound signs use the specified base sign.",
+      "prompt": "Write this sound in hiragana. Two signs share it: the line below says which one.",
       "stimulus": {
         "surface": "di (the voiced spelling of chi)",
         "reading": "di (the voiced spelling of chi)",
@@ -131,12 +131,12 @@
           }
         }
       ],
-      "explanation": "di (the voiced spelling of chi) is written ぢ. Hiragana ぢ: the voiced spelling of ち, conventionally cued as di; spelling is not inferred from sound alone. Only this authored kana spelling is accepted, not a sound-alike."
+      "explanation": "“di” is written ぢ. ぢ is ち with the voiced mark ゛. じ sounds the same but is built on し."
     },
     {
       "type": "reading",
       "id": "exercise-hv-reading-3065",
-      "prompt": "From the Latin-letter cue below, type its hiragana spelling (not romaji). For same-sound signs use the specified base sign.",
+      "prompt": "Write this sound in hiragana. Two signs share it: the line below says which one.",
       "stimulus": {
         "surface": "du (the voiced spelling of tsu)",
         "reading": "du (the voiced spelling of tsu)",
@@ -154,12 +154,12 @@
           }
         }
       ],
-      "explanation": "du (the voiced spelling of tsu) is written づ. Hiragana づ: the voiced spelling of つ, conventionally cued as du; spelling is not inferred from sound alone. Only this authored kana spelling is accepted, not a sound-alike."
+      "explanation": "“du” is written づ. づ is つ with the voiced mark ゛. ず sounds the same but is built on す."
     },
     {
       "type": "reading",
       "id": "exercise-hv-reading-3067",
-      "prompt": "From the Latin-letter cue below, type its hiragana spelling (not romaji). For same-sound signs use the specified base sign.",
+      "prompt": "Write this sound in hiragana.",
       "stimulus": {
         "surface": "de",
         "reading": "de",
@@ -177,12 +177,12 @@
           }
         }
       ],
-      "explanation": "de is written で. Hiragana sign for the de reading. Only this authored kana spelling is accepted, not a sound-alike."
+      "explanation": "“de” is written で: て with the voiced mark ゛."
     },
     {
       "type": "reading",
       "id": "exercise-hv-reading-3069",
-      "prompt": "From the Latin-letter cue below, type its hiragana spelling (not romaji). For same-sound signs use the specified base sign.",
+      "prompt": "Write this sound in hiragana.",
       "stimulus": {
         "surface": "do",
         "reading": "do",
@@ -200,12 +200,12 @@
           }
         }
       ],
-      "explanation": "do is written ど. Hiragana sign for the do reading. Only this authored kana spelling is accepted, not a sound-alike."
+      "explanation": "“do” is written ど: と with the voiced mark ゛."
     },
     {
       "type": "reading",
       "id": "exercise-hv-reading-3070",
-      "prompt": "From the Latin-letter cue below, type its hiragana spelling (not romaji). For same-sound signs use the specified base sign.",
+      "prompt": "Write this sound in hiragana.",
       "stimulus": {
         "surface": "ba",
         "reading": "ba",
@@ -223,12 +223,12 @@
           }
         }
       ],
-      "explanation": "ba is written ば. Hiragana sign for the ba reading. Only this authored kana spelling is accepted, not a sound-alike."
+      "explanation": "“ba” is written ば: は with the voiced mark ゛."
     },
     {
       "type": "reading",
       "id": "exercise-hv-reading-3073",
-      "prompt": "From the Latin-letter cue below, type its hiragana spelling (not romaji). For same-sound signs use the specified base sign.",
+      "prompt": "Write this sound in hiragana.",
       "stimulus": {
         "surface": "bi",
         "reading": "bi",
@@ -246,12 +246,12 @@
           }
         }
       ],
-      "explanation": "bi is written び. Hiragana sign for the bi reading. Only this authored kana spelling is accepted, not a sound-alike."
+      "explanation": "“bi” is written び: ひ with the voiced mark ゛."
     },
     {
       "type": "reading",
       "id": "exercise-hv-reading-3076",
-      "prompt": "From the Latin-letter cue below, type its hiragana spelling (not romaji). For same-sound signs use the specified base sign.",
+      "prompt": "Write this sound in hiragana.",
       "stimulus": {
         "surface": "bu",
         "reading": "bu",
@@ -269,12 +269,12 @@
           }
         }
       ],
-      "explanation": "bu is written ぶ. Hiragana sign for the bu reading. Only this authored kana spelling is accepted, not a sound-alike."
+      "explanation": "“bu” is written ぶ: ふ with the voiced mark ゛."
     },
     {
       "type": "reading",
       "id": "exercise-hv-reading-3079",
-      "prompt": "From the Latin-letter cue below, type its hiragana spelling (not romaji). For same-sound signs use the specified base sign.",
+      "prompt": "Write this sound in hiragana.",
       "stimulus": {
         "surface": "be",
         "reading": "be",
@@ -292,12 +292,12 @@
           }
         }
       ],
-      "explanation": "be is written べ. Hiragana sign for the be reading. Only this authored kana spelling is accepted, not a sound-alike."
+      "explanation": "“be” is written べ: へ with the voiced mark ゛."
     },
     {
       "type": "reading",
       "id": "exercise-hv-reading-307c",
-      "prompt": "From the Latin-letter cue below, type its hiragana spelling (not romaji). For same-sound signs use the specified base sign.",
+      "prompt": "Write this sound in hiragana.",
       "stimulus": {
         "surface": "bo",
         "reading": "bo",
@@ -315,7 +315,7 @@
           }
         }
       ],
-      "explanation": "bo is written ぼ. Hiragana sign for the bo reading. Only this authored kana spelling is accepted, not a sound-alike."
+      "explanation": "“bo” is written ぼ: ほ with the voiced mark ゛."
     }
   ]
 }

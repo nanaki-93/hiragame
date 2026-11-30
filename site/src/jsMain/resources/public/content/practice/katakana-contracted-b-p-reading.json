@@ -62,8 +62,8 @@
     {
       "type": "reading",
       "id": "exercise-kc-reading-30d3-30e3",
-      "prompt": "Type the contracted katakana bya using the ビ base sign and a small kana. Do not use a full-sized kana.",
-      "explanation": "ビャ is the contracted bya spelling. Small ャ joins ビ; ビヤ uses full-sized ヤ. These written forms are not interchangeable.",
+      "prompt": "Write “bya” in katakana: ビ and a small sign.",
+      "explanation": "“bya” is written ビャ: ビ with a small ャ. ビヤ, with a full-size ヤ, is two separate sounds.",
       "stimulus": {
         "surface": "bya — ビ base sign + small kana",
         "reading": "bya — ビ base sign + small kana",
@@ -85,8 +85,8 @@
     {
       "type": "reading",
       "id": "exercise-kc-reading-30d3-30e5",
-      "prompt": "Type the contracted katakana byu using the ビ base sign and a small kana. Do not use a full-sized kana.",
-      "explanation": "ビュ is the contracted byu spelling. Small ュ joins ビ; ビユ uses full-sized ユ. These written forms are not interchangeable.",
+      "prompt": "Write “byu” in katakana: ビ and a small sign.",
+      "explanation": "“byu” is written ビュ: ビ with a small ュ. ビユ, with a full-size ユ, is two separate sounds.",
       "stimulus": {
         "surface": "byu — ビ base sign + small kana",
         "reading": "byu — ビ base sign + small kana",
@@ -108,8 +108,8 @@
     {
       "type": "reading",
       "id": "exercise-kc-reading-30d3-30e7",
-      "prompt": "Type the contracted katakana byo using the ビ base sign and a small kana. Do not use a full-sized kana.",
-      "explanation": "ビョ is the contracted byo spelling. Small ョ joins ビ; ビヨ uses full-sized ヨ. These written forms are not interchangeable.",
+      "prompt": "Write “byo” in katakana: ビ and a small sign.",
+      "explanation": "“byo” is written ビョ: ビ with a small ョ. ビヨ, with a full-size ヨ, is two separate sounds.",
       "stimulus": {
         "surface": "byo — ビ base sign + small kana",
         "reading": "byo — ビ base sign + small kana",
@@ -131,8 +131,8 @@
     {
       "type": "reading",
       "id": "exercise-kc-reading-30d4-30e3",
-      "prompt": "Type the contracted katakana pya using the ピ base sign and a small kana. Do not use a full-sized kana.",
-      "explanation": "ピャ is the contracted pya spelling. Small ャ joins ピ; ピヤ uses full-sized ヤ. These written forms are not interchangeable.",
+      "prompt": "Write “pya” in katakana: ピ and a small sign.",
+      "explanation": "“pya” is written ピャ: ピ with a small ャ. ピヤ, with a full-size ヤ, is two separate sounds.",
       "stimulus": {
         "surface": "pya — ピ base sign + small kana",
         "reading": "pya — ピ base sign + small kana",
@@ -154,8 +154,8 @@
     {
       "type": "reading",
       "id": "exercise-kc-reading-30d4-30e5",
-      "prompt": "Type the contracted katakana pyu using the ピ base sign and a small kana. Do not use a full-sized kana.",
-      "explanation": "ピュ is the contracted pyu spelling. Small ュ joins ピ; ピユ uses full-sized ユ. These written forms are not interchangeable.",
+      "prompt": "Write “pyu” in katakana: ピ and a small sign.",
+      "explanation": "“pyu” is written ピュ: ピ with a small ュ. ピユ, with a full-size ユ, is two separate sounds.",
       "stimulus": {
         "surface": "pyu — ピ base sign + small kana",
         "reading": "pyu — ピ base sign + small kana",
@@ -177,8 +177,8 @@
     {
       "type": "reading",
       "id": "exercise-kc-reading-30d4-30e7",
-      "prompt": "Type the contracted katakana pyo using the ピ base sign and a small kana. Do not use a full-sized kana.",
-      "explanation": "ピョ is the contracted pyo spelling. Small ョ joins ピ; ピヨ uses full-sized ヨ. These written forms are not interchangeable.",
+      "prompt": "Write “pyo” in katakana: ピ and a small sign.",
+      "explanation": "“pyo” is written ピョ: ピ with a small ョ. ピヨ, with a full-size ヨ, is two separate sounds.",
       "stimulus": {
         "surface": "pyo — ピ base sign + small kana",
         "reading": "pyo — ピ base sign + small kana",

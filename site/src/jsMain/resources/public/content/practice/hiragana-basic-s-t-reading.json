@@ -90,7 +90,7 @@
     {
       "type": "reading",
       "id": "exercise-hb-reading-3055",
-      "prompt": "From the Latin-letter cue below, recall and type its hiragana spelling (not romaji).",
+      "prompt": "Write this sound in hiragana.",
       "stimulus": {
         "surface": "sa",
         "reading": "sa",
@@ -108,12 +108,12 @@
           }
         }
       ],
-      "explanation": "The hiragana spelling for the cue sa is さ. Hiragana sign for the basic sa reading. Only this authored kana spelling is accepted; this is not a pronunciation-equivalence test."
+      "explanation": "“sa” is written さ."
     },
     {
       "type": "reading",
       "id": "exercise-hb-reading-3057",
-      "prompt": "From the Latin-letter cue below, recall and type its hiragana spelling (not romaji).",
+      "prompt": "Write this sound in hiragana.",
       "stimulus": {
         "surface": "shi",
         "reading": "shi",
@@ -131,12 +131,12 @@
           }
         }
       ],
-      "explanation": "The hiragana spelling for the cue shi is し. Hiragana sign for the basic shi reading. Only this authored kana spelling is accepted; this is not a pronunciation-equivalence test."
+      "explanation": "“shi” is written し."
     },
     {
       "type": "reading",
       "id": "exercise-hb-reading-3059",
-      "prompt": "From the Latin-letter cue below, recall and type its hiragana spelling (not romaji).",
+      "prompt": "Write this sound in hiragana.",
       "stimulus": {
         "surface": "su",
         "reading": "su",
@@ -154,12 +154,12 @@
           }
         }
       ],
-      "explanation": "The hiragana spelling for the cue su is す. Hiragana sign for the basic su reading. Only this authored kana spelling is accepted; this is not a pronunciation-equivalence test."
+      "explanation": "“su” is written す."
     },
     {
       "type": "reading",
       "id": "exercise-hb-reading-305b",
-      "prompt": "From the Latin-letter cue below, recall and type its hiragana spelling (not romaji).",
+      "prompt": "Write this sound in hiragana.",
       "stimulus": {
         "surface": "se",
         "reading": "se",
@@ -177,12 +177,12 @@
           }
         }
       ],
-      "explanation": "The hiragana spelling for the cue se is せ. Hiragana sign for the basic se reading. Only this authored kana spelling is accepted; this is not a pronunciation-equivalence test."
+      "explanation": "“se” is written せ."
     },
     {
       "type": "reading",
       "id": "exercise-hb-reading-305d",
-      "prompt": "From the Latin-letter cue below, recall and type its hiragana spelling (not romaji).",
+      "prompt": "Write this sound in hiragana.",
       "stimulus": {
         "surface": "so",
         "reading": "so",
@@ -200,12 +200,12 @@
           }
         }
       ],
-      "explanation": "The hiragana spelling for the cue so is そ. Hiragana sign for the basic so reading. Only this authored kana spelling is accepted; this is not a pronunciation-equivalence test."
+      "explanation": "“so” is written そ."
     },
     {
       "type": "reading",
       "id": "exercise-hb-reading-305f",
-      "prompt": "From the Latin-letter cue below, recall and type its hiragana spelling (not romaji).",
+      "prompt": "Write this sound in hiragana.",
       "stimulus": {
         "surface": "ta",
         "reading": "ta",
@@ -223,12 +223,12 @@
           }
         }
       ],
-      "explanation": "The hiragana spelling for the cue ta is た. Hiragana sign for the basic ta reading. Only this authored kana spelling is accepted; this is not a pronunciation-equivalence test."
+      "explanation": "“ta” is written た."
     },
     {
       "type": "reading",
       "id": "exercise-hb-reading-3061",
-      "prompt": "From the Latin-letter cue below, recall and type its hiragana spelling (not romaji).",
+      "prompt": "Write this sound in hiragana.",
       "stimulus": {
         "surface": "chi",
         "reading": "chi",
@@ -246,12 +246,12 @@
           }
         }
       ],
-      "explanation": "The hiragana spelling for the cue chi is ち. Hiragana sign for the basic chi reading. Only this authored kana spelling is accepted; this is not a pronunciation-equivalence test."
+      "explanation": "“chi” is written ち."
     },
     {
       "type": "reading",
       "id": "exercise-hb-reading-3064",
-      "prompt": "From the Latin-letter cue below, recall and type its hiragana spelling (not romaji).",
+      "prompt": "Write this sound in hiragana.",
       "stimulus": {
         "surface": "tsu",
         "reading": "tsu",
@@ -269,12 +269,12 @@
           }
         }
       ],
-      "explanation": "The hiragana spelling for the cue tsu is つ. Hiragana sign for the basic tsu reading. Only this authored kana spelling is accepted; this is not a pronunciation-equivalence test."
+      "explanation": "“tsu” is written つ."
     },
     {
       "type": "reading",
       "id": "exercise-hb-reading-3066",
-      "prompt": "From the Latin-letter cue below, recall and type its hiragana spelling (not romaji).",
+      "prompt": "Write this sound in hiragana.",
       "stimulus": {
         "surface": "te",
         "reading": "te",
@@ -292,12 +292,12 @@
           }
         }
       ],
-      "explanation": "The hiragana spelling for the cue te is て. Hiragana sign for the basic te reading. Only this authored kana spelling is accepted; this is not a pronunciation-equivalence test."
+      "explanation": "“te” is written て."
     },
     {
       "type": "reading",
       "id": "exercise-hb-reading-3068",
-      "prompt": "From the Latin-letter cue below, recall and type its hiragana spelling (not romaji).",
+      "prompt": "Write this sound in hiragana.",
       "stimulus": {
         "surface": "to",
         "reading": "to",
@@ -315,7 +315,7 @@
           }
         }
       ],
-      "explanation": "The hiragana spelling for the cue to is と. Hiragana sign for the basic to reading. Only this authored kana spelling is accepted; this is not a pronunciation-equivalence test."
+      "explanation": "“to” is written と."
     }
   ]
 }

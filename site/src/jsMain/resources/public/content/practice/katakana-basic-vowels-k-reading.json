@@ -90,7 +90,7 @@
     {
       "type": "reading",
       "id": "exercise-kb-reading-30a2",
-      "prompt": "From the Latin-letter spelling cue below, recall and type its katakana sign (not romaji).",
+      "prompt": "Write this sound in katakana.",
       "stimulus": {
         "surface": "a",
         "reading": "a",
@@ -108,12 +108,12 @@
           }
         }
       ],
-      "explanation": "The katakana spelling for written a is ア. Katakana sign for the basic a reading. Only the authored katakana spelling is accepted; hiragana is not an alias."
+      "explanation": "“a” is written ア."
     },
     {
       "type": "reading",
       "id": "exercise-kb-reading-30a4",
-      "prompt": "From the Latin-letter spelling cue below, recall and type its katakana sign (not romaji).",
+      "prompt": "Write this sound in katakana.",
       "stimulus": {
         "surface": "i",
         "reading": "i",
@@ -131,12 +131,12 @@
           }
         }
       ],
-      "explanation": "The katakana spelling for written i is イ. Katakana sign for the basic i reading. Only the authored katakana spelling is accepted; hiragana is not an alias."
+      "explanation": "“i” is written イ."
     },
     {
       "type": "reading",
       "id": "exercise-kb-reading-30a6",
-      "prompt": "From the Latin-letter spelling cue below, recall and type its katakana sign (not romaji).",
+      "prompt": "Write this sound in katakana.",
       "stimulus": {
         "surface": "u",
         "reading": "u",
@@ -154,12 +154,12 @@
           }
         }
       ],
-      "explanation": "The katakana spelling for written u is ウ. Katakana sign for the basic u reading. Only the authored katakana spelling is accepted; hiragana is not an alias."
+      "explanation": "“u” is written ウ."
     },
     {
       "type": "reading",
       "id": "exercise-kb-reading-30a8",
-      "prompt": "From the Latin-letter spelling cue below, recall and type its katakana sign (not romaji).",
+      "prompt": "Write this sound in katakana.",
       "stimulus": {
         "surface": "e",
         "reading": "e",
@@ -177,12 +177,12 @@
           }
         }
       ],
-      "explanation": "The katakana spelling for written e is エ. Katakana sign for the basic e reading. Only the authored katakana spelling is accepted; hiragana is not an alias."
+      "explanation": "“e” is written エ."
     },
     {
       "type": "reading",
       "id": "exercise-kb-reading-30aa",
-      "prompt": "From the Latin-letter spelling cue below, recall and type its katakana sign (not romaji).",
+      "prompt": "Write this sound in katakana.",
       "stimulus": {
         "surface": "o",
         "reading": "o",
@@ -200,12 +200,12 @@
           }
         }
       ],
-      "explanation": "The katakana spelling for written o is オ. Katakana sign for the basic o reading. Only the authored katakana spelling is accepted; hiragana is not an alias."
+      "explanation": "“o” is written オ."
     },
     {
       "type": "reading",
       "id": "exercise-kb-reading-30ab",
-      "prompt": "From the Latin-letter spelling cue below, recall and type its katakana sign (not romaji).",
+      "prompt": "Write this sound in katakana.",
       "stimulus": {
         "surface": "ka",
         "reading": "ka",
@@ -223,12 +223,12 @@
           }
         }
       ],
-      "explanation": "The katakana spelling for written ka is カ. Katakana sign for the basic ka reading. Only the authored katakana spelling is accepted; hiragana is not an alias."
+      "explanation": "“ka” is written カ."
     },
     {
       "type": "reading",
       "id": "exercise-kb-reading-30ad",
-      "prompt": "From the Latin-letter spelling cue below, recall and type its katakana sign (not romaji).",
+      "prompt": "Write this sound in katakana.",
       "stimulus": {
         "surface": "ki",
         "reading": "ki",
@@ -246,12 +246,12 @@
           }
         }
       ],
-      "explanation": "The katakana spelling for written ki is キ. Katakana sign for the basic ki reading. Only the authored katakana spelling is accepted; hiragana is not an alias."
+      "explanation": "“ki” is written キ."
     },
     {
       "type": "reading",
       "id": "exercise-kb-reading-30af",
-      "prompt": "From the Latin-letter spelling cue below, recall and type its katakana sign (not romaji).",
+      "prompt": "Write this sound in katakana.",
       "stimulus": {
         "surface": "ku",
         "reading": "ku",
@@ -269,12 +269,12 @@
           }
         }
       ],
-      "explanation": "The katakana spelling for written ku is ク. Katakana sign for the basic ku reading. Only the authored katakana spelling is accepted; hiragana is not an alias."
+      "explanation": "“ku” is written ク."
     },
     {
       "type": "reading",
       "id": "exercise-kb-reading-30b1",
-      "prompt": "From the Latin-letter spelling cue below, recall and type its katakana sign (not romaji).",
+      "prompt": "Write this sound in katakana.",
       "stimulus": {
         "surface": "ke",
         "reading": "ke",
@@ -292,12 +292,12 @@
           }
         }
       ],
-      "explanation": "The katakana spelling for written ke is ケ. Katakana sign for the basic ke reading. Only the authored katakana spelling is accepted; hiragana is not an alias."
+      "explanation": "“ke” is written ケ."
     },
     {
       "type": "reading",
       "id": "exercise-kb-reading-30b3",
-      "prompt": "From the Latin-letter spelling cue below, recall and type its katakana sign (not romaji).",
+      "prompt": "Write this sound in katakana.",
       "stimulus": {
         "surface": "ko",
         "reading": "ko",
@@ -315,7 +315,7 @@
           }
         }
       ],
-      "explanation": "The katakana spelling for written ko is コ. Katakana sign for the basic ko reading. Only the authored katakana spelling is accepted; hiragana is not an alias."
+      "explanation": "“ko” is written コ."
     }
   ]
 }

@@ -83,7 +83,7 @@
     {
       "type": "reading",
       "id": "exercise-hc-reading-308a-3083",
-      "prompt": "Type the contracted hiragana spelling in kana, not Latin letters. The cue names the base and small kana.",
+      "prompt": "Write this combined sound in hiragana: one sign and a small ya, yu or yo.",
       "stimulus": {
         "surface": "rya (ri base sign + small ya)",
         "reading": "rya (ri base sign + small ya)",
@@ -101,12 +101,12 @@
           }
         }
       ],
-      "explanation": "Write りゃ for rya (ri base sign + small ya). A full-sized ya would change the spelling; only this authored kana answer is accepted."
+      "explanation": "“rya” is written りゃ: り with a small ゃ. りや, with a full-size や, is two separate sounds."
     },
     {
       "type": "reading",
       "id": "exercise-hc-reading-308a-3085",
-      "prompt": "Type the contracted hiragana spelling in kana, not Latin letters. The cue names the base and small kana.",
+      "prompt": "Write this combined sound in hiragana: one sign and a small ya, yu or yo.",
       "stimulus": {
         "surface": "ryu (ri base sign + small yu)",
         "reading": "ryu (ri base sign + small yu)",
@@ -124,12 +124,12 @@
           }
         }
       ],
-      "explanation": "Write りゅ for ryu (ri base sign + small yu). A full-sized yu would change the spelling; only this authored kana answer is accepted."
+      "explanation": "“ryu” is written りゅ: り with a small ゅ. りゆ, with a full-size ゆ, is two separate sounds."
     },
     {
       "type": "reading",
       "id": "exercise-hc-reading-308a-3087",
-      "prompt": "Type the contracted hiragana spelling in kana, not Latin letters. The cue names the base and small kana.",
+      "prompt": "Write this combined sound in hiragana: one sign and a small ya, yu or yo.",
       "stimulus": {
         "surface": "ryo (ri base sign + small yo)",
         "reading": "ryo (ri base sign + small yo)",
@@ -147,12 +147,12 @@
           }
         }
       ],
-      "explanation": "Write りょ for ryo (ri base sign + small yo). A full-sized yo would change the spelling; only this authored kana answer is accepted."
+      "explanation": "“ryo” is written りょ: り with a small ょ. りよ, with a full-size よ, is two separate sounds."
     },
     {
       "type": "reading",
       "id": "exercise-hc-reading-304e-3083",
-      "prompt": "Type the contracted hiragana spelling in kana, not Latin letters. The cue names the base and small kana.",
+      "prompt": "Write this combined sound in hiragana: one sign and a small ya, yu or yo.",
       "stimulus": {
         "surface": "gya (gi base sign + small ya)",
         "reading": "gya (gi base sign + small ya)",
@@ -170,12 +170,12 @@
           }
         }
       ],
-      "explanation": "Write ぎゃ for gya (gi base sign + small ya). A full-sized ya would change the spelling; only this authored kana answer is accepted."
+      "explanation": "“gya” is written ぎゃ: ぎ with a small ゃ. ぎや, with a full-size や, is two separate sounds."
     },
     {
       "type": "reading",
       "id": "exercise-hc-reading-304e-3085",
-      "prompt": "Type the contracted hiragana spelling in kana, not Latin letters. The cue names the base and small kana.",
+      "prompt": "Write this combined sound in hiragana: one sign and a small ya, yu or yo.",
       "stimulus": {
         "surface": "gyu (gi base sign + small yu)",
         "reading": "gyu (gi base sign + small yu)",
@@ -193,12 +193,12 @@
           }
         }
       ],
-      "explanation": "Write ぎゅ for gyu (gi base sign + small yu). A full-sized yu would change the spelling; only this authored kana answer is accepted."
+      "explanation": "“gyu” is written ぎゅ: ぎ with a small ゅ. ぎゆ, with a full-size ゆ, is two separate sounds."
     },
     {
       "type": "reading",
       "id": "exercise-hc-reading-304e-3087",
-      "prompt": "Type the contracted hiragana spelling in kana, not Latin letters. The cue names the base and small kana.",
+      "prompt": "Write this combined sound in hiragana: one sign and a small ya, yu or yo.",
       "stimulus": {
         "surface": "gyo (gi base sign + small yo)",
         "reading": "gyo (gi base sign + small yo)",
@@ -216,12 +216,12 @@
           }
         }
       ],
-      "explanation": "Write ぎょ for gyo (gi base sign + small yo). A full-sized yo would change the spelling; only this authored kana answer is accepted."
+      "explanation": "“gyo” is written ぎょ: ぎ with a small ょ. ぎよ, with a full-size よ, is two separate sounds."
     },
     {
       "type": "reading",
       "id": "exercise-hc-reading-3058-3083",
-      "prompt": "Type the contracted hiragana spelling in kana, not Latin letters. The cue names the base and small kana.",
+      "prompt": "Write this combined sound in hiragana: one sign and a small ya, yu or yo.",
       "stimulus": {
         "surface": "ja (ji (voiced shi) base sign + small ya)",
         "reading": "ja (ji (voiced shi) base sign + small ya)",
@@ -239,12 +239,12 @@
           }
         }
       ],
-      "explanation": "Write じゃ for ja (ji (voiced shi) base sign + small ya). A full-sized ya would change the spelling; only this authored kana answer is accepted."
+      "explanation": "“ja” is written じゃ: じ with a small ゃ. じや, with a full-size や, is two separate sounds."
     },
     {
       "type": "reading",
       "id": "exercise-hc-reading-3058-3085",
-      "prompt": "Type the contracted hiragana spelling in kana, not Latin letters. The cue names the base and small kana.",
+      "prompt": "Write this combined sound in hiragana: one sign and a small ya, yu or yo.",
       "stimulus": {
         "surface": "ju (ji (voiced shi) base sign + small yu)",
         "reading": "ju (ji (voiced shi) base sign + small yu)",
@@ -262,12 +262,12 @@
           }
         }
       ],
-      "explanation": "Write じゅ for ju (ji (voiced shi) base sign + small yu). A full-sized yu would change the spelling; only this authored kana answer is accepted."
+      "explanation": "“ju” is written じゅ: じ with a small ゅ. じゆ, with a full-size ゆ, is two separate sounds."
     },
     {
       "type": "reading",
       "id": "exercise-hc-reading-3058-3087",
-      "prompt": "Type the contracted hiragana spelling in kana, not Latin letters. The cue names the base and small kana.",
+      "prompt": "Write this combined sound in hiragana: one sign and a small ya, yu or yo.",
       "stimulus": {
         "surface": "jo (ji (voiced shi) base sign + small yo)",
         "reading": "jo (ji (voiced shi) base sign + small yo)",
@@ -285,7 +285,7 @@
           }
         }
       ],
-      "explanation": "Write じょ for jo (ji (voiced shi) base sign + small yo). A full-sized yo would change the spelling; only this authored kana answer is accepted."
+      "explanation": "“jo” is written じょ: じ with a small ょ. じよ, with a full-size よ, is two separate sounds."
     }
   ]
 }

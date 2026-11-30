@@ -62,7 +62,7 @@
     {
       "type": "choice",
       "id": "exercise-hc-recognition-3073-3083",
-      "prompt": "Which written hiragana uses the bi base sign + small ya (bya)? Compare small and full-sized kana.",
+      "prompt": "Which hiragana is “bya”? It is bi with a small ya.",
       "options": [
         {
           "id": "option-hc-recognition-3073-3083-0",
@@ -91,12 +91,12 @@
         }
       ],
       "correctOptionId": "option-hc-recognition-3073-3083-0",
-      "explanation": "びゃ is bya: bi base sign + small ya. びや uses a full-sized kana, so it is a different spelling."
+      "explanation": "びゃ is “bya”: び with a small ゃ. びや, with a full-size や, is two separate sounds."
     },
     {
       "type": "choice",
       "id": "exercise-hc-recognition-3073-3085",
-      "prompt": "Which written hiragana uses the bi base sign + small yu (byu)? Compare small and full-sized kana.",
+      "prompt": "Which hiragana is “byu”? It is bi with a small yu.",
       "options": [
         {
           "id": "option-hc-recognition-3073-3085-0",
@@ -125,12 +125,12 @@
         }
       ],
       "correctOptionId": "option-hc-recognition-3073-3085-2",
-      "explanation": "びゅ is byu: bi base sign + small yu. びゆ uses a full-sized kana, so it is a different spelling."
+      "explanation": "びゅ is “byu”: び with a small ゅ. びゆ, with a full-size ゆ, is two separate sounds."
     },
     {
       "type": "choice",
       "id": "exercise-hc-recognition-3073-3087",
-      "prompt": "Which written hiragana uses the bi base sign + small yo (byo)? Compare small and full-sized kana.",
+      "prompt": "Which hiragana is “byo”? It is bi with a small yo.",
       "options": [
         {
           "id": "option-hc-recognition-3073-3087-0",
@@ -159,12 +159,12 @@
         }
       ],
       "correctOptionId": "option-hc-recognition-3073-3087-0",
-      "explanation": "びょ is byo: bi base sign + small yo. びよ uses a full-sized kana, so it is a different spelling."
+      "explanation": "びょ is “byo”: び with a small ょ. びよ, with a full-size よ, is two separate sounds."
     },
     {
       "type": "choice",
       "id": "exercise-hc-recognition-3074-3083",
-      "prompt": "Which written hiragana uses the pi base sign + small ya (pya)? Compare small and full-sized kana.",
+      "prompt": "Which hiragana is “pya”? It is pi with a small ya.",
       "options": [
         {
           "id": "option-hc-recognition-3074-3083-0",
@@ -193,12 +193,12 @@
         }
       ],
       "correctOptionId": "option-hc-recognition-3074-3083-2",
-      "explanation": "ぴゃ is pya: pi base sign + small ya. ぴや uses a full-sized kana, so it is a different spelling."
+      "explanation": "ぴゃ is “pya”: ぴ with a small ゃ. ぴや, with a full-size や, is two separate sounds."
     },
     {
       "type": "choice",
       "id": "exercise-hc-recognition-3074-3085",
-      "prompt": "Which written hiragana uses the pi base sign + small yu (pyu)? Compare small and full-sized kana.",
+      "prompt": "Which hiragana is “pyu”? It is pi with a small yu.",
       "options": [
         {
           "id": "option-hc-recognition-3074-3085-0",
@@ -227,12 +227,12 @@
         }
       ],
       "correctOptionId": "option-hc-recognition-3074-3085-0",
-      "explanation": "ぴゅ is pyu: pi base sign + small yu. ぴゆ uses a full-sized kana, so it is a different spelling."
+      "explanation": "ぴゅ is “pyu”: ぴ with a small ゅ. ぴゆ, with a full-size ゆ, is two separate sounds."
     },
     {
       "type": "choice",
       "id": "exercise-hc-recognition-3074-3087",
-      "prompt": "Which written hiragana uses the pi base sign + small yo (pyo)? Compare small and full-sized kana.",
+      "prompt": "Which hiragana is “pyo”? It is pi with a small yo.",
       "options": [
         {
           "id": "option-hc-recognition-3074-3087-0",
@@ -261,7 +261,7 @@
         }
       ],
       "correctOptionId": "option-hc-recognition-3074-3087-2",
-      "explanation": "ぴょ is pyo: pi base sign + small yo. ぴよ uses a full-sized kana, so it is a different spelling."
+      "explanation": "ぴょ is “pyo”: ぴ with a small ょ. ぴよ, with a full-size よ, is two separate sounds."
     }
   ]
 }

@@ -90,7 +90,7 @@
     {
       "type": "reading",
       "id": "exercise-hb-reading-3042",
-      "prompt": "From the Latin-letter cue below, recall and type its hiragana spelling (not romaji).",
+      "prompt": "Write this sound in hiragana.",
       "stimulus": {
         "surface": "a",
         "reading": "a",
@@ -108,12 +108,12 @@
           }
         }
       ],
-      "explanation": "The hiragana spelling for the cue a is あ. Hiragana sign for the basic a reading. Only this authored kana spelling is accepted; this is not a pronunciation-equivalence test."
+      "explanation": "“a” is written あ."
     },
     {
       "type": "reading",
       "id": "exercise-hb-reading-3044",
-      "prompt": "From the Latin-letter cue below, recall and type its hiragana spelling (not romaji).",
+      "prompt": "Write this sound in hiragana.",
       "stimulus": {
         "surface": "i",
         "reading": "i",
@@ -131,12 +131,12 @@
           }
         }
       ],
-      "explanation": "The hiragana spelling for the cue i is い. Hiragana sign for the basic i reading. Only this authored kana spelling is accepted; this is not a pronunciation-equivalence test."
+      "explanation": "“i” is written い."
     },
     {
       "type": "reading",
       "id": "exercise-hb-reading-3046",
-      "prompt": "From the Latin-letter cue below, recall and type its hiragana spelling (not romaji).",
+      "prompt": "Write this sound in hiragana.",
       "stimulus": {
         "surface": "u",
         "reading": "u",
@@ -154,12 +154,12 @@
           }
         }
       ],
-      "explanation": "The hiragana spelling for the cue u is う. Hiragana sign for the basic u reading. Only this authored kana spelling is accepted; this is not a pronunciation-equivalence test."
+      "explanation": "“u” is written う."
     },
     {
       "type": "reading",
       "id": "exercise-hb-reading-3048",
-      "prompt": "From the Latin-letter cue below, recall and type its hiragana spelling (not romaji).",
+      "prompt": "Write this sound in hiragana.",
       "stimulus": {
         "surface": "e",
         "reading": "e",
@@ -177,12 +177,12 @@
           }
         }
       ],
-      "explanation": "The hiragana spelling for the cue e is え. Hiragana sign for the basic e reading. Only this authored kana spelling is accepted; this is not a pronunciation-equivalence test."
+      "explanation": "“e” is written え."
     },
     {
       "type": "reading",
       "id": "exercise-hb-reading-304a",
-      "prompt": "From the Latin-letter cue below, recall and type its hiragana spelling (not romaji).",
+      "prompt": "Write this sound in hiragana.",
       "stimulus": {
         "surface": "o",
         "reading": "o",
@@ -200,12 +200,12 @@
           }
         }
       ],
-      "explanation": "The hiragana spelling for the cue o is お. Hiragana sign for the basic o reading. Only this authored kana spelling is accepted; this is not a pronunciation-equivalence test."
+      "explanation": "“o” is written お."
     },
     {
       "type": "reading",
       "id": "exercise-hb-reading-304b",
-      "prompt": "From the Latin-letter cue below, recall and type its hiragana spelling (not romaji).",
+      "prompt": "Write this sound in hiragana.",
       "stimulus": {
         "surface": "ka",
         "reading": "ka",
@@ -223,12 +223,12 @@
           }
         }
       ],
-      "explanation": "The hiragana spelling for the cue ka is か. Hiragana sign for the basic ka reading. Only this authored kana spelling is accepted; this is not a pronunciation-equivalence test."
+      "explanation": "“ka” is written か."
     },
     {
       "type": "reading",
       "id": "exercise-hb-reading-304d",
-      "prompt": "From the Latin-letter cue below, recall and type its hiragana spelling (not romaji).",
+      "prompt": "Write this sound in hiragana.",
       "stimulus": {
         "surface": "ki",
         "reading": "ki",
@@ -246,12 +246,12 @@
           }
         }
       ],
-      "explanation": "The hiragana spelling for the cue ki is き. Hiragana sign for the basic ki reading. Only this authored kana spelling is accepted; this is not a pronunciation-equivalence test."
+      "explanation": "“ki” is written き."
     },
     {
       "type": "reading",
       "id": "exercise-hb-reading-304f",
-      "prompt": "From the Latin-letter cue below, recall and type its hiragana spelling (not romaji).",
+      "prompt": "Write this sound in hiragana.",
       "stimulus": {
         "surface": "ku",
         "reading": "ku",
@@ -269,12 +269,12 @@
           }
         }
       ],
-      "explanation": "The hiragana spelling for the cue ku is く. Hiragana sign for the basic ku reading. Only this authored kana spelling is accepted; this is not a pronunciation-equivalence test."
+      "explanation": "“ku” is written く."
     },
     {
       "type": "reading",
       "id": "exercise-hb-reading-3051",
-      "prompt": "From the Latin-letter cue below, recall and type its hiragana spelling (not romaji).",
+      "prompt": "Write this sound in hiragana.",
       "stimulus": {
         "surface": "ke",
         "reading": "ke",
@@ -292,12 +292,12 @@
           }
         }
       ],
-      "explanation": "The hiragana spelling for the cue ke is け. Hiragana sign for the basic ke reading. Only this authored kana spelling is accepted; this is not a pronunciation-equivalence test."
+      "explanation": "“ke” is written け."
     },
     {
       "type": "reading",
       "id": "exercise-hb-reading-3053",
-      "prompt": "From the Latin-letter cue below, recall and type its hiragana spelling (not romaji).",
+      "prompt": "Write this sound in hiragana.",
       "stimulus": {
         "surface": "ko",
         "reading": "ko",
@@ -315,7 +315,7 @@
           }
         }
       ],
-      "explanation": "The hiragana spelling for the cue ko is こ. Hiragana sign for the basic ko reading. Only this authored kana spelling is accepted; this is not a pronunciation-equivalence test."
+      "explanation": "“ko” is written こ."
     }
   ]
 }

@@ -76,7 +76,7 @@
     {
       "type": "reading",
       "id": "exercise-hb-reading-3089",
-      "prompt": "From the Latin-letter cue below, recall and type its hiragana spelling (not romaji).",
+      "prompt": "Write this sound in hiragana.",
       "stimulus": {
         "surface": "ra",
         "reading": "ra",
@@ -94,12 +94,12 @@
           }
         }
       ],
-      "explanation": "The hiragana spelling for the cue ra is ら. Hiragana sign for the basic ra reading. Only this authored kana spelling is accepted; this is not a pronunciation-equivalence test."
+      "explanation": "“ra” is written ら."
     },
     {
       "type": "reading",
       "id": "exercise-hb-reading-308a",
-      "prompt": "From the Latin-letter cue below, recall and type its hiragana spelling (not romaji).",
+      "prompt": "Write this sound in hiragana.",
       "stimulus": {
         "surface": "ri",
         "reading": "ri",
@@ -117,12 +117,12 @@
           }
         }
       ],
-      "explanation": "The hiragana spelling for the cue ri is り. Hiragana sign for the basic ri reading. Only this authored kana spelling is accepted; this is not a pronunciation-equivalence test."
+      "explanation": "“ri” is written り."
     },
     {
       "type": "reading",
       "id": "exercise-hb-reading-308b",
-      "prompt": "From the Latin-letter cue below, recall and type its hiragana spelling (not romaji).",
+      "prompt": "Write this sound in hiragana.",
       "stimulus": {
         "surface": "ru",
         "reading": "ru",
@@ -140,12 +140,12 @@
           }
         }
       ],
-      "explanation": "The hiragana spelling for the cue ru is る. Hiragana sign for the basic ru reading. Only this authored kana spelling is accepted; this is not a pronunciation-equivalence test."
+      "explanation": "“ru” is written る."
     },
     {
       "type": "reading",
       "id": "exercise-hb-reading-308c",
-      "prompt": "From the Latin-letter cue below, recall and type its hiragana spelling (not romaji).",
+      "prompt": "Write this sound in hiragana.",
       "stimulus": {
         "surface": "re",
         "reading": "re",
@@ -163,12 +163,12 @@
           }
         }
       ],
-      "explanation": "The hiragana spelling for the cue re is れ. Hiragana sign for the basic re reading. Only this authored kana spelling is accepted; this is not a pronunciation-equivalence test."
+      "explanation": "“re” is written れ."
     },
     {
       "type": "reading",
       "id": "exercise-hb-reading-308d",
-      "prompt": "From the Latin-letter cue below, recall and type its hiragana spelling (not romaji).",
+      "prompt": "Write this sound in hiragana.",
       "stimulus": {
         "surface": "ro",
         "reading": "ro",
@@ -186,12 +186,12 @@
           }
         }
       ],
-      "explanation": "The hiragana spelling for the cue ro is ろ. Hiragana sign for the basic ro reading. Only this authored kana spelling is accepted; this is not a pronunciation-equivalence test."
+      "explanation": "“ro” is written ろ."
     },
     {
       "type": "reading",
       "id": "exercise-hb-reading-308f",
-      "prompt": "From the Latin-letter cue below, recall and type its hiragana spelling (not romaji).",
+      "prompt": "Write this sound in hiragana.",
       "stimulus": {
         "surface": "wa",
         "reading": "wa",
@@ -209,12 +209,12 @@
           }
         }
       ],
-      "explanation": "The hiragana spelling for the cue wa is わ. Hiragana sign for the basic wa reading. Only this authored kana spelling is accepted; this is not a pronunciation-equivalence test."
+      "explanation": "“wa” is written わ."
     },
     {
       "type": "reading",
       "id": "exercise-hb-reading-3092",
-      "prompt": "From the Latin-letter cue below, recall and type its hiragana spelling (not romaji).",
+      "prompt": "Write this sound in hiragana.",
       "stimulus": {
         "surface": "wo",
         "reading": "wo",
@@ -232,12 +232,12 @@
           }
         }
       ],
-      "explanation": "The hiragana spelling for the cue wo is を. Hiragana sign for the object particle を, conventionally romanized wo but often pronounced o. Only this authored kana spelling is accepted; this is not a pronunciation-equivalence test."
+      "explanation": "“wo” is written を. を is the object particle: romanized wo, but often said o."
     },
     {
       "type": "reading",
       "id": "exercise-hb-reading-3093",
-      "prompt": "From the Latin-letter cue below, recall and type its hiragana spelling (not romaji).",
+      "prompt": "Write this sound in hiragana.",
       "stimulus": {
         "surface": "n",
         "reading": "n",
@@ -255,7 +255,7 @@
           }
         }
       ],
-      "explanation": "The hiragana spelling for the cue n is ん. Hiragana sign for the moraic nasal ん, conventionally written n in romaji. Only this authored kana spelling is accepted; this is not a pronunciation-equivalence test."
+      "explanation": "“n” is written ん. ん is the n sound on its own, with no vowel after it."
     }
   ]
 }

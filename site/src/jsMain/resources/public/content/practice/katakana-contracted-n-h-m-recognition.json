@@ -83,8 +83,8 @@
     {
       "type": "choice",
       "id": "exercise-kc-recognition-30cb-30e3",
-      "prompt": "Which katakana spelling uses the ニ base sign + small ya (nya)? Compare small and full-sized kana.",
-      "explanation": "ニャ is the contracted nya spelling. Small ャ joins ニ; ニヤ uses full-sized ヤ. These written forms are not interchangeable.",
+      "prompt": "Which katakana is “nya”? It is ニ with a small ya.",
+      "explanation": "ニャ is “nya”: ニ with a small ャ. ニヤ, with a full-size ヤ, is two separate sounds.",
       "options": [
         {
           "id": "option-kc-30cb-30e3-0",
@@ -117,8 +117,8 @@
     {
       "type": "choice",
       "id": "exercise-kc-recognition-30cb-30e5",
-      "prompt": "Which katakana spelling uses the ニ base sign + small yu (nyu)? Compare small and full-sized kana.",
-      "explanation": "ニュ is the contracted nyu spelling. Small ュ joins ニ; ニユ uses full-sized ユ. These written forms are not interchangeable.",
+      "prompt": "Which katakana is “nyu”? It is ニ with a small yu.",
+      "explanation": "ニュ is “nyu”: ニ with a small ュ. ニユ, with a full-size ユ, is two separate sounds.",
       "options": [
         {
           "id": "option-kc-30cb-30e5-0",
@@ -151,8 +151,8 @@
     {
       "type": "choice",
       "id": "exercise-kc-recognition-30cb-30e7",
-      "prompt": "Which katakana spelling uses the ニ base sign + small yo (nyo)? Compare small and full-sized kana.",
-      "explanation": "ニョ is the contracted nyo spelling. Small ョ joins ニ; ニヨ uses full-sized ヨ. These written forms are not interchangeable.",
+      "prompt": "Which katakana is “nyo”? It is ニ with a small yo.",
+      "explanation": "ニョ is “nyo”: ニ with a small ョ. ニヨ, with a full-size ヨ, is two separate sounds.",
       "options": [
         {
           "id": "option-kc-30cb-30e7-0",
@@ -185,8 +185,8 @@
     {
       "type": "choice",
       "id": "exercise-kc-recognition-30d2-30e3",
-      "prompt": "Which katakana spelling uses the ヒ base sign + small ya (hya)? Compare small and full-sized kana.",
-      "explanation": "ヒャ is the contracted hya spelling. Small ャ joins ヒ; ヒヤ uses full-sized ヤ. These written forms are not interchangeable.",
+      "prompt": "Which katakana is “hya”? It is ヒ with a small ya.",
+      "explanation": "ヒャ is “hya”: ヒ with a small ャ. ヒヤ, with a full-size ヤ, is two separate sounds.",
       "options": [
         {
           "id": "option-kc-30d2-30e3-0",
@@ -219,8 +219,8 @@
     {
       "type": "choice",
       "id": "exercise-kc-recognition-30d2-30e5",
-      "prompt": "Which katakana spelling uses the ヒ base sign + small yu (hyu)? Compare small and full-sized kana.",
-      "explanation": "ヒュ is the contracted hyu spelling. Small ュ joins ヒ; ヒユ uses full-sized ユ. These written forms are not interchangeable.",
+      "prompt": "Which katakana is “hyu”? It is ヒ with a small yu.",
+      "explanation": "ヒュ is “hyu”: ヒ with a small ュ. ヒユ, with a full-size ユ, is two separate sounds.",
       "options": [
         {
           "id": "option-kc-30d2-30e5-0",
@@ -253,8 +253,8 @@
     {
       "type": "choice",
       "id": "exercise-kc-recognition-30d2-30e7",
-      "prompt": "Which katakana spelling uses the ヒ base sign + small yo (hyo)? Compare small and full-sized kana.",
-      "explanation": "ヒョ is the contracted hyo spelling. Small ョ joins ヒ; ヒヨ uses full-sized ヨ. These written forms are not interchangeable.",
+      "prompt": "Which katakana is “hyo”? It is ヒ with a small yo.",
+      "explanation": "ヒョ is “hyo”: ヒ with a small ョ. ヒヨ, with a full-size ヨ, is two separate sounds.",
       "options": [
         {
           "id": "option-kc-30d2-30e7-0",
@@ -287,8 +287,8 @@
     {
       "type": "choice",
       "id": "exercise-kc-recognition-30df-30e3",
-      "prompt": "Which katakana spelling uses the ミ base sign + small ya (mya)? Compare small and full-sized kana.",
-      "explanation": "ミャ is the contracted mya spelling. Small ャ joins ミ; ミヤ uses full-sized ヤ. These written forms are not interchangeable.",
+      "prompt": "Which katakana is “mya”? It is ミ with a small ya.",
+      "explanation": "ミャ is “mya”: ミ with a small ャ. ミヤ, with a full-size ヤ, is two separate sounds.",
       "options": [
         {
           "id": "option-kc-30df-30e3-0",
@@ -321,8 +321,8 @@
     {
       "type": "choice",
       "id": "exercise-kc-recognition-30df-30e5",
-      "prompt": "Which katakana spelling uses the ミ base sign + small yu (myu)? Compare small and full-sized kana.",
-      "explanation": "ミュ is the contracted myu spelling. Small ュ joins ミ; ミユ uses full-sized ユ. These written forms are not interchangeable.",
+      "prompt": "Which katakana is “myu”? It is ミ with a small yu.",
+      "explanation": "ミュ is “myu”: ミ with a small ュ. ミユ, with a full-size ユ, is two separate sounds.",
       "options": [
         {
           "id": "option-kc-30df-30e5-0",
@@ -355,8 +355,8 @@
     {
       "type": "choice",
       "id": "exercise-kc-recognition-30df-30e7",
-      "prompt": "Which katakana spelling uses the ミ base sign + small yo (myo)? Compare small and full-sized kana.",
-      "explanation": "ミョ is the contracted myo spelling. Small ョ joins ミ; ミヨ uses full-sized ヨ. These written forms are not interchangeable.",
+      "prompt": "Which katakana is “myo”? It is ミ with a small yo.",
+      "explanation": "ミョ is “myo”: ミ with a small ョ. ミヨ, with a full-size ヨ, is two separate sounds.",
       "options": [
         {
           "id": "option-kc-30df-30e7-0",

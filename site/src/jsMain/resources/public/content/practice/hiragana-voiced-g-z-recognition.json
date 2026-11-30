@@ -90,7 +90,7 @@
     {
       "type": "choice",
       "id": "exercise-hv-recognition-304c",
-      "prompt": "Which hiragana sign matches the conventional ga cue?",
+      "prompt": "Which hiragana is “ga”?",
       "options": [
         {
           "id": "option-hv-304c-for-304c",
@@ -121,12 +121,12 @@
         }
       ],
       "correctOptionId": "option-hv-304c-for-304c",
-      "explanation": "The written target is が. Hiragana sign for the ga reading. Similar-sounding signs are not interchangeable spellings."
+      "explanation": "が is “ga”: か with the voiced mark ゛."
     },
     {
       "type": "choice",
       "id": "exercise-hv-recognition-304e",
-      "prompt": "Which hiragana sign matches the conventional gi cue?",
+      "prompt": "Which hiragana is “gi”?",
       "options": [
         {
           "id": "option-hv-3050-for-304e",
@@ -157,12 +157,12 @@
         }
       ],
       "correctOptionId": "option-hv-304e-for-304e",
-      "explanation": "The written target is ぎ. Hiragana sign for the gi reading. Similar-sounding signs are not interchangeable spellings."
+      "explanation": "ぎ is “gi”: き with the voiced mark ゛."
     },
     {
       "type": "choice",
       "id": "exercise-hv-recognition-3050",
-      "prompt": "Which hiragana sign matches the conventional gu cue?",
+      "prompt": "Which hiragana is “gu”?",
       "options": [
         {
           "id": "option-hv-3054-for-3050",
@@ -193,12 +193,12 @@
         }
       ],
       "correctOptionId": "option-hv-3050-for-3050",
-      "explanation": "The written target is ぐ. Hiragana sign for the gu reading. Similar-sounding signs are not interchangeable spellings."
+      "explanation": "ぐ is “gu”: く with the voiced mark ゛."
     },
     {
       "type": "choice",
       "id": "exercise-hv-recognition-3052",
-      "prompt": "Which hiragana sign matches the conventional ge cue?",
+      "prompt": "Which hiragana is “ge”?",
       "options": [
         {
           "id": "option-hv-3052-for-3052",
@@ -229,12 +229,12 @@
         }
       ],
       "correctOptionId": "option-hv-3052-for-3052",
-      "explanation": "The written target is げ. Hiragana sign for the ge reading. Similar-sounding signs are not interchangeable spellings."
+      "explanation": "げ is “ge”: け with the voiced mark ゛."
     },
     {
       "type": "choice",
       "id": "exercise-hv-recognition-3054",
-      "prompt": "Which hiragana sign matches the conventional go cue?",
+      "prompt": "Which hiragana is “go”?",
       "options": [
         {
           "id": "option-hv-3056-for-3054",
@@ -265,12 +265,12 @@
         }
       ],
       "correctOptionId": "option-hv-3054-for-3054",
-      "explanation": "The written target is ご. Hiragana sign for the go reading. Similar-sounding signs are not interchangeable spellings."
+      "explanation": "ご is “go”: こ with the voiced mark ゛."
     },
     {
       "type": "choice",
       "id": "exercise-hv-recognition-3056",
-      "prompt": "Which hiragana sign matches the conventional za cue?",
+      "prompt": "Which hiragana is “za”?",
       "options": [
         {
           "id": "option-hv-305a-for-3056",
@@ -301,12 +301,12 @@
         }
       ],
       "correctOptionId": "option-hv-3056-for-3056",
-      "explanation": "The written target is ざ. Hiragana sign for the za reading. Similar-sounding signs are not interchangeable spellings."
+      "explanation": "ざ is “za”: さ with the voiced mark ゛."
     },
     {
       "type": "choice",
       "id": "exercise-hv-recognition-3058",
-      "prompt": "Which hiragana is the voiced spelling of the shi sign? Compare written forms, not just the sound.",
+      "prompt": "Which hiragana is the shi sign with the voiced mark (゛)? Two signs share this sound, so go by the spelling.",
       "options": [
         {
           "id": "option-hv-3058-for-3058",
@@ -337,12 +337,12 @@
         }
       ],
       "correctOptionId": "option-hv-3058-for-3058",
-      "explanation": "The written target is じ. Hiragana じ: the voiced spelling of し, conventionally cued as ji; spelling is not inferred from sound alone. Similar-sounding signs are not interchangeable spellings."
+      "explanation": "じ is “ji”. じ is し with the voiced mark ゛. ぢ sounds the same but is built on ち."
     },
     {
       "type": "choice",
       "id": "exercise-hv-recognition-305a",
-      "prompt": "Which hiragana is the voiced spelling of the su sign? Compare written forms, not just the sound.",
+      "prompt": "Which hiragana is the su sign with the voiced mark (゛)? Two signs share this sound, so go by the spelling.",
       "options": [
         {
           "id": "option-hv-3065-for-305a",
@@ -373,12 +373,12 @@
         }
       ],
       "correctOptionId": "option-hv-305a-for-305a",
-      "explanation": "The written target is ず. Hiragana ず: the voiced spelling of す, conventionally cued as zu; spelling is not inferred from sound alone. Similar-sounding signs are not interchangeable spellings."
+      "explanation": "ず is “zu”. ず is す with the voiced mark ゛. づ sounds the same but is built on つ."
     },
     {
       "type": "choice",
       "id": "exercise-hv-recognition-305c",
-      "prompt": "Which hiragana sign matches the conventional ze cue?",
+      "prompt": "Which hiragana is “ze”?",
       "options": [
         {
           "id": "option-hv-304c-for-305c",
@@ -409,12 +409,12 @@
         }
       ],
       "correctOptionId": "option-hv-305c-for-305c",
-      "explanation": "The written target is ぜ. Hiragana sign for the ze reading. Similar-sounding signs are not interchangeable spellings."
+      "explanation": "ぜ is “ze”: せ with the voiced mark ゛."
     },
     {
       "type": "choice",
       "id": "exercise-hv-recognition-305e",
-      "prompt": "Which hiragana sign matches the conventional zo cue?",
+      "prompt": "Which hiragana is “zo”?",
       "options": [
         {
           "id": "option-hv-305e-for-305e",
@@ -445,7 +445,7 @@
         }
       ],
       "correctOptionId": "option-hv-305e-for-305e",
-      "explanation": "The written target is ぞ. Hiragana sign for the zo reading. Similar-sounding signs are not interchangeable spellings."
+      "explanation": "ぞ is “zo”: そ with the voiced mark ゛."
     }
   ]
 }

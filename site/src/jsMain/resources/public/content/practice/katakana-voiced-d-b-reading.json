@@ -90,7 +90,7 @@
     {
       "type": "reading",
       "id": "exercise-kv-reading-30c0",
-      "prompt": "From the Latin-letter spelling cue below, type the katakana sign (not romaji). For same-sound signs use the specified base sign.",
+      "prompt": "Write this sound in katakana.",
       "stimulus": {
         "surface": "da",
         "reading": "da",
@@ -108,12 +108,12 @@
           }
         }
       ],
-      "explanation": "The cue da is written ダ. Katakana voiced sign conventionally cued as da. Only this authored katakana spelling is accepted."
+      "explanation": "“da” is written ダ: タ with the voiced mark ゛."
     },
     {
       "type": "reading",
       "id": "exercise-kv-reading-30c2",
-      "prompt": "From the Latin-letter spelling cue below, type the katakana sign (not romaji). For same-sound signs use the specified base sign.",
+      "prompt": "Write this sound in katakana. Two signs share it: the line below says which one.",
       "stimulus": {
         "surface": "di (voiced spelling of the chi base sign)",
         "reading": "di (voiced spelling of the chi base sign)",
@@ -131,12 +131,12 @@
           }
         }
       ],
-      "explanation": "The cue di (voiced spelling of the chi base sign) is written ヂ. Katakana ヂ is the voiced spelling of チ (the chi base sign); sound alone does not fix its spelling. Only this authored katakana spelling is accepted."
+      "explanation": "“di” is written ヂ. ヂ is チ with the voiced mark ゛. ジ sounds the same but is built on シ."
     },
     {
       "type": "reading",
       "id": "exercise-kv-reading-30c5",
-      "prompt": "From the Latin-letter spelling cue below, type the katakana sign (not romaji). For same-sound signs use the specified base sign.",
+      "prompt": "Write this sound in katakana. Two signs share it: the line below says which one.",
       "stimulus": {
         "surface": "du (voiced spelling of the tsu base sign)",
         "reading": "du (voiced spelling of the tsu base sign)",
@@ -154,12 +154,12 @@
           }
         }
       ],
-      "explanation": "The cue du (voiced spelling of the tsu base sign) is written ヅ. Katakana ヅ is the voiced spelling of ツ (the tsu base sign); sound alone does not fix its spelling. Only this authored katakana spelling is accepted."
+      "explanation": "“du” is written ヅ. ヅ is ツ with the voiced mark ゛. ズ sounds the same but is built on ス."
     },
     {
       "type": "reading",
       "id": "exercise-kv-reading-30c7",
-      "prompt": "From the Latin-letter spelling cue below, type the katakana sign (not romaji). For same-sound signs use the specified base sign.",
+      "prompt": "Write this sound in katakana.",
       "stimulus": {
         "surface": "de",
         "reading": "de",
@@ -177,12 +177,12 @@
           }
         }
       ],
-      "explanation": "The cue de is written デ. Katakana voiced sign conventionally cued as de. Only this authored katakana spelling is accepted."
+      "explanation": "“de” is written デ: テ with the voiced mark ゛."
     },
     {
       "type": "reading",
       "id": "exercise-kv-reading-30c9",
-      "prompt": "From the Latin-letter spelling cue below, type the katakana sign (not romaji). For same-sound signs use the specified base sign.",
+      "prompt": "Write this sound in katakana.",
       "stimulus": {
         "surface": "do",
         "reading": "do",
@@ -200,12 +200,12 @@
           }
         }
       ],
-      "explanation": "The cue do is written ド. Katakana voiced sign conventionally cued as do. Only this authored katakana spelling is accepted."
+      "explanation": "“do” is written ド: ト with the voiced mark ゛."
     },
     {
       "type": "reading",
       "id": "exercise-kv-reading-30d0",
-      "prompt": "From the Latin-letter spelling cue below, type the katakana sign (not romaji). For same-sound signs use the specified base sign.",
+      "prompt": "Write this sound in katakana.",
       "stimulus": {
         "surface": "ba",
         "reading": "ba",
@@ -223,12 +223,12 @@
           }
         }
       ],
-      "explanation": "The cue ba is written バ. Katakana voiced sign conventionally cued as ba. Only this authored katakana spelling is accepted."
+      "explanation": "“ba” is written バ: ハ with the voiced mark ゛."
     },
     {
       "type": "reading",
       "id": "exercise-kv-reading-30d3",
-      "prompt": "From the Latin-letter spelling cue below, type the katakana sign (not romaji). For same-sound signs use the specified base sign.",
+      "prompt": "Write this sound in katakana.",
       "stimulus": {
         "surface": "bi",
         "reading": "bi",
@@ -246,12 +246,12 @@
           }
         }
       ],
-      "explanation": "The cue bi is written ビ. Katakana voiced sign conventionally cued as bi. Only this authored katakana spelling is accepted."
+      "explanation": "“bi” is written ビ: ヒ with the voiced mark ゛."
     },
     {
       "type": "reading",
       "id": "exercise-kv-reading-30d6",
-      "prompt": "From the Latin-letter spelling cue below, type the katakana sign (not romaji). For same-sound signs use the specified base sign.",
+      "prompt": "Write this sound in katakana.",
       "stimulus": {
         "surface": "bu",
         "reading": "bu",
@@ -269,12 +269,12 @@
           }
         }
       ],
-      "explanation": "The cue bu is written ブ. Katakana voiced sign conventionally cued as bu. Only this authored katakana spelling is accepted."
+      "explanation": "“bu” is written ブ: フ with the voiced mark ゛."
     },
     {
       "type": "reading",
       "id": "exercise-kv-reading-30d9",
-      "prompt": "From the Latin-letter spelling cue below, type the katakana sign (not romaji). For same-sound signs use the specified base sign.",
+      "prompt": "Write this sound in katakana.",
       "stimulus": {
         "surface": "be",
         "reading": "be",
@@ -292,12 +292,12 @@
           }
         }
       ],
-      "explanation": "The cue be is written ベ. Katakana voiced sign conventionally cued as be. Only this authored katakana spelling is accepted."
+      "explanation": "“be” is written ベ: ヘ with the voiced mark ゛."
     },
     {
       "type": "reading",
       "id": "exercise-kv-reading-30dc",
-      "prompt": "From the Latin-letter spelling cue below, type the katakana sign (not romaji). For same-sound signs use the specified base sign.",
+      "prompt": "Write this sound in katakana.",
       "stimulus": {
         "surface": "bo",
         "reading": "bo",
@@ -315,7 +315,7 @@
           }
         }
       ],
-      "explanation": "The cue bo is written ボ. Katakana voiced sign conventionally cued as bo. Only this authored katakana spelling is accepted."
+      "explanation": "“bo” is written ボ: ホ with the voiced mark ゛."
     }
   ]
 }

@@ -70,7 +70,7 @@
       "type": "reading",
       "id": "exercise-kc-example-reading-coat",
       "prompt": "Type “coat” in katakana (kooto). The ー lengthens the o; コト omits it.",
-      "explanation": "コート means coat. The ー lengthens the o; コト omits it. The contrast コト is not accepted.",
+      "explanation": "コート means coat. The ー lengthens the o; コト omits it.",
       "stimulus": {
         "surface": "kooto — coat",
         "reading": "kooto — coat",
@@ -93,7 +93,7 @@
       "type": "reading",
       "id": "exercise-kc-example-reading-cake",
       "prompt": "Type “cake” in katakana (keeki). The ー lengthens the e; ケキ omits it.",
-      "explanation": "ケーキ means cake. The ー lengthens the e; ケキ omits it. The contrast ケキ is not accepted.",
+      "explanation": "ケーキ means cake. The ー lengthens the e; ケキ omits it.",
       "stimulus": {
         "surface": "keeki — cake",
         "reading": "keeki — cake",
@@ -116,7 +116,7 @@
       "type": "reading",
       "id": "exercise-kc-example-reading-cup",
       "prompt": "Type “cup” in katakana (kappu). Small ッ marks a doubled following consonant; カプ omits it.",
-      "explanation": "カップ means cup. Small ッ marks a doubled following consonant; カプ omits it. The contrast カプ is not accepted.",
+      "explanation": "カップ means cup. Small ッ marks a doubled following consonant; カプ omits it.",
       "stimulus": {
         "surface": "kappu — cup",
         "reading": "kappu — cup",
@@ -139,7 +139,7 @@
       "type": "reading",
       "id": "exercise-kc-example-reading-shirt",
       "prompt": "Type “shirt” in katakana (shatsu). Small ャ joins シ; シヤツ uses full-sized ヤ.",
-      "explanation": "シャツ means shirt. Small ャ joins シ; シヤツ uses full-sized ヤ. The contrast シヤツ is not accepted.",
+      "explanation": "シャツ means shirt. Small ャ joins シ; シヤツ uses full-sized ヤ.",
       "stimulus": {
         "surface": "shatsu — shirt",
         "reading": "shatsu — shirt",
@@ -162,7 +162,7 @@
       "type": "reading",
       "id": "exercise-kc-example-reading-cabbage",
       "prompt": "Type “cabbage” in katakana (kyabetsu). Small ャ joins キ; キヤベツ uses full-sized ヤ.",
-      "explanation": "キャベツ means cabbage. Small ャ joins キ; キヤベツ uses full-sized ヤ. The contrast キヤベツ is not accepted.",
+      "explanation": "キャベツ means cabbage. Small ャ joins キ; キヤベツ uses full-sized ヤ.",
       "stimulus": {
         "surface": "kyabetsu — cabbage",
         "reading": "kyabetsu — cabbage",
@@ -185,7 +185,7 @@
       "type": "reading",
       "id": "exercise-kc-example-reading-cube",
       "prompt": "Type “cube” in katakana (kyuubu). Small ュ joins キ; キユーブ uses full-sized ユ. The ー lengthens u.",
-      "explanation": "キューブ means cube. Small ュ joins キ; キユーブ uses full-sized ユ. The ー lengthens u. The contrast キユーブ is not accepted.",
+      "explanation": "キューブ means cube. Small ュ joins キ; キユーブ uses full-sized ユ. The ー lengthens u.",
       "stimulus": {
         "surface": "kyuubu — cube",
         "reading": "kyuubu — cube",
@@ -208,7 +208,7 @@
       "type": "reading",
       "id": "exercise-kc-example-reading-chocolate",
       "prompt": "Type “chocolate” in katakana (choko). Small ョ joins チ; チヨコ uses full-sized ヨ.",
-      "explanation": "チョコ means chocolate. Small ョ joins チ; チヨコ uses full-sized ヨ. The contrast チヨコ is not accepted.",
+      "explanation": "チョコ means chocolate. Small ョ joins チ; チヨコ uses full-sized ヨ.",
       "stimulus": {
         "surface": "choko — chocolate",
         "reading": "choko — chocolate",
