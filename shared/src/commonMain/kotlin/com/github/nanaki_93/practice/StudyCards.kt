@@ -5,6 +5,7 @@ import com.github.nanaki_93.content.JapaneseText
 import com.github.nanaki_93.content.KanaReadingAnswer
 import com.github.nanaki_93.content.PracticeSet
 import com.github.nanaki_93.content.ReadingExercise
+import com.github.nanaki_93.content.RomajiReadingAnswer
 
 /**
  * What a practice set teaches, shown before its first question so nothing is asked that was never
@@ -30,7 +31,10 @@ fun studyCards(set: PracticeSet): List<StudyCard> = set.exercises.mapNotNull { e
             val answer = exercise.acceptedAnswers.filterIsInstance<KanaReadingAnswer>().firstOrNull()?.text
             val shown = exercise.stimulus
             when {
-                answer == null -> null
+                // "What sound is か?": the sign is the question, its first accepted spelling the sound.
+                answer == null -> exercise.acceptedAnswers.filterIsInstance<RomajiReadingAnswer>().firstOrNull()
+                    ?.takeIf { isKanaOnly(shown.surface) }
+                    ?.let { StudyCard(shown.surface, null, it.text, wordMeaning(shown)) }
                 // "Read 水": the word on the card, with the reading the set accepts.
                 hasJapanese(shown.surface) -> StudyCard(
                     shown.surface, answer.surface.takeIf { it != shown.surface }, answer.romaji,

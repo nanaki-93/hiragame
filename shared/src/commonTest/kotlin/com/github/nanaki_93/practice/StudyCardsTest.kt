@@ -61,12 +61,23 @@ class StudyCardsTest {
         ), studyCards(set(read, write("coat", "kooto — coat", coat))))
     }
 
+    private fun sound(id: String, shown: JapaneseText, vararg accepted: String) = ReadingExercise(
+        id, "What sound?", shown, AnswerRepresentation.ROMAJI, accepted.map(::RomajiReadingAnswer), "Explanation",
+    )
+
+    @Test fun readTheSignSetsShowEachSignWithItsFirstAcceptedSpelling() {
+        val cards = studyCards(set(
+            sound("one", kana("し", null), "shi", "si"), sound("two", kana("じゃ", null), "ja", "jya", "zya"),
+            sound("three", kana("し", null), "shi"),
+        ))
+        assertEquals(listOf(StudyCard("し", null, "shi", null), StudyCard("じゃ", null, "ja", null)), cards)
+    }
+
     @Test fun exercisesThatTeachNoSignOrWordGiveNoCard() {
         val unlabelled = findSign("plain", kana("あ", null), kana("い", "i")) // no authored romaji: nothing to show
         val labels = ChoiceExercise("labels", "Which?", listOf(ChoiceOption("x", label = "A"), ChoiceOption("y", label = "B")), "x", "E")
-        val toRomaji = ReadingExercise(
-            "romaji", "Read", kana("い", null), AnswerRepresentation.ROMAJI, listOf(RomajiReadingAnswer("i")), "E",
-        )
+        // A word in kanji read in letters: the letters alone are not a reading to put on a card.
+        val toRomaji = sound("romaji", JapaneseText("水", "みず", translation = "water"), "mizu")
         val speak = ProductionExercise("say", "Say it", listOf(JapaneseText("はい", "はい", translation = "yes")), listOf("Polite"))
         assertEquals(emptyList(), studyCards(set(unlabelled, labels, toRomaji, speak)))
     }

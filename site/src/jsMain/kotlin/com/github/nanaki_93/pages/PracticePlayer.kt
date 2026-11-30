@@ -30,6 +30,7 @@ import com.github.nanaki_93.content.ChoiceExercise
 import com.github.nanaki_93.content.CompletionExercise
 import com.github.nanaki_93.content.Exercise
 import com.github.nanaki_93.content.JapaneseText
+import com.github.nanaki_93.content.KanaReadingAnswer
 import com.github.nanaki_93.content.PracticeSet
 import com.github.nanaki_93.content.ProductionExercise
 import com.github.nanaki_93.content.ReadingExercise
@@ -250,28 +251,61 @@ private fun PracticeIntro(set: PracticeSet, cards: List<StudyCard>, studyAids: S
 
 private val studyCardVoice = Any()
 
+/** Says a sign or word with the device's Japanese voice; [missing] hears whether the device has none. */
+private fun sayJapanese(text: String, missing: (Boolean) -> Unit) {
+    browserAudio.stop()
+    browserAudio.changed = { missing(browserAudio.state == AudioState.UNAVAILABLE || browserAudio.state == AudioState.ERROR) }
+    browserAudioOwner = studyCardVoice
+    browserAudio.play(AudioSource.Synthetic(text))
+}
+
+private fun releaseVoice() {
+    if (browserAudioOwner === studyCardVoice) { browserAudio.stop(); browserAudio.changed = {}; browserAudioOwner = null }
+}
+
+/** A single sign to read is the whole question, so it is shown large; a word or a cue in letters keeps its size. */
+internal fun stimulusClasses(exercise: ReadingExercise): List<String> {
+    val shown = exercise.stimulus.surface
+    val oneSign = shown.length <= 2 && shown.all { it.code >= 0x3040 }
+    return if (oneSign) listOf("exercise-stimulus", "exercise-stimulus--sign") else listOf("exercise-stimulus")
+}
+
+/** The sign or word a kana question was about, to say out loud once it is answered. */
+internal fun spokenAnswer(exercise: Exercise): String? = when (exercise) {
+    is ChoiceExercise -> exercise.options.firstOrNull { it.id == exercise.correctOptionId }?.text?.surface
+    is ReadingExercise -> exercise.acceptedAnswers.filterIsInstance<KanaReadingAnswer>().firstOrNull()?.text?.surface
+        ?: exercise.stimulus.surface
+    else -> null
+}?.takeIf { text -> text.any { it.code >= 0x3040 } }
+
+@Composable
+private fun HearButton(japanese: String) {
+    var voiceMissing by remember(japanese) { mutableStateOf(false) }
+    LaunchedEffect(Unit) { js("window.speechSynthesis && window.speechSynthesis.getVoices()") }
+    DisposableEffect(japanese) { onDispose { releaseVoice() } }
+    Button(attrs = {
+        attr("type", "button"); classes("hear-btn")
+        attr("aria-label", "Hear $japanese")
+        onClick { sayJapanese(japanese) { voiceMissing = it } }
+    }) { Text("▶ Hear it") }
+    if (voiceMissing) P(attrs = { classes("muted"); attr("role", "status") }) {
+        Text("This device has no Japanese voice to play. Everything else works without sound.")
+    }
+}
+
 /** The cards a learner looks at before and during a set. Pressing one says it with the device's Japanese voice. */
 @Composable
 private fun StudyCardGrid(cards: List<StudyCard>, scriptSet: Boolean) {
     var voiceMissing by remember { mutableStateOf(false) }
     // Browsers load their voices in the background; asking once makes the first press work.
     LaunchedEffect(Unit) { js("window.speechSynthesis && window.speechSynthesis.getVoices()") }
-    DisposableEffect(Unit) {
-        onDispose { if (browserAudioOwner === studyCardVoice) { browserAudio.stop(); browserAudio.changed = {}; browserAudioOwner = null } }
-    }
+    DisposableEffect(Unit) { onDispose { releaseVoice() } }
     Div(attrs = { classes("study-cards", if (scriptSet) "study-cards--signs" else "study-cards--words") }) {
         for (card in cards) {
             Button(attrs = {
                 attr("type", "button"); classes("study-card")
                 attr("aria-label", listOfNotNull(card.japanese, card.reading, card.romaji, card.meaning).joinToString(", ") + ". Press to hear it.")
-                onClick {
-                    browserAudio.stop()
-                    browserAudio.changed = {
-                        voiceMissing = browserAudio.state == AudioState.UNAVAILABLE || browserAudio.state == AudioState.ERROR
-                    }
-                    browserAudioOwner = studyCardVoice
-                    browserAudio.play(AudioSource.Synthetic(card.reading ?: card.japanese))
-                }
+                onClick { sayJapanese(card.reading ?: card.japanese) { voiceMissing = it } }
             }) {
                 Span(attrs = { classes("study-card-sign"); attr("lang", "ja") }) { Text(card.japanese) }
                 card.reading?.let { Span(attrs = { classes("study-card-reading"); attr("lang", "ja") }) { Text(it) } }
@@ -395,7 +429,7 @@ private fun PracticePrompt(
         }
         is ReadingExercise -> CompositionLocalProvider(LocalKanaInputHint provides kanaInputHintFor(exercise)) {
             // Stimulus reading, ruby, meaning and romaji can all give away the typed answer.
-            P(attrs = { classes("exercise-stimulus") }) {
+            P(attrs = { classes(stimulusClasses(exercise)) }) {
                 JapanesePassage(exercise.stimulus, showRuby = visibleAids(exercise.stimulus, studyAids, answerHidden = true).ruby)
             }
             Label(attrs = { attr("for", "practice-response") }) {
@@ -478,7 +512,7 @@ private fun PracticeFeedback(
     FocusPrimaryAction(session.id to session.revision)
     QuestionHeading(session, index, exercise, again)
     if (exercise is CompletionExercise) CompletionTemplate(exercise)
-    if (exercise is ReadingExercise) P(attrs = { classes("exercise-stimulus") }) {
+    if (exercise is ReadingExercise) P(attrs = { classes(stimulusClasses(exercise)) }) {
         JapanesePassage(exercise.stimulus, showRuby = studyAids.showReadings)
     }
     if (exercise is ChoiceExercise) ChoiceGrid(
@@ -502,6 +536,7 @@ private fun PracticeFeedback(
         is AuthoredFeedback.Choice -> {
             val japanese = feedback.correctOption.text
             if (japanese != null) AnswerLine(japanese, studyAids, scriptSet) else P { Text(feedback.correctOption.label.orEmpty()) }
+            if (scriptSet) spokenAnswer(exercise)?.let { HearButton(it) }
             P { Text(feedback.explanation) }
         }
         is AuthoredFeedback.Reading -> {
@@ -510,13 +545,19 @@ private fun PracticeFeedback(
                 P(attrs = { classes("your-answer") }) { Text("You wrote: "); Span(attrs = { attr("lang", "ja") }) { Text(typed) } }
                 nearMiss(exercise, typed)?.let { P(attrs = { classes("near-miss") }) { Text(nearMissMessage(it)) } }
             }
-            feedback.acceptedAnswers.forEachIndexed { number, accepted ->
+            val letters = feedback.acceptedAnswers.filterIsInstance<ReadingExpectedAnswer.Romaji>().map { it.text }
+            if (letters.size == feedback.acceptedAnswers.size) {
+                // One sound, sometimes spelled more than one way: the usual spelling large, the others on one quiet line.
+                Div(attrs = { classes("answer-line") }) { Span(attrs = { classes("practice-japanese") }) { Text(letters.first()) } }
+                if (letters.size > 1) P(attrs = { classes("muted") }) { Text("Also right: ${letters.drop(1).joinToString(", ")}") }
+            } else feedback.acceptedAnswers.forEachIndexed { number, accepted ->
                 if (number == 1) P(attrs = { classes("muted") }) { Text("Also right:") }
                 when (accepted) {
                     is ReadingExpectedAnswer.Kana -> AnswerLine(accepted.text, studyAids, scriptSet)
                     is ReadingExpectedAnswer.Romaji -> Div(attrs = { classes("answer-line") }) { Span(attrs = { classes("practice-japanese") }) { Text(accepted.text) } }
                 }
             }
+            if (scriptSet) spokenAnswer(exercise)?.let { HearButton(it) }
             P { Text(feedback.explanation) }
         }
         is AuthoredFeedback.Completion -> {
