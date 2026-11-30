@@ -88,8 +88,11 @@ fun projectPracticeCheckpoint(
     val resolved = outcomes.takeWhile { it != null }.size
     require(outcomes.drop(resolved).all { it == null }) { "Noncontiguous outcomes" }
     val (view, frontier) = when (frontierView) {
-        is SessionView.Prompt -> CheckpointView.PROMPT to frontierView.index
-        is SessionView.Feedback -> CheckpointView.FEEDBACK to frontierView.index
+        // A second look happens after the last question. It is saved as that place, every item
+        // answered and the run not complete, with the outcomes it has improved so far.
+        is SessionView.Prompt -> if (frontierView.again) CheckpointView.FEEDBACK to exercises.lastIndex
+            else CheckpointView.PROMPT to frontierView.index
+        is SessionView.Feedback -> CheckpointView.FEEDBACK to (if (frontierView.again) exercises.lastIndex else frontierView.index)
         SessionView.Complete -> CheckpointView.COMPLETE to exercises.size
         else -> throw IllegalArgumentException("Invalid practice frontier")
     }

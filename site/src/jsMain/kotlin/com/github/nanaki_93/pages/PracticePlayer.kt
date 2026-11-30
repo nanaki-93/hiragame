@@ -46,6 +46,7 @@ import com.github.nanaki_93.practice.ReadingExpectedAnswer
 import com.github.nanaki_93.practice.SessionView
 import com.github.nanaki_93.practice.StudyCard
 import com.github.nanaki_93.practice.kanaInputHintFor
+import com.github.nanaki_93.practice.isMissed
 import com.github.nanaki_93.practice.nearMiss
 import com.github.nanaki_93.practice.studyCards
 import com.github.nanaki_93.progress.SavePreferences
@@ -138,8 +139,12 @@ internal fun PracticePlayer(
         return
     }
     val counts = session.counts
+    val missedNow = session.missedIndices.size
+    // Once every question has been asked, the bar shows what is right: a second look fills it up.
+    val secondLook = (session.view as? SessionView.Prompt)?.again == true || (session.view as? SessionView.Feedback)?.again == true
     Div(attrs = { classes("session-progress") }) {
-        StudyProgress("Questions answered", counts.completed, session.plan.size)
+        if (secondLook) StudyProgress("Answers right", session.plan.size - missedNow, session.plan.size)
+        else StudyProgress("Questions answered", counts.completed, session.plan.size)
     }
     when (val view = session.view) {
         is SessionView.Prompt -> {
@@ -154,15 +159,17 @@ internal fun PracticePlayer(
                 }
             }
         }
-        is SessionView.Feedback -> PracticeFeedback(session, view.index, aids, scriptSet, answers[session.plan[view.index].id]) {
-            val outcome = session.outcomes[view.index]
-            val last = view.index == session.plan.lastIndex
-            val next = if (last) "Finish" else "Next"
-            val missed = outcome is PracticeOutcome.Incorrect || outcome is PracticeOutcome.Revealed || outcome is PracticeOutcome.Skipped
-            if (missed) {
-                PlayerButton("Try again", primary = true, id = "practice-primary") { send(PracticeCommand.Retry(session.id, session.revision)) }
-                PlayerButton(next, primary = false) { send(PracticeCommand.Continue(session.id, session.revision)) }
-            } else PlayerButton(next, primary = true, id = "practice-primary") { send(PracticeCommand.Continue(session.id, session.revision)) }
+        is SessionView.Feedback -> PracticeFeedback(session, view.index, aids, scriptSet, answers[session.plan[view.index].id], view.again) {
+            // A missed question is not retried on the spot, where the answer is still on screen:
+            // it comes back after the last question, and the set is done once each one is right.
+            val lastOfFirstPass = !view.again && view.index == session.plan.lastIndex
+            val next = when {
+                !view.again && !lastOfFirstPass -> "Next"
+                missedNow == 0 -> "Finish"
+                lastOfFirstPass -> "Go over the $missedNow I missed"
+                else -> "Next"
+            }
+            PlayerButton(next, primary = true, id = "practice-primary") { send(PracticeCommand.Continue(session.id, session.revision)) }
         }
         // Looking back at an answered question changes nothing.
         is SessionView.Review -> PracticeFeedback(session, view.index, aids, scriptSet, answers[session.plan[view.index].id]) {
@@ -337,8 +344,15 @@ private fun ChoiceKeys(count: Int, key: Any, choose: (Int) -> Unit) {
 }
 
 @Composable
-private fun QuestionHeading(session: PracticeSession, index: Int, exercise: Exercise) {
-    P(attrs = { classes("exercise-count") }) { Text("Question ${index + 1} of ${session.plan.size}") }
+private fun QuestionHeading(session: PracticeSession, index: Int, exercise: Exercise, again: Boolean = false) {
+    P(attrs = { classes("exercise-count") }) {
+        val left = session.missedIndices.size
+        Text(when {
+            !again -> "Question ${index + 1} of ${session.plan.size}"
+            left == 0 -> "Second look · all right now"
+            else -> "Second look · $left left to get right"
+        })
+    }
     H2(attrs = { id("exercise-heading"); attr("tabindex", "-1"); classes("exercise-prompt") }) { Text(promptOf(exercise)) }
 }
 
@@ -374,7 +388,7 @@ private fun PracticePrompt(
         if (answer == null) missingAssessment = true else submit(answer)
     }
 
-    QuestionHeading(session, view.index, exercise)
+    QuestionHeading(session, view.index, exercise, view.again)
     when (exercise) {
         is ChoiceExercise -> ChoiceGrid(exercise, studyAids, chosenId = null, resolved = false) { optionId ->
             submit(PracticeAnswer.Choice(optionId))
@@ -457,12 +471,12 @@ private fun AnswerLine(text: JapaneseText, studyAids: SavePreferences, scriptSet
 @Composable
 private fun PracticeFeedback(
     session: PracticeSession, index: Int, studyAids: SavePreferences, scriptSet: Boolean,
-    answer: PracticeAnswer?, actions: @Composable () -> Unit,
+    answer: PracticeAnswer?, again: Boolean = false, actions: @Composable () -> Unit,
 ) {
     val outcome = session.outcomes[index] ?: return
     val exercise = session.plan[index].exercise
     FocusPrimaryAction(session.id to session.revision)
-    QuestionHeading(session, index, exercise)
+    QuestionHeading(session, index, exercise, again)
     if (exercise is CompletionExercise) CompletionTemplate(exercise)
     if (exercise is ReadingExercise) P(attrs = { classes("exercise-stimulus") }) {
         JapanesePassage(exercise.stimulus, showRuby = studyAids.showReadings)
@@ -519,6 +533,10 @@ private fun PracticeFeedback(
         }
         is AuthoredFeedback.Production -> AuthoredFeedbackContent(feedback, studyAids)
     }
+    // Only where the outcome is live: looking back at an old answer promises nothing.
+    if (outcome.isMissed && session.view is SessionView.Feedback) P(attrs = { classes("muted", "comes-back") }) {
+        Text(if (again) "Look at it once more: it comes back again in a moment." else "No problem: this one comes back at the end of the set.")
+    }
     Div(attrs = { classes("player-actions") }) { actions() }
 }
 
@@ -528,25 +546,27 @@ private fun PracticeComplete(session: PracticeSession, studyAids: SavePreference
     FocusPrimaryAction("complete-${session.id}")
     val counts = session.counts
     val graded = session.plan.size - counts.selfAssessed
-    val missed = session.plan.indices.filter { index ->
-        val outcome = session.outcomes[index]
-        outcome is PracticeOutcome.Incorrect || outcome is PracticeOutcome.Revealed || outcome is PracticeOutcome.Skipped
-    }
+    // A run now completes only with every answer right. A set finished before that rule can still
+    // hold misses; those are listed as they always were.
+    val missed = session.missedIndices
+    val secondLook = session.askedAgain.sorted()
+    val listed = missed.ifEmpty { secondLook }
     H2(attrs = { id("exercise-heading"); attr("tabindex", "-1") }) {
         Text(if (missed.isEmpty()) "Set complete. Well done!" else "Set complete")
     }
     if (graded > 0) P(attrs = { classes("score-line"); attr("role", "status") }) {
         Span(attrs = { classes("score-value") }) { Text("${counts.correct} / $graded") }
         Text(when {
-            missed.isEmpty() -> " right. Every one."
-            counts.correct == 0 -> " right. First tries are for finding out what is new; go through the set once more."
-            else -> " right."
+            missed.isNotEmpty() -> " right."
+            secondLook.isEmpty() -> " right. Every one."
+            // No count: a run resumed part-way only knows the second looks of this sitting.
+            else -> " right, with a second look."
         })
     }
-    if (missed.isNotEmpty()) {
-        P { Text("Worth another look:") }
+    if (listed.isNotEmpty()) {
+        P { Text(if (missed.isNotEmpty()) "Worth another look:" else "These came back for a second look, so they are the ones to watch:") }
         Ul(attrs = { classes("missed-list") }) {
-            for (index in missed) Li {
+            for (index in listed) Li {
                 when (val feedback = session.outcomes[index]?.feedback) {
                     is AuthoredFeedback.Choice -> {
                         val japanese = feedback.correctOption.text

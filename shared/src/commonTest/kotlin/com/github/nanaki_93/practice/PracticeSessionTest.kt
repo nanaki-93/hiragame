@@ -87,10 +87,64 @@ class PracticeSessionTest {
         val last = reduce(next, PracticeCommand.Submit(9, 2, PracticeAnswer.Choice("yes")))
         assertEquals(SessionView.Feedback(1), last.view)
         assertEquals(OutcomeCounts(correct = 1, incorrect = 1), last.counts)
-        val complete = reduce(last, PracticeCommand.Continue(9, 3))
+        // The missed first item is asked again before the run can complete.
+        val again = reduce(last, PracticeCommand.Continue(9, 3))
+        assertEquals(SessionView.Prompt(0, again = true), again.view)
+        assertTrue(!again.isComplete)
+        val right = reduce(again, PracticeCommand.Submit(9, 4, PracticeAnswer.Choice("yes")))
+        assertEquals(SessionView.Feedback(0, again = true), right.view)
+        assertEquals(OutcomeCounts(correct = 2), right.counts)
+        val complete = reduce(right, PracticeCommand.Continue(9, 5))
         assertEquals(SessionView.Complete, complete.view)
-        assertEquals(4, complete.revision)
-        assertSame(complete, reduce(complete, PracticeCommand.Continue(9, 4)))
+        assertEquals(6, complete.revision)
+        assertSame(complete, reduce(complete, PracticeCommand.Continue(9, 6)))
+    }
+
+    @Test fun missedQuestionsComeBackInOrderUntilEveryOneIsRight() {
+        var state = startSession(70, set(3))
+        fun send(command: (Long) -> PracticeCommand) { state = reduce(state, command(state.revision)) }
+        send { PracticeCommand.Submit(70, it, PracticeAnswer.Choice("no")) }
+        send { PracticeCommand.Continue(70, it) }
+        send { PracticeCommand.Submit(70, it, PracticeAnswer.Choice("yes")) }
+        send { PracticeCommand.Continue(70, it) }
+        send { PracticeCommand.Reveal(70, it) }
+        assertEquals(listOf(0, 2), state.missedIndices)
+        assertEquals(emptySet(), state.askedAgain)
+        send { PracticeCommand.Continue(70, it) }
+        assertEquals(SessionView.Prompt(0, again = true), state.view)
+        assertEquals(setOf(0), state.askedAgain)
+        // Its earlier outcome stays until the new answer replaces it, so every slot is still filled.
+        assertIs<PracticeOutcome.Incorrect>(state.outcomes[0])
+        assertEquals(3, state.counts.completed)
+        // The second look only answers and moves on.
+        assertSame(state, reduce(state, PracticeCommand.Previous(70, state.revision)))
+        assertSame(state, reduce(state, PracticeCommand.Retry(70, state.revision)))
+        send { PracticeCommand.Submit(70, it, PracticeAnswer.Choice("")) }
+        assertEquals(SessionView.Prompt(0, InvalidReason.BLANK_INPUT, again = true), state.view)
+        send { PracticeCommand.Submit(70, it, PracticeAnswer.Choice("no")) }
+        assertEquals(SessionView.Feedback(0, again = true), state.view)
+        assertSame(state, reduce(state, PracticeCommand.Retry(70, state.revision)))
+        assertSame(state, reduce(state, PracticeCommand.Previous(70, state.revision)))
+        // Still wrong: the other missed item comes first, then this one returns.
+        send { PracticeCommand.Continue(70, it) }
+        assertEquals(SessionView.Prompt(2, again = true), state.view)
+        send { PracticeCommand.Submit(70, it, PracticeAnswer.Choice("yes")) }
+        assertIs<PracticeOutcome.Correct>(state.outcomes[2])
+        send { PracticeCommand.Continue(70, it) }
+        assertEquals(SessionView.Prompt(0, again = true), state.view)
+        send { PracticeCommand.Reveal(70, it) }
+        assertIs<PracticeOutcome.Revealed>(state.outcomes[0])
+        send { PracticeCommand.Continue(70, it) }
+        assertEquals(SessionView.Prompt(0, again = true), state.view)
+        send { PracticeCommand.Submit(70, it, PracticeAnswer.Choice("yes")) }
+        assertTrue(!state.isComplete)
+        send { PracticeCommand.Continue(70, it) }
+        assertEquals(SessionView.Complete, state.view)
+        assertEquals(OutcomeCounts(correct = 3), state.counts)
+        assertEquals(emptyList(), state.missedIndices)
+        assertEquals(setOf(0, 2), state.askedAgain)
+        val restarted = reduce(state, PracticeCommand.Restart(70, state.revision, 71))
+        assertEquals(emptySet(), restarted.askedAgain)
     }
 
     @Test fun skipAndRevealExposeAuthoredFeedbackButNeverGradeCorrect() {
@@ -329,6 +383,11 @@ class PracticeSessionTest {
         assertEquals(SessionView.Feedback(0), state.view)
         assertTrue(!state.isComplete)
         state = reduce(state, PracticeCommand.Continue(60, state.revision))
+        assertEquals(SessionView.Prompt(0, again = true), state.view)
+        assertTrue(!state.isComplete)
+        state = reduce(state, PracticeCommand.Submit(60, state.revision, PracticeAnswer.Choice("yes")))
+        assertTrue(!state.isComplete)
+        state = reduce(state, PracticeCommand.Continue(60, state.revision))
         assertEquals(SessionView.Complete, state.view)
         assertEquals(1, state.counts.completed)
         val left = reduce(state, PracticeCommand.Leave(60, state.revision))
@@ -351,10 +410,18 @@ class PracticeSessionTest {
             state = reduce(state, command(state))
             state = reduce(state, PracticeCommand.Continue(50, state.revision))
         }
-        assertEquals(SessionView.Complete, state.view)
+        // Wrong, skipped and revealed are missed; a self-assessment never is.
+        assertEquals(SessionView.Prompt(1, again = true), state.view)
+        assertEquals(listOf(1, 2, 3), state.missedIndices)
         assertEquals(OutcomeCounts(1, 1, 1, 1, 1), state.counts)
         assertEquals(5, state.counts.completed)
         assertIs<PracticeOutcome.SelfAssessed>(state.outcomes.last())
+        repeat(3) {
+            state = reduce(state, PracticeCommand.Submit(50, state.revision, PracticeAnswer.Choice("yes")))
+            state = reduce(state, PracticeCommand.Continue(50, state.revision))
+        }
+        assertEquals(SessionView.Complete, state.view)
+        assertEquals(OutcomeCounts(correct = 4, selfAssessed = 1), state.counts)
         val history = reduce(state, PracticeCommand.Previous(50, state.revision))
         assertEquals(state.counts, history.counts)
         assertEquals(state.outcomes, history.outcomes)

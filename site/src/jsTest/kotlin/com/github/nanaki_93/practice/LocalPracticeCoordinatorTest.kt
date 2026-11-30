@@ -455,6 +455,15 @@ class LocalPracticeCoordinatorTest {
         val finish = PracticeCommand.Continue(session().id, session().revision)
         coordinator.dispatch(finish)
         coordinator.dispatch(finish)
+        // The revealed first item is asked again before the run completes, and only moves forward.
+        assertEquals(SessionView.Prompt(0, again = true), session().view)
+        coordinator.dispatch(PracticeCommand.Previous(session().id, session().revision))
+        assertEquals(SessionView.Prompt(0, again = true), session().view)
+        coordinator.dispatch(PracticeCommand.Submit(session().id, session().revision, PracticeAnswer.Choice("option-kana-a")))
+        assertEquals(SessionView.Feedback(0, again = true), session().view)
+        coordinator.dispatch(PracticeCommand.Retry(session().id, session().revision))
+        assertEquals(SessionView.Feedback(0, again = true), session().view)
+        coordinator.dispatch(PracticeCommand.Continue(session().id, session().revision))
         assertEquals(SessionView.Complete, session().view)
         assertEquals(2, session().counts.completed)
         coordinator.dispatch(PracticeCommand.Previous(session().id, session().revision))
@@ -910,7 +919,7 @@ class LocalPracticeCoordinatorTest {
         }
         for (required in listOf("SessionView.Complete ->", "is SessionView.Review ->",
             "PracticeCommand.Reveal(session.id, session.revision)",
-            "PracticeCommand.Continue(session.id, session.revision)", "PracticeCommand.Retry(session.id, session.revision)",
+            "PracticeCommand.Continue(session.id, session.revision)", "session.missedIndices", "session.askedAgain",
             "PracticeCommand.Return(session.id, session.revision)", "PracticeCommand.Restart(session.id, session.revision, session.id)",
             "PracticeCommand.Leave(session.id, session.revision)", "counts.selfAssessed",
             "Nothing here is graded for you")) {
@@ -1486,24 +1495,44 @@ class LocalPracticeCoordinatorTest {
         val finish = PracticeCommand.Continue(session().id, session().revision)
         coordinator.dispatch(finish)
         coordinator.dispatch(finish)
+        // Both items were missed. The second look opens without a write and saves only what improves.
+        assertEquals(SessionView.Prompt(0, again = true), session().view)
+        assertEquals(initial + 6, store.writes)
+        assertEquals(CheckpointView.FEEDBACK, checkpoint().view)
+        assertNull(checkpoint().lastCompletedAtEpochMs)
+        coordinator.dispatch(PracticeCommand.Submit(session().id, session().revision, PracticeAnswer.Choice("option-kana-a")))
         assertEquals(initial + 7, store.writes)
+        assertEquals(com.github.nanaki_93.progress.CompactOutcome.CORRECT, checkpoint().outcomes[0])
+        coordinator.dispatch(PracticeCommand.Continue(session().id, session().revision))
+        assertEquals(SessionView.Prompt(1, again = true), session().view)
+        coordinator.dispatch(PracticeCommand.Reveal(session().id, session().revision)) // revealed again: nothing new
+        coordinator.dispatch(PracticeCommand.Continue(session().id, session().revision))
+        assertEquals(SessionView.Prompt(1, again = true), session().view)
+        assertEquals(initial + 7, store.writes)
+        assertEquals(CheckpointView.FEEDBACK, checkpoint().view)
+        coordinator.dispatch(PracticeCommand.Submit(session().id, session().revision, PracticeAnswer.Text("i")))
+        assertEquals(initial + 8, store.writes)
+        val done = PracticeCommand.Continue(session().id, session().revision)
+        coordinator.dispatch(done)
+        coordinator.dispatch(done)
+        assertEquals(initial + 9, store.writes)
         assertEquals(CheckpointView.COMPLETE, checkpoint().view)
         val completedAt = checkpoint().lastCompletedAtEpochMs
         coordinator.dispatch(PracticeCommand.Previous(session().id, session().revision))
         coordinator.dispatch(PracticeCommand.Return(session().id, session().revision))
-        assertEquals(initial + 7, store.writes)
+        assertEquals(initial + 9, store.writes)
         val old = session()
         val restart = PracticeCommand.Restart(old.id, old.revision, old.id)
         coordinator.dispatch(restart)
         coordinator.dispatch(restart)
-        assertEquals(initial + 8, store.writes)
+        assertEquals(initial + 10, store.writes)
         assertEquals(CheckpointView.PROMPT, checkpoint().view)
         assertEquals(completedAt, checkpoint().lastCompletedAtEpochMs)
         assertEquals(listOf(lesson), progress.state.value.snapshot.lessonProgress)
         assertEquals(listOf(review), progress.state.value.snapshot.reviewItems)
         val latest = checkpoint()
         coordinator.dispatch(PracticeCommand.Leave(session().id, session().revision))
-        assertEquals(initial + 8, store.writes)
+        assertEquals(initial + 10, store.writes)
         assertEquals(latest, checkpoint())
         coordinator.load() // content reload does not erase the stored checkpoint or auto-resume
         runCurrent()

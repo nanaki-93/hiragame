@@ -137,9 +137,20 @@ class FoundationalPracticeIntegrationTest {
             val last = PracticeCommand.Continue(feedback.id, feedback.revision)
             practice.dispatch(last)
             practice.dispatch(last)
+            // The revealed and the skipped word are asked again; the set completes once both are right.
+            for (index in 1..2) {
+                assertEquals(SessionView.Prompt(index, again = true), practice.session().view)
+                assertEquals(CheckpointView.FEEDBACK, progress.state.value.snapshot.practiceProgress.single().view)
+                val exercise = assertIs<ReadingExercise>(practice.session().plan[index].exercise)
+                val authored = assertIs<KanaReadingAnswer>(exercise.acceptedAnswers.first()).text.surface
+                practice.send { PracticeCommand.Submit(it.id, it.revision, PracticeAnswer.Text(authored)) }
+                assertEquals(SessionView.Feedback(index, again = true), practice.session().view)
+                practice.send { PracticeCommand.Continue(it.id, it.revision) }
+            }
             assertEquals(SessionView.Complete, practice.session().view)
             assertEquals(6, practice.session().counts.completed)
-            assertEquals(4, practice.session().counts.correct)
+            assertEquals(6, practice.session().counts.correct)
+            assertEquals(setOf(1, 2), practice.session().askedAgain)
             assertEquals(CheckpointView.COMPLETE, progress.state.value.snapshot.practiceProgress.single().view)
             practice.leave()
             practice.start("practice-katakana-basic-vowels-k-reading")

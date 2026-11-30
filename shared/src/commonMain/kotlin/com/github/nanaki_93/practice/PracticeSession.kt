@@ -33,9 +33,17 @@ data class OutcomeCounts(
     val completed: Int get() = correct + incorrect + skipped + revealed + selfAssessed
 }
 
+/** Wrong, revealed and skipped answers are asked again before a run completes. A self-assessment is not. */
+val PracticeOutcome?.isMissed: Boolean
+    get() = this is PracticeOutcome.Incorrect || this is PracticeOutcome.Revealed || this is PracticeOutcome.Skipped
+
 sealed interface SessionView {
-    data class Prompt(val index: Int, val validation: InvalidReason? = null) : SessionView
-    data class Feedback(val index: Int) : SessionView
+    /**
+     * `again` marks the second look that follows the last question: a missed item is asked once more,
+     * and keeps its earlier outcome until the new answer replaces it.
+     */
+    data class Prompt(val index: Int, val validation: InvalidReason? = null, val again: Boolean = false) : SessionView
+    data class Feedback(val index: Int, val again: Boolean = false) : SessionView
     /** A resolved item; returnTo is the unchanged active frontier or completion. */
     data class Review(val index: Int, val returnTo: SessionView) : SessionView
     data object Complete : SessionView
@@ -68,9 +76,13 @@ class PracticeSession private constructor(
     private val orderedPlan: List<PlannedExercise>,
     private val slots: List<PracticeOutcome?>,
     val view: SessionView,
+    /** Items asked a second time in this runtime session. Not saved: a resumed run starts it empty. */
+    val askedAgain: Set<Int> = emptySet(),
 ) {
     val plan: List<PlannedExercise> get() = orderedPlan.map { it.copy(exercise = it.exercise.snapshot()) }
     val outcomes: List<PracticeOutcome?> get() = slots.map { it?.snapshot() }
+    /** In plan order. Empty once every graded answer is right, which is what lets the run complete. */
+    val missedIndices: List<Int> get() = slots.indices.filter { slots[it].isMissed }
     val isComplete: Boolean get() = view == SessionView.Complete ||
         (view is SessionView.Review && view.returnTo == SessionView.Complete)
     val counts: OutcomeCounts get() {
@@ -93,7 +105,22 @@ class PracticeSession private constructor(
             PracticeSession(command.newSessionId, 0, setId, orderedPlan, List(orderedPlan.size) { null }, SessionView.Prompt(0))
         } else this
         return when (val current = view) {
-            is SessionView.Prompt -> when (command) {
+            // The second look only answers and moves on: no retry in place, no looking back.
+            is SessionView.Prompt -> if (current.again) when (command) {
+                is PracticeCommand.Submit -> when (val result = evaluate(orderedPlan[current.index].exercise, command.answer)) {
+                    is EvaluationResult.Invalid -> updated(view = current.copy(validation = result.reason))
+                    is EvaluationResult.Objective -> answerAgain(
+                        current.index,
+                        if (result.correct) PracticeOutcome.Correct(result.feedback) else PracticeOutcome.Incorrect(result.feedback),
+                    )
+                    is EvaluationResult.SelfAssessed -> answerAgain(
+                        current.index, PracticeOutcome.SelfAssessed(result.assessment, result.response, result.feedback),
+                    )
+                }
+                is PracticeCommand.Skip -> answerAgain(current.index, PracticeOutcome.Skipped(authoredFeedback(orderedPlan[current.index].exercise)))
+                is PracticeCommand.Reveal -> answerAgain(current.index, PracticeOutcome.Revealed(authoredFeedback(orderedPlan[current.index].exercise)))
+                else -> this
+            } else when (command) {
                 is PracticeCommand.Submit -> when (val result = evaluate(orderedPlan[current.index].exercise, command.answer)) {
                     is EvaluationResult.Invalid -> updated(view = current.copy(validation = result.reason))
                     is EvaluationResult.Objective -> resolve(
@@ -109,8 +136,13 @@ class PracticeSession private constructor(
                 is PracticeCommand.Previous -> if (current.index > 0) review(current.index - 1, current) else this
                 else -> this
             }
-            is SessionView.Feedback -> when (command) {
-                is PracticeCommand.Continue -> updated(view = if (current.index + 1 == orderedPlan.size) SessionView.Complete else SessionView.Prompt(current.index + 1))
+            is SessionView.Feedback -> if (current.again) when (command) {
+                is PracticeCommand.Continue -> askNextMissed(after = current.index)
+                else -> this
+            } else when (command) {
+                is PracticeCommand.Continue ->
+                    if (current.index + 1 < orderedPlan.size) updated(view = SessionView.Prompt(current.index + 1))
+                    else askNextMissed(after = null)
                 is PracticeCommand.Retry -> updated(
                     slots = slots.toMutableList().also { it[current.index] = null },
                     view = SessionView.Prompt(current.index),
@@ -148,8 +180,22 @@ class PracticeSession private constructor(
         return updated(slots = slots.toMutableList().also { it[index] = outcome }, view = SessionView.Feedback(index))
     }
 
-    private fun updated(slots: List<PracticeOutcome?> = this.slots, view: SessionView): PracticeSession =
-        PracticeSession(id, revision + 1, setId, orderedPlan, slots.toList(), view)
+    /** After the last question, and after each second look: the next missed item in plan order, else done. */
+    private fun askNextMissed(after: Int?): PracticeSession {
+        val missed = missedIndices
+        val next = (if (after == null) null else missed.firstOrNull { it > after }) ?: missed.firstOrNull()
+            ?: return updated(view = SessionView.Complete)
+        return updated(view = SessionView.Prompt(next, again = true), askedAgain = askedAgain + next)
+    }
+
+    private fun answerAgain(index: Int, outcome: PracticeOutcome): PracticeSession {
+        check(slots[index].isMissed) { "Only a missed item is asked again" }
+        return updated(slots = slots.toMutableList().also { it[index] = outcome }, view = SessionView.Feedback(index, again = true))
+    }
+
+    private fun updated(
+        slots: List<PracticeOutcome?> = this.slots, view: SessionView, askedAgain: Set<Int> = this.askedAgain,
+    ): PracticeSession = PracticeSession(id, revision + 1, setId, orderedPlan, slots.toList(), view, askedAgain.toSet())
 
     companion object {
         internal fun create(id: Long, setId: String, exercises: List<Exercise>): PracticeSession = PracticeSession(

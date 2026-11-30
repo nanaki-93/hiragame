@@ -106,17 +106,55 @@ class PracticeCheckpointTest {
         assertEquals("", outcome.response)
         assertEquals(Assessment.NEEDS_PRACTICE, outcome.assessment)
         assertEquals(OutcomeCounts(skipped = 1, selfAssessed = 1), feedback.counts)
-        assertEquals(SessionView.Complete, reduce(feedback, PracticeCommand.Continue(31, 0)).view)
+        // The skipped choice is asked again, so this run is not complete yet.
+        assertEquals(SessionView.Prompt(0, again = true), reduce(feedback, PracticeCommand.Continue(31, 0)).view)
         assertSame(assessed, checkpoint(reduce(feedback, PracticeCommand.Previous(31, 0)), previous = assessed, token = "history"))
+    }
+
+    @Test fun secondLookIsSavedAsTheLastPlaceUntilEverythingIsRight() {
+        val source = set()
+        var state = startSession(7, source)
+        state = reduce(state, PracticeCommand.Submit(7, state.revision, PracticeAnswer.Choice("no")))
+        state = reduce(state, PracticeCommand.Continue(7, state.revision))
+        state = reduce(state, PracticeCommand.Submit(7, state.revision,
+            PracticeAnswer.SelfAssessment("sentence", Assessment.MET_CRITERIA)))
+        val answered = checkpoint(state)
+        assertEquals(CheckpointView.FEEDBACK to 1, answered.view to answered.frontier)
+        // Opening the second look commits nothing new: same place, same outcomes.
+        state = reduce(state, PracticeCommand.Continue(7, state.revision))
+        assertEquals(SessionView.Prompt(0, again = true), state.view)
+        assertSame(answered, checkpoint(state, previous = answered, token = "again", time = 101))
+        // Leaving here and resuming asks the missed item again; nothing is lost and nothing is complete.
+        val resumed = assertIs<PracticeRestoreResult.Restored>(restorePractice(8, source, answered)).session
+        assertEquals(SessionView.Feedback(1), resumed.view)
+        assertEquals(SessionView.Prompt(0, again = true), reduce(resumed, PracticeCommand.Continue(8, 0)).view)
+        // A second wrong answer changes no outcome, so it is not a new save either.
+        val wrongAgain = reduce(state, PracticeCommand.Submit(7, state.revision, PracticeAnswer.Choice("no")))
+        assertSame(answered, checkpoint(wrongAgain, previous = answered, token = "wrong", time = 102))
+        state = reduce(state, PracticeCommand.Submit(7, state.revision, PracticeAnswer.Choice("yes")))
+        assertEquals(SessionView.Feedback(0, again = true), state.view)
+        val improved = checkpoint(state, previous = answered, token = "right", time = 103)
+        assertEquals(listOf(CompactOutcome.CORRECT, CompactOutcome.SELF_MET_CRITERIA), improved.outcomes)
+        assertEquals(CheckpointView.FEEDBACK to 1, improved.view to improved.frontier)
+        assertEquals(null, improved.lastCompletedAtEpochMs)
+        val wire = encodeSave(SaveEnvelope(savedAtEpochMs = 103, snapshotId = "save", revision = 0, practiceProgress = listOf(improved)))
+        val decoded = assertIs<com.github.nanaki_93.progress.SaveDecodeResult.Valid>(decodeSave(wire)).snapshot.practiceProgress.single()
+        val later = assertIs<PracticeRestoreResult.Restored>(restorePractice(9, source, decoded)).session
+        assertEquals(SessionView.Complete, reduce(later, PracticeCommand.Continue(9, 0)).view)
+        state = reduce(state, PracticeCommand.Continue(7, state.revision))
+        val complete = checkpoint(state, previous = improved, token = "done", time = 104)
+        assertEquals(CheckpointView.COMPLETE, complete.view)
+        assertEquals(104, complete.lastCompletedAtEpochMs)
     }
 
     @Test fun completionSurvivesNewRunAndHistoricalReviewDoesNotCompleteAgain() {
         val source = set()
         var state = startSession(4, source)
-        repeat(2) {
-            state = reduce(state, PracticeCommand.Skip(4, state.revision))
-            state = reduce(state, PracticeCommand.Continue(4, state.revision))
-        }
+        state = reduce(state, PracticeCommand.Submit(4, state.revision, PracticeAnswer.Choice("yes")))
+        state = reduce(state, PracticeCommand.Continue(4, state.revision))
+        state = reduce(state, PracticeCommand.Submit(4, state.revision,
+            PracticeAnswer.SelfAssessment("sentence", Assessment.NEEDS_PRACTICE)))
+        state = reduce(state, PracticeCommand.Continue(4, state.revision))
         val complete = checkpoint(state, time = 140)
         assertEquals(CheckpointView.COMPLETE, complete.view)
         assertEquals(140, complete.lastCompletedAtEpochMs)
