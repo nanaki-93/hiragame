@@ -1,0 +1,275 @@
+{
+  "formatVersion": 1,
+  "contentVersion": 13,
+  "id": "practice-hiragana-basic-n-h-sound",
+  "topicId": "kana-foundations",
+  "title": "Basic hiragana: N and H rows — read the sign",
+  "description": "See a hiragana sign and type its sound in Latin letters. The other way round from “write in kana”.",
+  "reviewItems": [
+    {
+      "id": "review-hb-sound-306a",
+      "targetKind": "exercise",
+      "targetId": "exercise-hb-sound-306a",
+      "skill": "Read hiragana な and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-hb-sound-306b",
+      "targetKind": "exercise",
+      "targetId": "exercise-hb-sound-306b",
+      "skill": "Read hiragana に and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-hb-sound-306c",
+      "targetKind": "exercise",
+      "targetId": "exercise-hb-sound-306c",
+      "skill": "Read hiragana ぬ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-hb-sound-306d",
+      "targetKind": "exercise",
+      "targetId": "exercise-hb-sound-306d",
+      "skill": "Read hiragana ね and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-hb-sound-306e",
+      "targetKind": "exercise",
+      "targetId": "exercise-hb-sound-306e",
+      "skill": "Read hiragana の and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-hb-sound-306f",
+      "targetKind": "exercise",
+      "targetId": "exercise-hb-sound-306f",
+      "skill": "Read hiragana は and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-hb-sound-3072",
+      "targetKind": "exercise",
+      "targetId": "exercise-hb-sound-3072",
+      "skill": "Read hiragana ひ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-hb-sound-3075",
+      "targetKind": "exercise",
+      "targetId": "exercise-hb-sound-3075",
+      "skill": "Read hiragana ふ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-hb-sound-3078",
+      "targetKind": "exercise",
+      "targetId": "exercise-hb-sound-3078",
+      "skill": "Read hiragana へ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-hb-sound-307b",
+      "targetKind": "exercise",
+      "targetId": "exercise-hb-sound-307b",
+      "skill": "Read hiragana ほ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewerType": "agent",
+    "reviewDate": "2026-11-30",
+    "reviewNote": "kana-read-the-sign.md",
+    "provenance": "Derived on 2026-11-30 from the reviewed “write in kana” set of the same signs: each sign and its Latin spelling is that set’s accepted answer. Prompts and explanations are original.",
+    "rights": "publishable",
+    "rightsBasis": "Original agent-authored English copy; kana correspondences and romanization systems are linguistic facts. No third-party text, recordings, or audio used."
+  },
+  "exercises": [
+    {
+      "type": "reading",
+      "id": "exercise-hb-sound-306a",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "な",
+        "reading": "な",
+        "gloss": "Hiragana sign for the basic na reading."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "na"
+        }
+      ],
+      "explanation": "な is “na”."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-hb-sound-306b",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "に",
+        "reading": "に",
+        "gloss": "Hiragana sign for the basic ni reading."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "ni"
+        }
+      ],
+      "explanation": "に is “ni”."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-hb-sound-306c",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "ぬ",
+        "reading": "ぬ",
+        "gloss": "Hiragana sign for the basic nu reading."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "nu"
+        }
+      ],
+      "explanation": "ぬ is “nu”."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-hb-sound-306d",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "ね",
+        "reading": "ね",
+        "gloss": "Hiragana sign for the basic ne reading."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "ne"
+        }
+      ],
+      "explanation": "ね is “ne”."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-hb-sound-306e",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "の",
+        "reading": "の",
+        "gloss": "Hiragana sign for the basic no reading."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "no"
+        }
+      ],
+      "explanation": "の is “no”."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-hb-sound-306f",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "は",
+        "reading": "は",
+        "gloss": "Hiragana sign for the topic particle は, written ha but pronounced wa in that use."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "ha"
+        }
+      ],
+      "explanation": "は is “ha”. As the topic particle, は is written ha but said wa."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-hb-sound-3072",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "ひ",
+        "reading": "ひ",
+        "gloss": "Hiragana sign for the basic hi reading."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "hi"
+        }
+      ],
+      "explanation": "ひ is “hi”."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-hb-sound-3075",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "ふ",
+        "reading": "ふ",
+        "gloss": "Hiragana sign for the basic fu reading."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "fu"
+        },
+        {
+          "type": "romaji",
+          "text": "hu"
+        }
+      ],
+      "explanation": "ふ is “fu”."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-hb-sound-3078",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "へ",
+        "reading": "へ",
+        "gloss": "Hiragana sign for the direction particle へ, written he but pronounced e in that use."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "he"
+        }
+      ],
+      "explanation": "へ is “he”. As the direction particle, へ is written he but said e."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-hb-sound-307b",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "ほ",
+        "reading": "ほ",
+        "gloss": "Hiragana sign for the basic ho reading."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "ho"
+        }
+      ],
+      "explanation": "ほ is “ho”."
+    }
+  ]
+}

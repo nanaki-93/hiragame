@@ -1,0 +1,270 @@
+{
+  "formatVersion": 1,
+  "contentVersion": 13,
+  "id": "practice-katakana-contracted-r-g-j-sound",
+  "topicId": "katakana-foundations",
+  "title": "Contracted katakana: R, G and J rows — read the sign",
+  "description": "See a katakana sign and type its sound in Latin letters. The other way round from “write in kana”.",
+  "reviewItems": [
+    {
+      "id": "review-kc-sound-30ea-30e3",
+      "targetKind": "exercise",
+      "targetId": "exercise-kc-sound-30ea-30e3",
+      "skill": "Read katakana リャ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-kc-sound-30ea-30e5",
+      "targetKind": "exercise",
+      "targetId": "exercise-kc-sound-30ea-30e5",
+      "skill": "Read katakana リュ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-kc-sound-30ea-30e7",
+      "targetKind": "exercise",
+      "targetId": "exercise-kc-sound-30ea-30e7",
+      "skill": "Read katakana リョ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-kc-sound-30ae-30e3",
+      "targetKind": "exercise",
+      "targetId": "exercise-kc-sound-30ae-30e3",
+      "skill": "Read katakana ギャ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-kc-sound-30ae-30e5",
+      "targetKind": "exercise",
+      "targetId": "exercise-kc-sound-30ae-30e5",
+      "skill": "Read katakana ギュ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-kc-sound-30ae-30e7",
+      "targetKind": "exercise",
+      "targetId": "exercise-kc-sound-30ae-30e7",
+      "skill": "Read katakana ギョ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-kc-sound-30b8-30e3",
+      "targetKind": "exercise",
+      "targetId": "exercise-kc-sound-30b8-30e3",
+      "skill": "Read katakana ジャ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-kc-sound-30b8-30e5",
+      "targetKind": "exercise",
+      "targetId": "exercise-kc-sound-30b8-30e5",
+      "skill": "Read katakana ジュ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-kc-sound-30b8-30e7",
+      "targetKind": "exercise",
+      "targetId": "exercise-kc-sound-30b8-30e7",
+      "skill": "Read katakana ジョ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewerType": "agent",
+    "reviewDate": "2026-11-30",
+    "reviewNote": "kana-read-the-sign.md",
+    "provenance": "Derived on 2026-11-30 from the reviewed “write in kana” set of the same signs: each sign and its Latin spelling is that set’s accepted answer. Prompts and explanations are original.",
+    "rights": "publishable",
+    "rightsBasis": "Original agent-authored English copy; kana correspondences and romanization systems are linguistic facts. No third-party text, recordings, or audio used."
+  },
+  "exercises": [
+    {
+      "type": "reading",
+      "id": "exercise-kc-sound-30ea-30e3",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "リャ",
+        "reading": "リャ",
+        "translation": "Contracted katakana rya spelling with small kana."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "rya"
+        }
+      ],
+      "explanation": "リャ is “rya”: リ with a small ャ. リヤ, with a full-size ヤ, is two separate sounds."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-kc-sound-30ea-30e5",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "リュ",
+        "reading": "リュ",
+        "translation": "Contracted katakana ryu spelling with small kana."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "ryu"
+        }
+      ],
+      "explanation": "リュ is “ryu”: リ with a small ュ. リユ, with a full-size ユ, is two separate sounds."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-kc-sound-30ea-30e7",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "リョ",
+        "reading": "リョ",
+        "translation": "Contracted katakana ryo spelling with small kana."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "ryo"
+        }
+      ],
+      "explanation": "リョ is “ryo”: リ with a small ョ. リヨ, with a full-size ヨ, is two separate sounds."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-kc-sound-30ae-30e3",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "ギャ",
+        "reading": "ギャ",
+        "translation": "Contracted katakana gya spelling with small kana."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "gya"
+        }
+      ],
+      "explanation": "ギャ is “gya”: ギ with a small ャ. ギヤ, with a full-size ヤ, is two separate sounds."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-kc-sound-30ae-30e5",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "ギュ",
+        "reading": "ギュ",
+        "translation": "Contracted katakana gyu spelling with small kana."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "gyu"
+        }
+      ],
+      "explanation": "ギュ is “gyu”: ギ with a small ュ. ギユ, with a full-size ユ, is two separate sounds."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-kc-sound-30ae-30e7",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "ギョ",
+        "reading": "ギョ",
+        "translation": "Contracted katakana gyo spelling with small kana."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "gyo"
+        }
+      ],
+      "explanation": "ギョ is “gyo”: ギ with a small ョ. ギヨ, with a full-size ヨ, is two separate sounds."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-kc-sound-30b8-30e3",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "ジャ",
+        "reading": "ジャ",
+        "translation": "Contracted katakana ja spelling with small kana."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "ja"
+        },
+        {
+          "type": "romaji",
+          "text": "jya"
+        },
+        {
+          "type": "romaji",
+          "text": "zya"
+        }
+      ],
+      "explanation": "ジャ is “ja”: ジ with a small ャ. ジヤ, with a full-size ヤ, is two separate sounds."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-kc-sound-30b8-30e5",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "ジュ",
+        "reading": "ジュ",
+        "translation": "Contracted katakana ju spelling with small kana."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "ju"
+        },
+        {
+          "type": "romaji",
+          "text": "jyu"
+        },
+        {
+          "type": "romaji",
+          "text": "zyu"
+        }
+      ],
+      "explanation": "ジュ is “ju”: ジ with a small ュ. ジユ, with a full-size ユ, is two separate sounds."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-kc-sound-30b8-30e7",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "ジョ",
+        "reading": "ジョ",
+        "translation": "Contracted katakana jo spelling with small kana."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "jo"
+        },
+        {
+          "type": "romaji",
+          "text": "jyo"
+        },
+        {
+          "type": "romaji",
+          "text": "zyo"
+        }
+      ],
+      "explanation": "ジョ is “jo”: ジ with a small ョ. ジヨ, with a full-size ヨ, is two separate sounds."
+    }
+  ]
+}

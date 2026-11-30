@@ -1,0 +1,171 @@
+{
+  "formatVersion": 1,
+  "contentVersion": 13,
+  "id": "practice-katakana-contracted-b-p-sound",
+  "topicId": "katakana-foundations",
+  "title": "Contracted katakana: B and P rows — read the sign",
+  "description": "See a katakana sign and type its sound in Latin letters. The other way round from “write in kana”.",
+  "reviewItems": [
+    {
+      "id": "review-kc-sound-30d3-30e3",
+      "targetKind": "exercise",
+      "targetId": "exercise-kc-sound-30d3-30e3",
+      "skill": "Read katakana ビャ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-kc-sound-30d3-30e5",
+      "targetKind": "exercise",
+      "targetId": "exercise-kc-sound-30d3-30e5",
+      "skill": "Read katakana ビュ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-kc-sound-30d3-30e7",
+      "targetKind": "exercise",
+      "targetId": "exercise-kc-sound-30d3-30e7",
+      "skill": "Read katakana ビョ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-kc-sound-30d4-30e3",
+      "targetKind": "exercise",
+      "targetId": "exercise-kc-sound-30d4-30e3",
+      "skill": "Read katakana ピャ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-kc-sound-30d4-30e5",
+      "targetKind": "exercise",
+      "targetId": "exercise-kc-sound-30d4-30e5",
+      "skill": "Read katakana ピュ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-kc-sound-30d4-30e7",
+      "targetKind": "exercise",
+      "targetId": "exercise-kc-sound-30d4-30e7",
+      "skill": "Read katakana ピョ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewerType": "agent",
+    "reviewDate": "2026-11-30",
+    "reviewNote": "kana-read-the-sign.md",
+    "provenance": "Derived on 2026-11-30 from the reviewed “write in kana” set of the same signs: each sign and its Latin spelling is that set’s accepted answer. Prompts and explanations are original.",
+    "rights": "publishable",
+    "rightsBasis": "Original agent-authored English copy; kana correspondences and romanization systems are linguistic facts. No third-party text, recordings, or audio used."
+  },
+  "exercises": [
+    {
+      "type": "reading",
+      "id": "exercise-kc-sound-30d3-30e3",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "ビャ",
+        "reading": "ビャ",
+        "translation": "Contracted katakana bya spelling with small kana."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "bya"
+        }
+      ],
+      "explanation": "ビャ is “bya”: ビ with a small ャ. ビヤ, with a full-size ヤ, is two separate sounds."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-kc-sound-30d3-30e5",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "ビュ",
+        "reading": "ビュ",
+        "translation": "Contracted katakana byu spelling with small kana."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "byu"
+        }
+      ],
+      "explanation": "ビュ is “byu”: ビ with a small ュ. ビユ, with a full-size ユ, is two separate sounds."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-kc-sound-30d3-30e7",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "ビョ",
+        "reading": "ビョ",
+        "translation": "Contracted katakana byo spelling with small kana."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "byo"
+        }
+      ],
+      "explanation": "ビョ is “byo”: ビ with a small ョ. ビヨ, with a full-size ヨ, is two separate sounds."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-kc-sound-30d4-30e3",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "ピャ",
+        "reading": "ピャ",
+        "translation": "Contracted katakana pya spelling with small kana."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "pya"
+        }
+      ],
+      "explanation": "ピャ is “pya”: ピ with a small ャ. ピヤ, with a full-size ヤ, is two separate sounds."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-kc-sound-30d4-30e5",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "ピュ",
+        "reading": "ピュ",
+        "translation": "Contracted katakana pyu spelling with small kana."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "pyu"
+        }
+      ],
+      "explanation": "ピュ is “pyu”: ピ with a small ュ. ピユ, with a full-size ユ, is two separate sounds."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-kc-sound-30d4-30e7",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "ピョ",
+        "reading": "ピョ",
+        "translation": "Contracted katakana pyo spelling with small kana."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "pyo"
+        }
+      ],
+      "explanation": "ピョ is “pyo”: ピ with a small ョ. ピヨ, with a full-size ヨ, is two separate sounds."
+    }
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "formatVersion": 1,
+  "contentVersion": 13,
+  "id": "practice-hiragana-basic-m-y-sound",
+  "topicId": "kana-foundations",
+  "title": "Basic hiragana: M and Y rows — read the sign",
+  "description": "See a hiragana sign and type its sound in Latin letters. The other way round from “write in kana”.",
+  "reviewItems": [
+    {
+      "id": "review-hb-sound-307e",
+      "targetKind": "exercise",
+      "targetId": "exercise-hb-sound-307e",
+      "skill": "Read hiragana ま and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-hb-sound-307f",
+      "targetKind": "exercise",
+      "targetId": "exercise-hb-sound-307f",
+      "skill": "Read hiragana み and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-hb-sound-3080",
+      "targetKind": "exercise",
+      "targetId": "exercise-hb-sound-3080",
+      "skill": "Read hiragana む and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-hb-sound-3081",
+      "targetKind": "exercise",
+      "targetId": "exercise-hb-sound-3081",
+      "skill": "Read hiragana め and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-hb-sound-3082",
+      "targetKind": "exercise",
+      "targetId": "exercise-hb-sound-3082",
+      "skill": "Read hiragana も and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-hb-sound-3084",
+      "targetKind": "exercise",
+      "targetId": "exercise-hb-sound-3084",
+      "skill": "Read hiragana や and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-hb-sound-3086",
+      "targetKind": "exercise",
+      "targetId": "exercise-hb-sound-3086",
+      "skill": "Read hiragana ゆ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-hb-sound-3088",
+      "targetKind": "exercise",
+      "targetId": "exercise-hb-sound-3088",
+      "skill": "Read hiragana よ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewerType": "agent",
+    "reviewDate": "2026-11-30",
+    "reviewNote": "kana-read-the-sign.md",
+    "provenance": "Derived on 2026-11-30 from the reviewed “write in kana” set of the same signs: each sign and its Latin spelling is that set’s accepted answer. Prompts and explanations are original.",
+    "rights": "publishable",
+    "rightsBasis": "Original agent-authored English copy; kana correspondences and romanization systems are linguistic facts. No third-party text, recordings, or audio used."
+  },
+  "exercises": [
+    {
+      "type": "reading",
+      "id": "exercise-hb-sound-307e",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "ま",
+        "reading": "ま",
+        "gloss": "Hiragana sign for the basic ma reading."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "ma"
+        }
+      ],
+      "explanation": "ま is “ma”."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-hb-sound-307f",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "み",
+        "reading": "み",
+        "gloss": "Hiragana sign for the basic mi reading."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "mi"
+        }
+      ],
+      "explanation": "み is “mi”."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-hb-sound-3080",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "む",
+        "reading": "む",
+        "gloss": "Hiragana sign for the basic mu reading."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "mu"
+        }
+      ],
+      "explanation": "む is “mu”."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-hb-sound-3081",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "め",
+        "reading": "め",
+        "gloss": "Hiragana sign for the basic me reading."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "me"
+        }
+      ],
+      "explanation": "め is “me”."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-hb-sound-3082",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "も",
+        "reading": "も",
+        "gloss": "Hiragana sign for the basic mo reading."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "mo"
+        }
+      ],
+      "explanation": "も is “mo”."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-hb-sound-3084",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "や",
+        "reading": "や",
+        "gloss": "Hiragana sign for the basic ya reading."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "ya"
+        }
+      ],
+      "explanation": "や is “ya”."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-hb-sound-3086",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "ゆ",
+        "reading": "ゆ",
+        "gloss": "Hiragana sign for the basic yu reading."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "yu"
+        }
+      ],
+      "explanation": "ゆ is “yu”."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-hb-sound-3088",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "よ",
+        "reading": "よ",
+        "gloss": "Hiragana sign for the basic yo reading."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "yo"
+        }
+      ],
+      "explanation": "よ is “yo”."
+    }
+  ]
+}

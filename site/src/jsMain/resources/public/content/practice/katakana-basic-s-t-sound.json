@@ -1,0 +1,283 @@
+{
+  "formatVersion": 1,
+  "contentVersion": 13,
+  "id": "practice-katakana-basic-s-t-sound",
+  "topicId": "katakana-foundations",
+  "title": "Basic katakana: S and T rows — read the sign",
+  "description": "See a katakana sign and type its sound in Latin letters. The other way round from “write in kana”.",
+  "reviewItems": [
+    {
+      "id": "review-kb-sound-30b5",
+      "targetKind": "exercise",
+      "targetId": "exercise-kb-sound-30b5",
+      "skill": "Read katakana サ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-kb-sound-30b7",
+      "targetKind": "exercise",
+      "targetId": "exercise-kb-sound-30b7",
+      "skill": "Read katakana シ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-kb-sound-30b9",
+      "targetKind": "exercise",
+      "targetId": "exercise-kb-sound-30b9",
+      "skill": "Read katakana ス and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-kb-sound-30bb",
+      "targetKind": "exercise",
+      "targetId": "exercise-kb-sound-30bb",
+      "skill": "Read katakana セ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-kb-sound-30bd",
+      "targetKind": "exercise",
+      "targetId": "exercise-kb-sound-30bd",
+      "skill": "Read katakana ソ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-kb-sound-30bf",
+      "targetKind": "exercise",
+      "targetId": "exercise-kb-sound-30bf",
+      "skill": "Read katakana タ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-kb-sound-30c1",
+      "targetKind": "exercise",
+      "targetId": "exercise-kb-sound-30c1",
+      "skill": "Read katakana チ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-kb-sound-30c4",
+      "targetKind": "exercise",
+      "targetId": "exercise-kb-sound-30c4",
+      "skill": "Read katakana ツ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-kb-sound-30c6",
+      "targetKind": "exercise",
+      "targetId": "exercise-kb-sound-30c6",
+      "skill": "Read katakana テ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-kb-sound-30c8",
+      "targetKind": "exercise",
+      "targetId": "exercise-kb-sound-30c8",
+      "skill": "Read katakana ト and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewerType": "agent",
+    "reviewDate": "2026-11-30",
+    "reviewNote": "kana-read-the-sign.md",
+    "provenance": "Derived on 2026-11-30 from the reviewed “write in kana” set of the same signs: each sign and its Latin spelling is that set’s accepted answer. Prompts and explanations are original.",
+    "rights": "publishable",
+    "rightsBasis": "Original agent-authored English copy; kana correspondences and romanization systems are linguistic facts. No third-party text, recordings, or audio used."
+  },
+  "exercises": [
+    {
+      "type": "reading",
+      "id": "exercise-kb-sound-30b5",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "サ",
+        "reading": "サ",
+        "gloss": "Katakana sign for the basic sa reading."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "sa"
+        }
+      ],
+      "explanation": "サ is “sa”."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-kb-sound-30b7",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "シ",
+        "reading": "シ",
+        "gloss": "Katakana sign for the basic shi reading."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "shi"
+        },
+        {
+          "type": "romaji",
+          "text": "si"
+        }
+      ],
+      "explanation": "シ is “shi”."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-kb-sound-30b9",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "ス",
+        "reading": "ス",
+        "gloss": "Katakana sign for the basic su reading."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "su"
+        }
+      ],
+      "explanation": "ス is “su”."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-kb-sound-30bb",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "セ",
+        "reading": "セ",
+        "gloss": "Katakana sign for the basic se reading."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "se"
+        }
+      ],
+      "explanation": "セ is “se”."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-kb-sound-30bd",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "ソ",
+        "reading": "ソ",
+        "gloss": "Katakana sign for the basic so reading."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "so"
+        }
+      ],
+      "explanation": "ソ is “so”."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-kb-sound-30bf",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "タ",
+        "reading": "タ",
+        "gloss": "Katakana sign for the basic ta reading."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "ta"
+        }
+      ],
+      "explanation": "タ is “ta”."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-kb-sound-30c1",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "チ",
+        "reading": "チ",
+        "gloss": "Katakana sign for the basic chi reading."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "chi"
+        },
+        {
+          "type": "romaji",
+          "text": "ti"
+        }
+      ],
+      "explanation": "チ is “chi”."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-kb-sound-30c4",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "ツ",
+        "reading": "ツ",
+        "gloss": "Katakana sign for the basic tsu reading."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "tsu"
+        },
+        {
+          "type": "romaji",
+          "text": "tu"
+        }
+      ],
+      "explanation": "ツ is “tsu”."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-kb-sound-30c6",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "テ",
+        "reading": "テ",
+        "gloss": "Katakana sign for the basic te reading."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "te"
+        }
+      ],
+      "explanation": "テ is “te”."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-kb-sound-30c8",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "ト",
+        "reading": "ト",
+        "gloss": "Katakana sign for the basic to reading."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "to"
+        }
+      ],
+      "explanation": "ト is “to”."
+    }
+  ]
+}

@@ -168,6 +168,12 @@
       "path": "practice/hiragana-basic-vowels-k-recognition.json"
     },
     {
+      "id": "practice-hiragana-basic-vowels-k-sound",
+      "kind": "practice",
+      "topicId": "kana-foundations",
+      "path": "practice/hiragana-basic-vowels-k-sound.json"
+    },
+    {
       "id": "practice-hiragana-basic-vowels-k-reading",
       "kind": "practice",
       "topicId": "kana-foundations",
@@ -178,6 +184,12 @@
       "kind": "practice",
       "topicId": "kana-foundations",
       "path": "practice/hiragana-basic-s-t-recognition.json"
+    },
+    {
+      "id": "practice-hiragana-basic-s-t-sound",
+      "kind": "practice",
+      "topicId": "kana-foundations",
+      "path": "practice/hiragana-basic-s-t-sound.json"
     },
     {
       "id": "practice-hiragana-basic-s-t-reading",
@@ -192,6 +204,12 @@
       "path": "practice/hiragana-basic-n-h-recognition.json"
     },
     {
+      "id": "practice-hiragana-basic-n-h-sound",
+      "kind": "practice",
+      "topicId": "kana-foundations",
+      "path": "practice/hiragana-basic-n-h-sound.json"
+    },
+    {
       "id": "practice-hiragana-basic-n-h-reading",
       "kind": "practice",
       "topicId": "kana-foundations",
@@ -202,6 +220,12 @@
       "kind": "practice",
       "topicId": "kana-foundations",
       "path": "practice/hiragana-basic-m-y-recognition.json"
+    },
+    {
+      "id": "practice-hiragana-basic-m-y-sound",
+      "kind": "practice",
+      "topicId": "kana-foundations",
+      "path": "practice/hiragana-basic-m-y-sound.json"
     },
     {
       "id": "practice-hiragana-basic-m-y-reading",
@@ -216,6 +240,12 @@
       "path": "practice/hiragana-basic-r-w-n-recognition.json"
     },
     {
+      "id": "practice-hiragana-basic-r-w-n-sound",
+      "kind": "practice",
+      "topicId": "kana-foundations",
+      "path": "practice/hiragana-basic-r-w-n-sound.json"
+    },
+    {
       "id": "practice-hiragana-basic-r-w-n-reading",
       "kind": "practice",
       "topicId": "kana-foundations",
@@ -226,6 +256,12 @@
       "kind": "practice",
       "topicId": "kana-foundations",
       "path": "practice/hiragana-voiced-g-z-recognition.json"
+    },
+    {
+      "id": "practice-hiragana-voiced-g-z-sound",
+      "kind": "practice",
+      "topicId": "kana-foundations",
+      "path": "practice/hiragana-voiced-g-z-sound.json"
     },
     {
       "id": "practice-hiragana-voiced-g-z-reading",
@@ -240,6 +276,12 @@
       "path": "practice/hiragana-voiced-d-b-recognition.json"
     },
     {
+      "id": "practice-hiragana-voiced-d-b-sound",
+      "kind": "practice",
+      "topicId": "kana-foundations",
+      "path": "practice/hiragana-voiced-d-b-sound.json"
+    },
+    {
       "id": "practice-hiragana-voiced-d-b-reading",
       "kind": "practice",
       "topicId": "kana-foundations",
@@ -250,6 +292,12 @@
       "kind": "practice",
       "topicId": "kana-foundations",
       "path": "practice/hiragana-voiced-p-recognition.json"
+    },
+    {
+      "id": "practice-hiragana-voiced-p-sound",
+      "kind": "practice",
+      "topicId": "kana-foundations",
+      "path": "practice/hiragana-voiced-p-sound.json"
     },
     {
       "id": "practice-hiragana-voiced-p-reading",
@@ -264,6 +312,12 @@
       "path": "practice/hiragana-contracted-k-s-t-recognition.json"
     },
     {
+      "id": "practice-hiragana-contracted-k-s-t-sound",
+      "kind": "practice",
+      "topicId": "kana-foundations",
+      "path": "practice/hiragana-contracted-k-s-t-sound.json"
+    },
+    {
       "id": "practice-hiragana-contracted-k-s-t-reading",
       "kind": "practice",
       "topicId": "kana-foundations",
@@ -274,6 +328,12 @@
       "kind": "practice",
       "topicId": "kana-foundations",
       "path": "practice/hiragana-contracted-n-h-m-recognition.json"
+    },
+    {
+      "id": "practice-hiragana-contracted-n-h-m-sound",
+      "kind": "practice",
+      "topicId": "kana-foundations",
+      "path": "practice/hiragana-contracted-n-h-m-sound.json"
     },
     {
       "id": "practice-hiragana-contracted-n-h-m-reading",
@@ -288,6 +348,12 @@
       "path": "practice/hiragana-contracted-r-g-j-recognition.json"
     },
     {
+      "id": "practice-hiragana-contracted-r-g-j-sound",
+      "kind": "practice",
+      "topicId": "kana-foundations",
+      "path": "practice/hiragana-contracted-r-g-j-sound.json"
+    },
+    {
       "id": "practice-hiragana-contracted-r-g-j-reading",
       "kind": "practice",
       "topicId": "kana-foundations",
@@ -298,6 +364,12 @@
       "kind": "practice",
       "topicId": "kana-foundations",
       "path": "practice/hiragana-contracted-b-p-recognition.json"
+    },
+    {
+      "id": "practice-hiragana-contracted-b-p-sound",
+      "kind": "practice",
+      "topicId": "kana-foundations",
+      "path": "practice/hiragana-contracted-b-p-sound.json"
     },
     {
       "id": "practice-hiragana-contracted-b-p-reading",
@@ -324,6 +396,12 @@
       "path": "practice/katakana-basic-vowels-k-recognition.json"
     },
     {
+      "id": "practice-katakana-basic-vowels-k-sound",
+      "kind": "practice",
+      "topicId": "katakana-foundations",
+      "path": "practice/katakana-basic-vowels-k-sound.json"
+    },
+    {
       "id": "practice-katakana-basic-vowels-k-reading",
       "kind": "practice",
       "topicId": "katakana-foundations",
@@ -334,6 +412,12 @@
       "kind": "practice",
       "topicId": "katakana-foundations",
       "path": "practice/katakana-basic-s-t-recognition.json"
+    },
+    {
+      "id": "practice-katakana-basic-s-t-sound",
+      "kind": "practice",
+      "topicId": "katakana-foundations",
+      "path": "practice/katakana-basic-s-t-sound.json"
     },
     {
       "id": "practice-katakana-basic-s-t-reading",
@@ -348,6 +432,12 @@
       "path": "practice/katakana-basic-n-h-recognition.json"
     },
     {
+      "id": "practice-katakana-basic-n-h-sound",
+      "kind": "practice",
+      "topicId": "katakana-foundations",
+      "path": "practice/katakana-basic-n-h-sound.json"
+    },
+    {
       "id": "practice-katakana-basic-n-h-reading",
       "kind": "practice",
       "topicId": "katakana-foundations",
@@ -358,6 +448,12 @@
       "kind": "practice",
       "topicId": "katakana-foundations",
       "path": "practice/katakana-basic-m-y-recognition.json"
+    },
+    {
+      "id": "practice-katakana-basic-m-y-sound",
+      "kind": "practice",
+      "topicId": "katakana-foundations",
+      "path": "practice/katakana-basic-m-y-sound.json"
     },
     {
       "id": "practice-katakana-basic-m-y-reading",
@@ -372,6 +468,12 @@
       "path": "practice/katakana-basic-r-w-n-recognition.json"
     },
     {
+      "id": "practice-katakana-basic-r-w-n-sound",
+      "kind": "practice",
+      "topicId": "katakana-foundations",
+      "path": "practice/katakana-basic-r-w-n-sound.json"
+    },
+    {
       "id": "practice-katakana-basic-r-w-n-reading",
       "kind": "practice",
       "topicId": "katakana-foundations",
@@ -382,6 +484,12 @@
       "kind": "practice",
       "topicId": "katakana-foundations",
       "path": "practice/katakana-voiced-g-z-recognition.json"
+    },
+    {
+      "id": "practice-katakana-voiced-g-z-sound",
+      "kind": "practice",
+      "topicId": "katakana-foundations",
+      "path": "practice/katakana-voiced-g-z-sound.json"
     },
     {
       "id": "practice-katakana-voiced-g-z-reading",
@@ -396,6 +504,12 @@
       "path": "practice/katakana-voiced-d-b-recognition.json"
     },
     {
+      "id": "practice-katakana-voiced-d-b-sound",
+      "kind": "practice",
+      "topicId": "katakana-foundations",
+      "path": "practice/katakana-voiced-d-b-sound.json"
+    },
+    {
       "id": "practice-katakana-voiced-d-b-reading",
       "kind": "practice",
       "topicId": "katakana-foundations",
@@ -406,6 +520,12 @@
       "kind": "practice",
       "topicId": "katakana-foundations",
       "path": "practice/katakana-voiced-p-recognition.json"
+    },
+    {
+      "id": "practice-katakana-voiced-p-sound",
+      "kind": "practice",
+      "topicId": "katakana-foundations",
+      "path": "practice/katakana-voiced-p-sound.json"
     },
     {
       "id": "practice-katakana-voiced-p-reading",
@@ -420,6 +540,12 @@
       "path": "practice/katakana-contracted-k-s-t-recognition.json"
     },
     {
+      "id": "practice-katakana-contracted-k-s-t-sound",
+      "kind": "practice",
+      "topicId": "katakana-foundations",
+      "path": "practice/katakana-contracted-k-s-t-sound.json"
+    },
+    {
       "id": "practice-katakana-contracted-k-s-t-reading",
       "kind": "practice",
       "topicId": "katakana-foundations",
@@ -430,6 +556,12 @@
       "kind": "practice",
       "topicId": "katakana-foundations",
       "path": "practice/katakana-contracted-n-h-m-recognition.json"
+    },
+    {
+      "id": "practice-katakana-contracted-n-h-m-sound",
+      "kind": "practice",
+      "topicId": "katakana-foundations",
+      "path": "practice/katakana-contracted-n-h-m-sound.json"
     },
     {
       "id": "practice-katakana-contracted-n-h-m-reading",
@@ -444,6 +576,12 @@
       "path": "practice/katakana-contracted-r-g-j-recognition.json"
     },
     {
+      "id": "practice-katakana-contracted-r-g-j-sound",
+      "kind": "practice",
+      "topicId": "katakana-foundations",
+      "path": "practice/katakana-contracted-r-g-j-sound.json"
+    },
+    {
       "id": "practice-katakana-contracted-r-g-j-reading",
       "kind": "practice",
       "topicId": "katakana-foundations",
@@ -454,6 +592,12 @@
       "kind": "practice",
       "topicId": "katakana-foundations",
       "path": "practice/katakana-contracted-b-p-recognition.json"
+    },
+    {
+      "id": "practice-katakana-contracted-b-p-sound",
+      "kind": "practice",
+      "topicId": "katakana-foundations",
+      "path": "practice/katakana-contracted-b-p-sound.json"
     },
     {
       "id": "practice-katakana-contracted-b-p-reading",

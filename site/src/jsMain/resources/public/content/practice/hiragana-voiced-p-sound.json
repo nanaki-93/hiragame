@@ -1,0 +1,146 @@
+{
+  "formatVersion": 1,
+  "contentVersion": 13,
+  "id": "practice-hiragana-voiced-p-sound",
+  "topicId": "kana-foundations",
+  "title": "Semi-voiced hiragana: P row — read the sign",
+  "description": "See a hiragana sign and type its sound in Latin letters. The other way round from “write in kana”.",
+  "reviewItems": [
+    {
+      "id": "review-hv-sound-3071",
+      "targetKind": "exercise",
+      "targetId": "exercise-hv-sound-3071",
+      "skill": "Read hiragana ぱ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-hv-sound-3074",
+      "targetKind": "exercise",
+      "targetId": "exercise-hv-sound-3074",
+      "skill": "Read hiragana ぴ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-hv-sound-3077",
+      "targetKind": "exercise",
+      "targetId": "exercise-hv-sound-3077",
+      "skill": "Read hiragana ぷ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-hv-sound-307a",
+      "targetKind": "exercise",
+      "targetId": "exercise-hv-sound-307a",
+      "skill": "Read hiragana ぺ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-hv-sound-307d",
+      "targetKind": "exercise",
+      "targetId": "exercise-hv-sound-307d",
+      "skill": "Read hiragana ぽ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewerType": "agent",
+    "reviewDate": "2026-11-30",
+    "reviewNote": "kana-read-the-sign.md",
+    "provenance": "Derived on 2026-11-30 from the reviewed “write in kana” set of the same signs: each sign and its Latin spelling is that set’s accepted answer. Prompts and explanations are original.",
+    "rights": "publishable",
+    "rightsBasis": "Original agent-authored English copy; kana correspondences and romanization systems are linguistic facts. No third-party text, recordings, or audio used."
+  },
+  "exercises": [
+    {
+      "type": "reading",
+      "id": "exercise-hv-sound-3071",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "ぱ",
+        "reading": "ぱ",
+        "gloss": "Hiragana sign for the semi-voiced pa reading."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "pa"
+        }
+      ],
+      "explanation": "ぱ is “pa”: は with the small circle ゜."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-hv-sound-3074",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "ぴ",
+        "reading": "ぴ",
+        "gloss": "Hiragana sign for the semi-voiced pi reading."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "pi"
+        }
+      ],
+      "explanation": "ぴ is “pi”: ひ with the small circle ゜."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-hv-sound-3077",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "ぷ",
+        "reading": "ぷ",
+        "gloss": "Hiragana sign for the semi-voiced pu reading."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "pu"
+        }
+      ],
+      "explanation": "ぷ is “pu”: ふ with the small circle ゜."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-hv-sound-307a",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "ぺ",
+        "reading": "ぺ",
+        "gloss": "Hiragana sign for the semi-voiced pe reading."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "pe"
+        }
+      ],
+      "explanation": "ぺ is “pe”: へ with the small circle ゜."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-hv-sound-307d",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "ぽ",
+        "reading": "ぽ",
+        "gloss": "Hiragana sign for the semi-voiced po reading."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "po"
+        }
+      ],
+      "explanation": "ぽ is “po”: ほ with the small circle ゜."
+    }
+  ]
+}

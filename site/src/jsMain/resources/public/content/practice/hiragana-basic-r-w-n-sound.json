@@ -1,0 +1,225 @@
+{
+  "formatVersion": 1,
+  "contentVersion": 13,
+  "id": "practice-hiragana-basic-r-w-n-sound",
+  "topicId": "kana-foundations",
+  "title": "Basic hiragana: R and W rows and ん — read the sign",
+  "description": "See a hiragana sign and type its sound in Latin letters. The other way round from “write in kana”.",
+  "reviewItems": [
+    {
+      "id": "review-hb-sound-3089",
+      "targetKind": "exercise",
+      "targetId": "exercise-hb-sound-3089",
+      "skill": "Read hiragana ら and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-hb-sound-308a",
+      "targetKind": "exercise",
+      "targetId": "exercise-hb-sound-308a",
+      "skill": "Read hiragana り and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-hb-sound-308b",
+      "targetKind": "exercise",
+      "targetId": "exercise-hb-sound-308b",
+      "skill": "Read hiragana る and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-hb-sound-308c",
+      "targetKind": "exercise",
+      "targetId": "exercise-hb-sound-308c",
+      "skill": "Read hiragana れ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-hb-sound-308d",
+      "targetKind": "exercise",
+      "targetId": "exercise-hb-sound-308d",
+      "skill": "Read hiragana ろ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-hb-sound-308f",
+      "targetKind": "exercise",
+      "targetId": "exercise-hb-sound-308f",
+      "skill": "Read hiragana わ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-hb-sound-3092",
+      "targetKind": "exercise",
+      "targetId": "exercise-hb-sound-3092",
+      "skill": "Read hiragana を and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-hb-sound-3093",
+      "targetKind": "exercise",
+      "targetId": "exercise-hb-sound-3093",
+      "skill": "Read hiragana ん and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewerType": "agent",
+    "reviewDate": "2026-11-30",
+    "reviewNote": "kana-read-the-sign.md",
+    "provenance": "Derived on 2026-11-30 from the reviewed “write in kana” set of the same signs: each sign and its Latin spelling is that set’s accepted answer. Prompts and explanations are original.",
+    "rights": "publishable",
+    "rightsBasis": "Original agent-authored English copy; kana correspondences and romanization systems are linguistic facts. No third-party text, recordings, or audio used."
+  },
+  "exercises": [
+    {
+      "type": "reading",
+      "id": "exercise-hb-sound-3089",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "ら",
+        "reading": "ら",
+        "gloss": "Hiragana sign for the basic ra reading."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "ra"
+        }
+      ],
+      "explanation": "ら is “ra”."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-hb-sound-308a",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "り",
+        "reading": "り",
+        "gloss": "Hiragana sign for the basic ri reading."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "ri"
+        }
+      ],
+      "explanation": "り is “ri”."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-hb-sound-308b",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "る",
+        "reading": "る",
+        "gloss": "Hiragana sign for the basic ru reading."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "ru"
+        }
+      ],
+      "explanation": "る is “ru”."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-hb-sound-308c",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "れ",
+        "reading": "れ",
+        "gloss": "Hiragana sign for the basic re reading."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "re"
+        }
+      ],
+      "explanation": "れ is “re”."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-hb-sound-308d",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "ろ",
+        "reading": "ろ",
+        "gloss": "Hiragana sign for the basic ro reading."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "ro"
+        }
+      ],
+      "explanation": "ろ is “ro”."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-hb-sound-308f",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "わ",
+        "reading": "わ",
+        "gloss": "Hiragana sign for the basic wa reading."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "wa"
+        }
+      ],
+      "explanation": "わ is “wa”."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-hb-sound-3092",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "を",
+        "reading": "を",
+        "gloss": "Hiragana sign for the object particle を, conventionally romanized wo but often pronounced o."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "wo"
+        },
+        {
+          "type": "romaji",
+          "text": "o"
+        }
+      ],
+      "explanation": "を is “wo”. を is the object particle: romanized wo, but often said o."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-hb-sound-3093",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "ん",
+        "reading": "ん",
+        "gloss": "Hiragana sign for the moraic nasal ん, conventionally written n in romaji."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "n"
+        }
+      ],
+      "explanation": "ん is “n”. ん is the n sound on its own, with no vowel after it."
+    }
+  ]
+}

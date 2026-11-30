@@ -1,0 +1,270 @@
+{
+  "formatVersion": 1,
+  "contentVersion": 13,
+  "id": "practice-hiragana-contracted-r-g-j-sound",
+  "topicId": "kana-foundations",
+  "title": "Contracted hiragana: R, G and J rows — read the sign",
+  "description": "See a hiragana sign and type its sound in Latin letters. The other way round from “write in kana”.",
+  "reviewItems": [
+    {
+      "id": "review-hc-sound-308a-3083",
+      "targetKind": "exercise",
+      "targetId": "exercise-hc-sound-308a-3083",
+      "skill": "Read hiragana りゃ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-hc-sound-308a-3085",
+      "targetKind": "exercise",
+      "targetId": "exercise-hc-sound-308a-3085",
+      "skill": "Read hiragana りゅ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-hc-sound-308a-3087",
+      "targetKind": "exercise",
+      "targetId": "exercise-hc-sound-308a-3087",
+      "skill": "Read hiragana りょ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-hc-sound-304e-3083",
+      "targetKind": "exercise",
+      "targetId": "exercise-hc-sound-304e-3083",
+      "skill": "Read hiragana ぎゃ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-hc-sound-304e-3085",
+      "targetKind": "exercise",
+      "targetId": "exercise-hc-sound-304e-3085",
+      "skill": "Read hiragana ぎゅ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-hc-sound-304e-3087",
+      "targetKind": "exercise",
+      "targetId": "exercise-hc-sound-304e-3087",
+      "skill": "Read hiragana ぎょ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-hc-sound-3058-3083",
+      "targetKind": "exercise",
+      "targetId": "exercise-hc-sound-3058-3083",
+      "skill": "Read hiragana じゃ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-hc-sound-3058-3085",
+      "targetKind": "exercise",
+      "targetId": "exercise-hc-sound-3058-3085",
+      "skill": "Read hiragana じゅ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-hc-sound-3058-3087",
+      "targetKind": "exercise",
+      "targetId": "exercise-hc-sound-3058-3087",
+      "skill": "Read hiragana じょ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewerType": "agent",
+    "reviewDate": "2026-11-30",
+    "reviewNote": "kana-read-the-sign.md",
+    "provenance": "Derived on 2026-11-30 from the reviewed “write in kana” set of the same signs: each sign and its Latin spelling is that set’s accepted answer. Prompts and explanations are original.",
+    "rights": "publishable",
+    "rightsBasis": "Original agent-authored English copy; kana correspondences and romanization systems are linguistic facts. No third-party text, recordings, or audio used."
+  },
+  "exercises": [
+    {
+      "type": "reading",
+      "id": "exercise-hc-sound-308a-3083",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "りゃ",
+        "reading": "りゃ",
+        "translation": "Contracted hiragana rya, written with the ri base sign and small ya."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "rya"
+        }
+      ],
+      "explanation": "りゃ is “rya”: り with a small ゃ. りや, with a full-size や, is two separate sounds."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-hc-sound-308a-3085",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "りゅ",
+        "reading": "りゅ",
+        "translation": "Contracted hiragana ryu, written with the ri base sign and small yu."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "ryu"
+        }
+      ],
+      "explanation": "りゅ is “ryu”: り with a small ゅ. りゆ, with a full-size ゆ, is two separate sounds."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-hc-sound-308a-3087",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "りょ",
+        "reading": "りょ",
+        "translation": "Contracted hiragana ryo, written with the ri base sign and small yo."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "ryo"
+        }
+      ],
+      "explanation": "りょ is “ryo”: り with a small ょ. りよ, with a full-size よ, is two separate sounds."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-hc-sound-304e-3083",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "ぎゃ",
+        "reading": "ぎゃ",
+        "translation": "Contracted hiragana gya, written with the gi base sign and small ya."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "gya"
+        }
+      ],
+      "explanation": "ぎゃ is “gya”: ぎ with a small ゃ. ぎや, with a full-size や, is two separate sounds."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-hc-sound-304e-3085",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "ぎゅ",
+        "reading": "ぎゅ",
+        "translation": "Contracted hiragana gyu, written with the gi base sign and small yu."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "gyu"
+        }
+      ],
+      "explanation": "ぎゅ is “gyu”: ぎ with a small ゅ. ぎゆ, with a full-size ゆ, is two separate sounds."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-hc-sound-304e-3087",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "ぎょ",
+        "reading": "ぎょ",
+        "translation": "Contracted hiragana gyo, written with the gi base sign and small yo."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "gyo"
+        }
+      ],
+      "explanation": "ぎょ is “gyo”: ぎ with a small ょ. ぎよ, with a full-size よ, is two separate sounds."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-hc-sound-3058-3083",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "じゃ",
+        "reading": "じゃ",
+        "translation": "Contracted hiragana ja, written with the ji (voiced shi) base sign and small ya."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "ja"
+        },
+        {
+          "type": "romaji",
+          "text": "jya"
+        },
+        {
+          "type": "romaji",
+          "text": "zya"
+        }
+      ],
+      "explanation": "じゃ is “ja”: じ with a small ゃ. じや, with a full-size や, is two separate sounds."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-hc-sound-3058-3085",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "じゅ",
+        "reading": "じゅ",
+        "translation": "Contracted hiragana ju, written with the ji (voiced shi) base sign and small yu."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "ju"
+        },
+        {
+          "type": "romaji",
+          "text": "jyu"
+        },
+        {
+          "type": "romaji",
+          "text": "zyu"
+        }
+      ],
+      "explanation": "じゅ is “ju”: じ with a small ゅ. じゆ, with a full-size ゆ, is two separate sounds."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-hc-sound-3058-3087",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "じょ",
+        "reading": "じょ",
+        "translation": "Contracted hiragana jo, written with the ji (voiced shi) base sign and small yo."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "jo"
+        },
+        {
+          "type": "romaji",
+          "text": "jyo"
+        },
+        {
+          "type": "romaji",
+          "text": "zyo"
+        }
+      ],
+      "explanation": "じょ is “jo”: じ with a small ょ. じよ, with a full-size よ, is two separate sounds."
+    }
+  ]
+}

@@ -1,0 +1,283 @@
+{
+  "formatVersion": 1,
+  "contentVersion": 13,
+  "id": "practice-katakana-voiced-d-b-sound",
+  "topicId": "katakana-foundations",
+  "title": "Voiced katakana: D and B rows — read the sign",
+  "description": "See a katakana sign and type its sound in Latin letters. The other way round from “write in kana”.",
+  "reviewItems": [
+    {
+      "id": "review-kv-sound-30c0",
+      "targetKind": "exercise",
+      "targetId": "exercise-kv-sound-30c0",
+      "skill": "Read katakana ダ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-kv-sound-30c2",
+      "targetKind": "exercise",
+      "targetId": "exercise-kv-sound-30c2",
+      "skill": "Read katakana ヂ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-kv-sound-30c5",
+      "targetKind": "exercise",
+      "targetId": "exercise-kv-sound-30c5",
+      "skill": "Read katakana ヅ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-kv-sound-30c7",
+      "targetKind": "exercise",
+      "targetId": "exercise-kv-sound-30c7",
+      "skill": "Read katakana デ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-kv-sound-30c9",
+      "targetKind": "exercise",
+      "targetId": "exercise-kv-sound-30c9",
+      "skill": "Read katakana ド and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-kv-sound-30d0",
+      "targetKind": "exercise",
+      "targetId": "exercise-kv-sound-30d0",
+      "skill": "Read katakana バ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-kv-sound-30d3",
+      "targetKind": "exercise",
+      "targetId": "exercise-kv-sound-30d3",
+      "skill": "Read katakana ビ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-kv-sound-30d6",
+      "targetKind": "exercise",
+      "targetId": "exercise-kv-sound-30d6",
+      "skill": "Read katakana ブ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-kv-sound-30d9",
+      "targetKind": "exercise",
+      "targetId": "exercise-kv-sound-30d9",
+      "skill": "Read katakana ベ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-kv-sound-30dc",
+      "targetKind": "exercise",
+      "targetId": "exercise-kv-sound-30dc",
+      "skill": "Read katakana ボ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewerType": "agent",
+    "reviewDate": "2026-11-30",
+    "reviewNote": "kana-read-the-sign.md",
+    "provenance": "Derived on 2026-11-30 from the reviewed “write in kana” set of the same signs: each sign and its Latin spelling is that set’s accepted answer. Prompts and explanations are original.",
+    "rights": "publishable",
+    "rightsBasis": "Original agent-authored English copy; kana correspondences and romanization systems are linguistic facts. No third-party text, recordings, or audio used."
+  },
+  "exercises": [
+    {
+      "type": "reading",
+      "id": "exercise-kv-sound-30c0",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "ダ",
+        "reading": "ダ",
+        "gloss": "Katakana voiced sign conventionally cued as da."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "da"
+        }
+      ],
+      "explanation": "ダ is “da”: タ with the voiced mark ゛."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-kv-sound-30c2",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "ヂ",
+        "reading": "ヂ",
+        "gloss": "Katakana ヂ is the voiced spelling of チ (the chi base sign); sound alone does not fix its spelling."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "ji"
+        },
+        {
+          "type": "romaji",
+          "text": "di"
+        },
+        {
+          "type": "romaji",
+          "text": "zi"
+        }
+      ],
+      "explanation": "ヂ is “ji”: チ with the voiced mark ゛. ジ sounds the same but is built on シ. To type ヂ on a keyboard, write di."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-kv-sound-30c5",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "ヅ",
+        "reading": "ヅ",
+        "gloss": "Katakana ヅ is the voiced spelling of ツ (the tsu base sign); sound alone does not fix its spelling."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "zu"
+        },
+        {
+          "type": "romaji",
+          "text": "du"
+        }
+      ],
+      "explanation": "ヅ is “zu”: ツ with the voiced mark ゛. ズ sounds the same but is built on ス. To type ヅ on a keyboard, write du."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-kv-sound-30c7",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "デ",
+        "reading": "デ",
+        "gloss": "Katakana voiced sign conventionally cued as de."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "de"
+        }
+      ],
+      "explanation": "デ is “de”: テ with the voiced mark ゛."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-kv-sound-30c9",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "ド",
+        "reading": "ド",
+        "gloss": "Katakana voiced sign conventionally cued as do."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "do"
+        }
+      ],
+      "explanation": "ド is “do”: ト with the voiced mark ゛."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-kv-sound-30d0",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "バ",
+        "reading": "バ",
+        "gloss": "Katakana voiced sign conventionally cued as ba."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "ba"
+        }
+      ],
+      "explanation": "バ is “ba”: ハ with the voiced mark ゛."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-kv-sound-30d3",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "ビ",
+        "reading": "ビ",
+        "gloss": "Katakana voiced sign conventionally cued as bi."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "bi"
+        }
+      ],
+      "explanation": "ビ is “bi”: ヒ with the voiced mark ゛."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-kv-sound-30d6",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "ブ",
+        "reading": "ブ",
+        "gloss": "Katakana voiced sign conventionally cued as bu."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "bu"
+        }
+      ],
+      "explanation": "ブ is “bu”: フ with the voiced mark ゛."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-kv-sound-30d9",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "ベ",
+        "reading": "ベ",
+        "gloss": "Katakana voiced sign conventionally cued as be."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "be"
+        }
+      ],
+      "explanation": "ベ is “be”: ヘ with the voiced mark ゛."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-kv-sound-30dc",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "ボ",
+        "reading": "ボ",
+        "gloss": "Katakana voiced sign conventionally cued as bo."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "bo"
+        }
+      ],
+      "explanation": "ボ is “bo”: ホ with the voiced mark ゛."
+    }
+  ]
+}

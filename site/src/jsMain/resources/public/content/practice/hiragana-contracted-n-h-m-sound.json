@@ -1,0 +1,246 @@
+{
+  "formatVersion": 1,
+  "contentVersion": 13,
+  "id": "practice-hiragana-contracted-n-h-m-sound",
+  "topicId": "kana-foundations",
+  "title": "Contracted hiragana: N, H and M rows — read the sign",
+  "description": "See a hiragana sign and type its sound in Latin letters. The other way round from “write in kana”.",
+  "reviewItems": [
+    {
+      "id": "review-hc-sound-306b-3083",
+      "targetKind": "exercise",
+      "targetId": "exercise-hc-sound-306b-3083",
+      "skill": "Read hiragana にゃ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-hc-sound-306b-3085",
+      "targetKind": "exercise",
+      "targetId": "exercise-hc-sound-306b-3085",
+      "skill": "Read hiragana にゅ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-hc-sound-306b-3087",
+      "targetKind": "exercise",
+      "targetId": "exercise-hc-sound-306b-3087",
+      "skill": "Read hiragana にょ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-hc-sound-3072-3083",
+      "targetKind": "exercise",
+      "targetId": "exercise-hc-sound-3072-3083",
+      "skill": "Read hiragana ひゃ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-hc-sound-3072-3085",
+      "targetKind": "exercise",
+      "targetId": "exercise-hc-sound-3072-3085",
+      "skill": "Read hiragana ひゅ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-hc-sound-3072-3087",
+      "targetKind": "exercise",
+      "targetId": "exercise-hc-sound-3072-3087",
+      "skill": "Read hiragana ひょ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-hc-sound-307f-3083",
+      "targetKind": "exercise",
+      "targetId": "exercise-hc-sound-307f-3083",
+      "skill": "Read hiragana みゃ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-hc-sound-307f-3085",
+      "targetKind": "exercise",
+      "targetId": "exercise-hc-sound-307f-3085",
+      "skill": "Read hiragana みゅ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-hc-sound-307f-3087",
+      "targetKind": "exercise",
+      "targetId": "exercise-hc-sound-307f-3087",
+      "skill": "Read hiragana みょ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewerType": "agent",
+    "reviewDate": "2026-11-30",
+    "reviewNote": "kana-read-the-sign.md",
+    "provenance": "Derived on 2026-11-30 from the reviewed “write in kana” set of the same signs: each sign and its Latin spelling is that set’s accepted answer. Prompts and explanations are original.",
+    "rights": "publishable",
+    "rightsBasis": "Original agent-authored English copy; kana correspondences and romanization systems are linguistic facts. No third-party text, recordings, or audio used."
+  },
+  "exercises": [
+    {
+      "type": "reading",
+      "id": "exercise-hc-sound-306b-3083",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "にゃ",
+        "reading": "にゃ",
+        "translation": "Contracted hiragana nya, written with the ni base sign and small ya."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "nya"
+        }
+      ],
+      "explanation": "にゃ is “nya”: に with a small ゃ. にや, with a full-size や, is two separate sounds."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-hc-sound-306b-3085",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "にゅ",
+        "reading": "にゅ",
+        "translation": "Contracted hiragana nyu, written with the ni base sign and small yu."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "nyu"
+        }
+      ],
+      "explanation": "にゅ is “nyu”: に with a small ゅ. にゆ, with a full-size ゆ, is two separate sounds."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-hc-sound-306b-3087",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "にょ",
+        "reading": "にょ",
+        "translation": "Contracted hiragana nyo, written with the ni base sign and small yo."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "nyo"
+        }
+      ],
+      "explanation": "にょ is “nyo”: に with a small ょ. によ, with a full-size よ, is two separate sounds."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-hc-sound-3072-3083",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "ひゃ",
+        "reading": "ひゃ",
+        "translation": "Contracted hiragana hya, written with the hi base sign and small ya."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "hya"
+        }
+      ],
+      "explanation": "ひゃ is “hya”: ひ with a small ゃ. ひや, with a full-size や, is two separate sounds."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-hc-sound-3072-3085",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "ひゅ",
+        "reading": "ひゅ",
+        "translation": "Contracted hiragana hyu, written with the hi base sign and small yu."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "hyu"
+        }
+      ],
+      "explanation": "ひゅ is “hyu”: ひ with a small ゅ. ひゆ, with a full-size ゆ, is two separate sounds."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-hc-sound-3072-3087",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "ひょ",
+        "reading": "ひょ",
+        "translation": "Contracted hiragana hyo, written with the hi base sign and small yo."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "hyo"
+        }
+      ],
+      "explanation": "ひょ is “hyo”: ひ with a small ょ. ひよ, with a full-size よ, is two separate sounds."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-hc-sound-307f-3083",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "みゃ",
+        "reading": "みゃ",
+        "translation": "Contracted hiragana mya, written with the mi base sign and small ya."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "mya"
+        }
+      ],
+      "explanation": "みゃ is “mya”: み with a small ゃ. みや, with a full-size や, is two separate sounds."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-hc-sound-307f-3085",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "みゅ",
+        "reading": "みゅ",
+        "translation": "Contracted hiragana myu, written with the mi base sign and small yu."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "myu"
+        }
+      ],
+      "explanation": "みゅ is “myu”: み with a small ゅ. みゆ, with a full-size ゆ, is two separate sounds."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-hc-sound-307f-3087",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "みょ",
+        "reading": "みょ",
+        "translation": "Contracted hiragana myo, written with the mi base sign and small yo."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "myo"
+        }
+      ],
+      "explanation": "みょ is “myo”: み with a small ょ. みよ, with a full-size よ, is two separate sounds."
+    }
+  ]
+}

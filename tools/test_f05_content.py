@@ -50,7 +50,7 @@ class FoundationalContentTests(unittest.TestCase):
         self.assertEqual((1, 13), (catalog['formatVersion'], catalog['contentVersion']))
         self.assertIn('kana-foundations', {topic['id'] for topic in catalog['topics']})
         entries = [entry for entry in catalog['entries']
-                   if entry['id'].startswith('practice-hiragana-basic-')]
+                   if entry['id'].startswith('practice-hiragana-basic-') and not entry['id'].endswith('-sound')]
         self.assertEqual(10, len(entries))
         self.assertEqual(len(entries), len({entry['id'] for entry in entries}))
         self.assertEqual(len(entries), len({entry['path'] for entry in entries}))
@@ -160,7 +160,7 @@ class FoundationalContentTests(unittest.TestCase):
         catalog = read(CONTENT / 'catalog.json')
         self.assertEqual((1, 13), (catalog['formatVersion'], catalog['contentVersion']))
         self.assertIn('kana-foundations', {t['id'] for t in catalog['topics']})
-        entries = [e for e in catalog['entries'] if e['id'].startswith('practice-hiragana-voiced-')]
+        entries = [e for e in catalog['entries'] if e['id'].startswith('practice-hiragana-voiced-') and not e['id'].endswith('-sound')]
         self.assertEqual(6, len(entries))
         self.assertEqual(6, len({e['id'] for e in entries}))
         self.assertEqual(6, len({e['path'] for e in entries}))
@@ -266,7 +266,7 @@ class FoundationalContentTests(unittest.TestCase):
         catalog = read(CONTENT / 'catalog.json')
         self.assertEqual((1, 13), (catalog['formatVersion'], catalog['contentVersion']))
         self.assertIn('katakana-foundations', {t['id'] for t in catalog['topics']})
-        entries = [e for e in catalog['entries'] if e['id'].startswith('practice-katakana-voiced-')]
+        entries = [e for e in catalog['entries'] if e['id'].startswith('practice-katakana-voiced-') and not e['id'].endswith('-sound')]
         self.assertEqual(6, len(entries))
         self.assertEqual(6, len({e['id'] for e in entries}))
         self.assertEqual(6, len({e['path'] for e in entries}))
@@ -394,7 +394,7 @@ class FoundationalContentTests(unittest.TestCase):
         catalog = read(CONTENT / 'catalog.json')
         self.assertEqual((1, 13), (catalog['formatVersion'], catalog['contentVersion']))
         entries = {e['id']: e for e in catalog['entries']
-                   if e['id'].startswith('practice-hiragana-contracted-')}
+                   if e['id'].startswith('practice-hiragana-contracted-') and not e['id'].endswith('-sound')}
         self.assertEqual(10, len(entries))
         self.assertEqual(10, len({e['path'] for e in entries.values()}))
         note = (NOTES / 'f05-foundations.md').read_text(encoding='utf-8')
@@ -507,7 +507,7 @@ class FoundationalContentTests(unittest.TestCase):
         catalog = read(CONTENT / 'catalog.json')
         self.assertEqual((1, 13), (catalog['formatVersion'], catalog['contentVersion']))
         self.assertIn('katakana-foundations', {t['id'] for t in catalog['topics']})
-        entries = [e for e in catalog['entries'] if e['id'].startswith('practice-katakana-basic-')]
+        entries = [e for e in catalog['entries'] if e['id'].startswith('practice-katakana-basic-') and not e['id'].endswith('-sound')]
         self.assertEqual(10, len(entries))
         self.assertEqual(10, len({e['id'] for e in entries}))
         self.assertEqual(10, len({e['path'] for e in entries}))
@@ -600,7 +600,7 @@ class FoundationalContentTests(unittest.TestCase):
     def test_katakana_contracted_coverage(self):
         catalog = read(CONTENT / 'catalog.json')
         entries = {e['id']: e for e in catalog['entries']
-                   if e['id'].startswith('practice-katakana-contracted-')}
+                   if e['id'].startswith('practice-katakana-contracted-') and not e['id'].endswith('-sound')}
         self.assertEqual(10, len(entries))
         self.assertEqual(10, len({e['path'] for e in entries.values()}))
         # Independently specified inventory and contrasts, not derived from authored answers.

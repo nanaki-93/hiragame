@@ -117,7 +117,12 @@ class ContentFixtureTest {
             assertEquals(ReviewerType.AGENT, micro.review.reviewerType)
             assertEquals(RightsStatus.PUBLISHABLE, micro.review.rights)
             val beginnerCourse = microEntry.topicId == "beginner-grammar" || microEntry.topicId == "kanji-starter"
-            assertEquals(if (beginnerCourse) "beginner-course.md" else "f05-foundations.md", micro.review.reviewNote)
+            val note = when {
+                beginnerCourse -> "beginner-course.md"
+                microEntry.id.endsWith("-sound") -> "kana-read-the-sign.md" // sign shown, sound typed in letters
+                else -> "f05-foundations.md"
+            }
+            assertEquals(note, micro.review.reviewNote)
             assertEquals(micro.exercises.map { it.id }.toSet(), micro.reviewItems.map { it.targetId }.toSet())
             assertEquals(micro, ContentCodec.decodePracticeSet(Json.encodeToString(micro)))
         }

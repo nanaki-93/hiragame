@@ -1,0 +1,283 @@
+{
+  "formatVersion": 1,
+  "contentVersion": 13,
+  "id": "practice-hiragana-voiced-d-b-sound",
+  "topicId": "kana-foundations",
+  "title": "Voiced hiragana: D and B rows — read the sign",
+  "description": "See a hiragana sign and type its sound in Latin letters. The other way round from “write in kana”.",
+  "reviewItems": [
+    {
+      "id": "review-hv-sound-3060",
+      "targetKind": "exercise",
+      "targetId": "exercise-hv-sound-3060",
+      "skill": "Read hiragana だ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-hv-sound-3062",
+      "targetKind": "exercise",
+      "targetId": "exercise-hv-sound-3062",
+      "skill": "Read hiragana ぢ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-hv-sound-3065",
+      "targetKind": "exercise",
+      "targetId": "exercise-hv-sound-3065",
+      "skill": "Read hiragana づ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-hv-sound-3067",
+      "targetKind": "exercise",
+      "targetId": "exercise-hv-sound-3067",
+      "skill": "Read hiragana で and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-hv-sound-3069",
+      "targetKind": "exercise",
+      "targetId": "exercise-hv-sound-3069",
+      "skill": "Read hiragana ど and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-hv-sound-3070",
+      "targetKind": "exercise",
+      "targetId": "exercise-hv-sound-3070",
+      "skill": "Read hiragana ば and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-hv-sound-3073",
+      "targetKind": "exercise",
+      "targetId": "exercise-hv-sound-3073",
+      "skill": "Read hiragana び and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-hv-sound-3076",
+      "targetKind": "exercise",
+      "targetId": "exercise-hv-sound-3076",
+      "skill": "Read hiragana ぶ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-hv-sound-3079",
+      "targetKind": "exercise",
+      "targetId": "exercise-hv-sound-3079",
+      "skill": "Read hiragana べ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-hv-sound-307c",
+      "targetKind": "exercise",
+      "targetId": "exercise-hv-sound-307c",
+      "skill": "Read hiragana ぼ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewerType": "agent",
+    "reviewDate": "2026-11-30",
+    "reviewNote": "kana-read-the-sign.md",
+    "provenance": "Derived on 2026-11-30 from the reviewed “write in kana” set of the same signs: each sign and its Latin spelling is that set’s accepted answer. Prompts and explanations are original.",
+    "rights": "publishable",
+    "rightsBasis": "Original agent-authored English copy; kana correspondences and romanization systems are linguistic facts. No third-party text, recordings, or audio used."
+  },
+  "exercises": [
+    {
+      "type": "reading",
+      "id": "exercise-hv-sound-3060",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "だ",
+        "reading": "だ",
+        "gloss": "Hiragana sign for the da reading."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "da"
+        }
+      ],
+      "explanation": "だ is “da”: た with the voiced mark ゛."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-hv-sound-3062",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "ぢ",
+        "reading": "ぢ",
+        "gloss": "Hiragana ぢ: the voiced spelling of ち, conventionally cued as di; spelling is not inferred from sound alone."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "ji"
+        },
+        {
+          "type": "romaji",
+          "text": "di"
+        },
+        {
+          "type": "romaji",
+          "text": "zi"
+        }
+      ],
+      "explanation": "ぢ is “ji”: ち with the voiced mark ゛. じ sounds the same but is built on し. To type ぢ on a keyboard, write di."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-hv-sound-3065",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "づ",
+        "reading": "づ",
+        "gloss": "Hiragana づ: the voiced spelling of つ, conventionally cued as du; spelling is not inferred from sound alone."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "zu"
+        },
+        {
+          "type": "romaji",
+          "text": "du"
+        }
+      ],
+      "explanation": "づ is “zu”: つ with the voiced mark ゛. ず sounds the same but is built on す. To type づ on a keyboard, write du."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-hv-sound-3067",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "で",
+        "reading": "で",
+        "gloss": "Hiragana sign for the de reading."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "de"
+        }
+      ],
+      "explanation": "で is “de”: て with the voiced mark ゛."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-hv-sound-3069",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "ど",
+        "reading": "ど",
+        "gloss": "Hiragana sign for the do reading."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "do"
+        }
+      ],
+      "explanation": "ど is “do”: と with the voiced mark ゛."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-hv-sound-3070",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "ば",
+        "reading": "ば",
+        "gloss": "Hiragana sign for the ba reading."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "ba"
+        }
+      ],
+      "explanation": "ば is “ba”: は with the voiced mark ゛."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-hv-sound-3073",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "び",
+        "reading": "び",
+        "gloss": "Hiragana sign for the bi reading."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "bi"
+        }
+      ],
+      "explanation": "び is “bi”: ひ with the voiced mark ゛."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-hv-sound-3076",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "ぶ",
+        "reading": "ぶ",
+        "gloss": "Hiragana sign for the bu reading."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "bu"
+        }
+      ],
+      "explanation": "ぶ is “bu”: ふ with the voiced mark ゛."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-hv-sound-3079",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "べ",
+        "reading": "べ",
+        "gloss": "Hiragana sign for the be reading."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "be"
+        }
+      ],
+      "explanation": "べ is “be”: へ with the voiced mark ゛."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-hv-sound-307c",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "ぼ",
+        "reading": "ぼ",
+        "gloss": "Hiragana sign for the bo reading."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "bo"
+        }
+      ],
+      "explanation": "ぼ is “bo”: ほ with the voiced mark ゛."
+    }
+  ]
+}

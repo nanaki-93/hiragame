@@ -1,0 +1,171 @@
+{
+  "formatVersion": 1,
+  "contentVersion": 13,
+  "id": "practice-hiragana-contracted-b-p-sound",
+  "topicId": "kana-foundations",
+  "title": "Contracted hiragana: B and P rows — read the sign",
+  "description": "See a hiragana sign and type its sound in Latin letters. The other way round from “write in kana”.",
+  "reviewItems": [
+    {
+      "id": "review-hc-sound-3073-3083",
+      "targetKind": "exercise",
+      "targetId": "exercise-hc-sound-3073-3083",
+      "skill": "Read hiragana びゃ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-hc-sound-3073-3085",
+      "targetKind": "exercise",
+      "targetId": "exercise-hc-sound-3073-3085",
+      "skill": "Read hiragana びゅ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-hc-sound-3073-3087",
+      "targetKind": "exercise",
+      "targetId": "exercise-hc-sound-3073-3087",
+      "skill": "Read hiragana びょ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-hc-sound-3074-3083",
+      "targetKind": "exercise",
+      "targetId": "exercise-hc-sound-3074-3083",
+      "skill": "Read hiragana ぴゃ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-hc-sound-3074-3085",
+      "targetKind": "exercise",
+      "targetId": "exercise-hc-sound-3074-3085",
+      "skill": "Read hiragana ぴゅ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-hc-sound-3074-3087",
+      "targetKind": "exercise",
+      "targetId": "exercise-hc-sound-3074-3087",
+      "skill": "Read hiragana ぴょ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewerType": "agent",
+    "reviewDate": "2026-11-30",
+    "reviewNote": "kana-read-the-sign.md",
+    "provenance": "Derived on 2026-11-30 from the reviewed “write in kana” set of the same signs: each sign and its Latin spelling is that set’s accepted answer. Prompts and explanations are original.",
+    "rights": "publishable",
+    "rightsBasis": "Original agent-authored English copy; kana correspondences and romanization systems are linguistic facts. No third-party text, recordings, or audio used."
+  },
+  "exercises": [
+    {
+      "type": "reading",
+      "id": "exercise-hc-sound-3073-3083",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "びゃ",
+        "reading": "びゃ",
+        "translation": "Contracted hiragana bya, written with the bi base sign and small ya."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "bya"
+        }
+      ],
+      "explanation": "びゃ is “bya”: び with a small ゃ. びや, with a full-size や, is two separate sounds."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-hc-sound-3073-3085",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "びゅ",
+        "reading": "びゅ",
+        "translation": "Contracted hiragana byu, written with the bi base sign and small yu."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "byu"
+        }
+      ],
+      "explanation": "びゅ is “byu”: び with a small ゅ. びゆ, with a full-size ゆ, is two separate sounds."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-hc-sound-3073-3087",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "びょ",
+        "reading": "びょ",
+        "translation": "Contracted hiragana byo, written with the bi base sign and small yo."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "byo"
+        }
+      ],
+      "explanation": "びょ is “byo”: び with a small ょ. びよ, with a full-size よ, is two separate sounds."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-hc-sound-3074-3083",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "ぴゃ",
+        "reading": "ぴゃ",
+        "translation": "Contracted hiragana pya, written with the pi base sign and small ya."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "pya"
+        }
+      ],
+      "explanation": "ぴゃ is “pya”: ぴ with a small ゃ. ぴや, with a full-size や, is two separate sounds."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-hc-sound-3074-3085",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "ぴゅ",
+        "reading": "ぴゅ",
+        "translation": "Contracted hiragana pyu, written with the pi base sign and small yu."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "pyu"
+        }
+      ],
+      "explanation": "ぴゅ is “pyu”: ぴ with a small ゅ. ぴゆ, with a full-size ゆ, is two separate sounds."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-hc-sound-3074-3087",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "ぴょ",
+        "reading": "ぴょ",
+        "translation": "Contracted hiragana pyo, written with the pi base sign and small yo."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "pyo"
+        }
+      ],
+      "explanation": "ぴょ is “pyo”: ぴ with a small ょ. ぴよ, with a full-size よ, is two separate sounds."
+    }
+  ]
+}

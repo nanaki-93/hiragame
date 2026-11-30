@@ -1,0 +1,225 @@
+{
+  "formatVersion": 1,
+  "contentVersion": 13,
+  "id": "practice-katakana-basic-r-w-n-sound",
+  "topicId": "katakana-foundations",
+  "title": "Basic katakana: R and W rows and ン — read the sign",
+  "description": "See a katakana sign and type its sound in Latin letters. The other way round from “write in kana”.",
+  "reviewItems": [
+    {
+      "id": "review-kb-sound-30e9",
+      "targetKind": "exercise",
+      "targetId": "exercise-kb-sound-30e9",
+      "skill": "Read katakana ラ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-kb-sound-30ea",
+      "targetKind": "exercise",
+      "targetId": "exercise-kb-sound-30ea",
+      "skill": "Read katakana リ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-kb-sound-30eb",
+      "targetKind": "exercise",
+      "targetId": "exercise-kb-sound-30eb",
+      "skill": "Read katakana ル and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-kb-sound-30ec",
+      "targetKind": "exercise",
+      "targetId": "exercise-kb-sound-30ec",
+      "skill": "Read katakana レ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-kb-sound-30ed",
+      "targetKind": "exercise",
+      "targetId": "exercise-kb-sound-30ed",
+      "skill": "Read katakana ロ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-kb-sound-30ef",
+      "targetKind": "exercise",
+      "targetId": "exercise-kb-sound-30ef",
+      "skill": "Read katakana ワ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-kb-sound-30f2",
+      "targetKind": "exercise",
+      "targetId": "exercise-kb-sound-30f2",
+      "skill": "Read katakana ヲ and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    },
+    {
+      "id": "review-kb-sound-30f3",
+      "targetKind": "exercise",
+      "targetId": "exercise-kb-sound-30f3",
+      "skill": "Read katakana ン and give its sound in Latin letters",
+      "direction": "sign-to-romaji"
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewerType": "agent",
+    "reviewDate": "2026-11-30",
+    "reviewNote": "kana-read-the-sign.md",
+    "provenance": "Derived on 2026-11-30 from the reviewed “write in kana” set of the same signs: each sign and its Latin spelling is that set’s accepted answer. Prompts and explanations are original.",
+    "rights": "publishable",
+    "rightsBasis": "Original agent-authored English copy; kana correspondences and romanization systems are linguistic facts. No third-party text, recordings, or audio used."
+  },
+  "exercises": [
+    {
+      "type": "reading",
+      "id": "exercise-kb-sound-30e9",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "ラ",
+        "reading": "ラ",
+        "gloss": "Katakana sign for the basic ra reading."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "ra"
+        }
+      ],
+      "explanation": "ラ is “ra”."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-kb-sound-30ea",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "リ",
+        "reading": "リ",
+        "gloss": "Katakana sign for the basic ri reading."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "ri"
+        }
+      ],
+      "explanation": "リ is “ri”."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-kb-sound-30eb",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "ル",
+        "reading": "ル",
+        "gloss": "Katakana sign for the basic ru reading."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "ru"
+        }
+      ],
+      "explanation": "ル is “ru”."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-kb-sound-30ec",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "レ",
+        "reading": "レ",
+        "gloss": "Katakana sign for the basic re reading."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "re"
+        }
+      ],
+      "explanation": "レ is “re”."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-kb-sound-30ed",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "ロ",
+        "reading": "ロ",
+        "gloss": "Katakana sign for the basic ro reading."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "ro"
+        }
+      ],
+      "explanation": "ロ is “ro”."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-kb-sound-30ef",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "ワ",
+        "reading": "ワ",
+        "gloss": "Katakana sign for the basic wa reading."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "wa"
+        }
+      ],
+      "explanation": "ワ is “wa”."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-kb-sound-30f2",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "ヲ",
+        "reading": "ヲ",
+        "gloss": "Katakana sign conventionally written wo (often pronounced o); this is a spelling cue."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "wo"
+        },
+        {
+          "type": "romaji",
+          "text": "o"
+        }
+      ],
+      "explanation": "ヲ is “wo”. ヲ is romanized wo, but often said o."
+    },
+    {
+      "type": "reading",
+      "id": "exercise-kb-sound-30f3",
+      "prompt": "What sound is this sign? Type it in letters.",
+      "stimulus": {
+        "surface": "ン",
+        "reading": "ン",
+        "gloss": "Katakana sign for the basic n reading."
+      },
+      "answerRepresentation": "romaji",
+      "acceptedAnswers": [
+        {
+          "type": "romaji",
+          "text": "n"
+        }
+      ],
+      "explanation": "ン is “n”."
+    }
+  ]
+}
