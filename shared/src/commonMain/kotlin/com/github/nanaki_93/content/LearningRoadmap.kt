@@ -79,6 +79,9 @@ private const val SUPPLEMENTAL_MEETING_LESSON_ID = "lesson-confirm-meeting-time"
 
 private val SCRIPT_TOPIC_IDS = setOf("kana-foundations", "katakana-foundations")
 
+/** Hiragana and katakana sets: the sign and its sound are the whole lesson. */
+fun isScriptTopic(topicId: String): Boolean = topicId in SCRIPT_TOPIC_IDS
+
 /** The four roadmap stages' documents, each in catalog (navigation) order. */
 internal data class CurriculumPartition(
     val scriptSets: List<PracticeSet>,

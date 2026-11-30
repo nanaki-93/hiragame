@@ -257,23 +257,68 @@ main .lesson-card-status { font-size: 11px; color: var(--color-text-secondary); 
 .beginner-link { margin-top: 28px; padding: 20px; border: 1px dashed var(--color-border-strong); border-radius: 8px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; font-size: 12px; color: var(--color-text-secondary); }
 /* Quiet, focused practice with a clear prompt and generous Japanese glyphs. */
 .learning-page.practice-page, .learning-page.lesson-page, .learning-page.review-page { max-width: 800px; padding: 36px; }
-.practice-page > h1 { font-family: var(--font-serif); font-weight: 400; font-size: 34px; margin-top: 12px; }
-.session-progress { margin-top: 24px; }
-.session-progress .section-heading { font-size: 12px; color: var(--color-text-secondary); margin-bottom: 8px; }
-.session-details { border: none; margin: 0 0 26px; background: none; }
-.session-details > summary { font-size: 11px; font-weight: 450; color: var(--color-text-secondary); min-height: 36px; padding: 0; justify-content: flex-start; }
-.session-details p { font-size: 12px; }
-.practice-page .exercise-prompt { font-size: 17px; color: var(--color-text-primary); margin: 18px 0; }
-.practice-page fieldset.answer-options { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; border: none; background: none; padding: 0; }
-.answer-options legend { font-size: 12px; padding: 0; margin-bottom: 8px; color: var(--color-text-secondary); }
-.answer-options .practice-choice { position: relative; justify-content: center; min-height: 114px; font: 400 40px/1.5 var(--font-serif); padding: 16px !important; }
-.answer-options .practice-choice input { position: absolute; top: 12px; left: 12px; width: 14px; height: 14px; }
-.answer-options .practice-japanese { font-size: 40px !important; }
-.practice-page > button, .lesson-page button, .review-page button { font-size: 13px; }
-.practice-page .muted { margin: 16px 0; font-size: 11px; }
-main .feedback-result { margin: 20px 0; padding: 16px; font-size: 17px; font-weight: 600; }
+.player-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; }
+main h1.player-title { font-family: var(--font-serif); font-weight: 400; font-size: clamp(1.3rem, 3vw, 1.7rem); letter-spacing: -.02em; margin: 8px 0 0; }
+.player-leave { flex-shrink: 0; margin: 0; color: var(--color-text-secondary); text-decoration: underline; text-underline-offset: 3px; }
+.session-progress { margin: 18px 0 26px; }
+main .exercise-count { margin: 0; font-size: 11px; font-weight: 650; letter-spacing: .08em; text-transform: uppercase; color: var(--color-text-secondary); }
+main h2.exercise-prompt { font-size: 1.3rem; font-weight: 600; line-height: 1.45; margin: 6px 0 20px; }
+main h2.exercise-prompt:focus { outline: none; }
+main .exercise-stimulus { margin: 0 0 14px; }
+.exercise-stimulus .practice-japanese { font-size: 2.4rem !important; line-height: 1.5 !important; }
+/* A choice is answered by pressing it: no separate submit. Afterwards the same grid shows what was right. */
+.choice-grid { display: grid; gap: 12px; margin: 8px 0 4px; }
+.choice-grid--signs { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.choice-grid--lines { grid-template-columns: 1fr; }
+.choice-btn { position: relative; margin: 0; min-height: 60px; padding: 14px 16px 14px 46px; justify-content: flex-start; text-align: start; background: var(--surface-elevated); border: 1.5px solid var(--color-border); border-radius: 10px; color: var(--color-text-primary); font-size: 17px; transition: border-color .15s, background .15s; }
+.choice-grid--signs .choice-btn { min-height: 116px; padding: 16px; justify-content: center; text-align: center; }
+.choice-btn .practice-japanese { font-size: 1.35rem !important; line-height: 1.6 !important; }
+.choice-grid--signs .practice-japanese { font-size: 2.6rem !important; line-height: 1.3 !important; }
+.choice-btn:not(:disabled):hover, .choice-btn:not(:disabled):focus-visible { border-color: var(--color-accent); background: var(--color-accent-muted); filter: none; }
+.choice-key { position: absolute; top: 10px; left: 12px; display: grid; place-items: center; width: 22px; height: 22px; border-radius: 5px; background: var(--color-bg-tertiary); color: var(--color-text-secondary); font: 600 11px/1 var(--font-mono); }
+.choice-btn:disabled { opacity: 1; cursor: default; }
+.choice-btn--right { border-color: var(--color-success); background: var(--surface-green); }
+.choice-btn--right .choice-key { background: var(--color-success); color: var(--color-text-inverse); }
+.choice-btn--wrong { border-color: var(--color-danger); background: var(--surface-rose); }
+.choice-btn--wrong .choice-key { background: var(--color-danger); color: var(--color-text-inverse); }
+.choice-btn--other { opacity: .5 !important; }
+.player-actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 22px 0 6px; }
+.player-btn { margin: 0; min-height: 46px; padding: 10px 22px; border-radius: 8px; font-size: 14px; font-weight: 600; }
+.player-btn--primary { background: var(--color-accent); color: var(--color-text-inverse); border: 1.5px solid var(--color-accent); }
+.player-btn--primary:hover { background: var(--color-accent-hover); }
+.player-btn--quiet { background: transparent; color: var(--color-text-primary); border: 1.5px solid var(--color-border-strong); }
+main .player-hint { margin: 4px 0 0; }
+.lesson-page button, .review-page button { font-size: 13px; }
+.practice-page details.learn-first { margin-top: 28px; }
+.practice-page .muted { font-size: 12px; }
+main .feedback-result { margin: 20px 0 14px; padding: 14px 16px; font-size: 17px; font-weight: 650; }
 main .feedback-result--correct[role="status"] { background: var(--surface-green); border-color: var(--color-success); color: var(--color-success); }
 main .feedback-result--retry[role="status"] { background: var(--surface-rose); border-color: var(--color-accent); }
+.answer-line { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 16px; margin: 6px 0; }
+.answer-line .practice-japanese { font-size: 2rem !important; line-height: 1.6 !important; }
+/* The header is sticky: a question scrolled to the top must clear it. */
+.exercise-count, #exercise-heading { scroll-margin-top: 96px; }
+main .answer-detail { font-size: 1.25rem; font-weight: 600; color: var(--color-text-primary); }
+main .your-answer { color: var(--color-text-primary); }
+main .near-miss { padding: 10px 14px; border-left: 3px solid var(--color-accent); background: var(--surface-subtle); border-radius: 6px; color: var(--color-text-primary); }
+/* Before the questions: the signs or words this set teaches, each one a button that says itself. */
+.study-cards { display: grid; gap: 10px; margin: 18px 0; }
+.study-cards--signs { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.study-cards--words { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.study-card { margin: 0; display: flex !important; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 108px; padding: 14px 6px; background: var(--surface-subtle); border: 1px solid var(--color-border); border-radius: 10px; color: var(--color-text-primary); }
+.study-card:hover, .study-card:focus-visible { border-color: var(--color-accent); background: var(--color-accent-muted); filter: none; }
+.study-card-sign { font: 400 2.3rem/1.25 var(--font-serif); }
+.study-cards--words .study-card-sign { font-size: 1.7rem; }
+.study-card-reading { font-size: 14px; color: var(--color-text-secondary); }
+.study-card-romaji { font: 600 14px/1.4 var(--font-mono); color: var(--color-accent); }
+.study-card-meaning { font-size: 12px; color: var(--color-text-secondary); text-align: center; }
+details.learn-first .study-cards { margin-bottom: 18px; }
+main .score-line { font-size: 16px; color: var(--color-text-primary); }
+.score-value { font: 400 2.2rem/1.2 var(--font-serif); margin-right: 4px; }
+.missed-list { list-style: none; margin: 8px 0 16px; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; }
+.missed-list li { padding: 8px 14px; background: var(--surface-subtle); border: 1px solid var(--color-border); border-radius: 8px; }
+.missed-list .answer-line { margin: 0; }
+.missed-list .answer-line .practice-japanese { font-size: 1.5rem !important; }
 .lesson-page-heading { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
 .lesson-page-heading a { font-size: 12px; }
 .lesson-page > section { padding: 0; border: none; margin-top: 24px; }
@@ -310,10 +355,14 @@ main .review-footnote { margin-top: 24px; font-size: 11px; color: var(--color-te
   .page-intro { margin: 28px 0 22px; }
   .page-intro h1 { font-size: 34px; }
   .learning-page.practice-page, .learning-page.lesson-page, .learning-page.review-page { padding: 22px; }
-  .practice-page fieldset.answer-options { gap: 7px; }
-  .answer-options .practice-choice { min-height: 96px; font-size: 30px; padding: 20px 7px !important; }
-  .answer-options .practice-choice input { top: 8px; left: 8px; }
-  .answer-options .practice-japanese { font-size: 30px !important; }
+  .choice-grid { gap: 8px; }
+  .choice-grid--signs .choice-btn { min-height: 96px; padding: 20px 6px 10px; }
+  .choice-grid--signs .practice-japanese { font-size: 2rem !important; }
+  .study-cards--signs { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; }
+  .study-cards--words { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .study-card { min-height: 88px; padding: 10px 2px; }
+  .study-card-sign { font-size: 1.7rem; }
+  .player-actions .player-btn { flex: 1; }
   .lesson-stepper { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 16px; }
   .lesson-page-heading { flex-wrap: wrap; }
   main .review-start, main .empty-state { padding: 24px 18px; }

@@ -325,13 +325,13 @@ class LocalPracticeCoordinatorTest {
     @Test fun homeWiresCompositionGuardToBothSingleLineInputsAndSubmitPath() {
         val fs: dynamic = js("require('fs')")
         val path: dynamic = js("require('path')")
-        val file = "site/src/jsMain/kotlin/com/github/nanaki_93/pages/Index.kt"
+        val file = "site/src/jsMain/kotlin/com/github/nanaki_93/pages/PracticePlayer.kt"
         var root: String = js("process.cwd()") as String
         while (!(fs.existsSync(path.resolve(root, file)) as Boolean)) root = path.dirname(root) as String
-        val home = fs.readFileSync(path.resolve(root, file), "utf8") as String
+        val player = fs.readFileSync(path.resolve(root, file), "utf8") as String
         val inputFile = "site/src/jsMain/kotlin/com/github/nanaki_93/components/widgets/JapaneseResponseInput.kt"
         val controls = fs.readFileSync(path.resolve(root, inputFile), "utf8") as String
-        val prompt = home.substringAfter("private fun PracticePrompt(").substringBefore("private fun SessionCounts(")
+        val prompt = player.substringAfter("private fun PracticePrompt(").substringBefore("private fun AnswerLine(")
         assertEquals(2, Regex("JapaneseAnswerInput\\(draft, \\{ draft = it \\}, submissionGuard, ::submitPrompt\\)").findAll(prompt).count())
         for (required in listOf("remember(session.id, exercise.id) { JapaneseSubmissionGuard() }",
             "submissionGuard.canSubmit(nativeComposing)", "submitPrompt()")) {
@@ -349,7 +349,7 @@ class LocalPracticeCoordinatorTest {
         assertTrue("JapaneseResponseArea(draft, { draft = it })" in prompt)
         assertTrue("TextArea(value = draft" in textarea && "onKeyDown" !in textarea)
         assertTrue("Form(" !in prompt && "<form" !in prompt && "Form(" !in controls, "No unguarded form submit route")
-        assertTrue("PracticeCommand.Submit(session.id, session.revision, answer)" in home)
+        assertTrue("PracticeCommand.Submit(session.id, session.revision, answer)" in player)
     }
 
     @Test fun answerVisibilityWithholdsEveryIdentifyingAidUntilResolution() {
@@ -880,6 +880,7 @@ class LocalPracticeCoordinatorTest {
             root = parent
         }
         val home = fs.readFileSync(path.resolve(root, file), "utf8") as String
+        val player = fs.readFileSync(path.resolve(root, "site/src/jsMain/kotlin/com/github/nanaki_93/pages/PracticePlayer.kt"), "utf8") as String
         for (required in listOf("DisposableEffect(coordinator)", "coordinator.load()", "coordinator.dispose()",
             "LocalPracticeState.Loading", "LocalPracticeState.Empty", "LocalPracticeState.Error",
             "LocalPracticeState.Ready", "coordinator::retryLoad", "coordinator.start(set.id)",
@@ -888,37 +889,37 @@ class LocalPracticeCoordinatorTest {
         }
         for (obsolete in listOf("ConfigLoader", "AuthService", "GameService", "SessionManager",
             "userId", "login", "GameMode", "LevelListRequest", "GameStatistics", "delay(", "launchSafe")) {
-            assertTrue(obsolete !in home, "Home still contains $obsolete")
+            assertTrue(obsolete !in home && obsolete !in player, "Home still contains $obsolete")
         }
-        for (required in listOf("PracticePrompt(session, view, studyAids, send)", "promptAnswer(exercise, selectedChoice, draft, assessment, exampleRevealed)",
+        assertTrue("PracticePlayer(session, current.content.practiceSets[session.setId], studyAids, coordinator::dispatch)" in home,
+            "Home hands the active session to the practice player")
+        for (required in listOf("promptAnswer(exercise, null, draft, assessment, exampleRevealed)",
             "PracticeCommand.Submit(session.id, session.revision, answer)", "InputType.Radio",
             "JapaneseResponseArea(draft, { draft = it })", "Legend {", "Label(attrs", "Input(type =",
-            "JapanesePassage(japanese,", "AuthoredFeedbackContent(outcome.feedback, studyAids)", "remember(session.id, exercise.id)")) {
-            assertTrue(required in home, "Home missing native prompt feature $required")
+            "JapanesePassage(japanese,", "AuthoredFeedbackContent(feedback, studyAids)", "remember(session.id, exercise.id)")) {
+            assertTrue(required in player, "Player missing native prompt feature $required")
         }
-        val productionUi = home.substringAfter("is ProductionExercise -> {", "").substringBefore("    val validation = view.validation")
-        assertTrue("if (!exampleRevealed)" in productionUi && "Reveal example and criteria" in productionUi)
-        assertTrue("if (exercise !is ProductionExercise || exampleRevealed)" in home)
-        assertTrue("if (exampleRevealed) assessment?.let" in home)
-        assertTrue(productionUi.indexOf("Reveal example and criteria") < productionUi.indexOf("Your self-assessment"))
+        val productionUi = player.substringAfter("is ProductionExercise -> {", "").substringBefore("    val validation = view.validation")
+        assertTrue("if (!exampleRevealed)" in productionUi && "Show an example" in productionUi)
+        assertTrue("if (exercise is ProductionExercise && exampleRevealed)" in player)
+        assertTrue("if (exampleRevealed) assessment?.let" in player)
+        assertTrue(productionUi.indexOf("Show an example") < productionUi.indexOf("How did yours compare?"))
         assertTrue("JapaneseStudyText(example, studyAids)" in productionUi, "Revealed example must honor study aids")
         for (unsafe in listOf("innerHTML", "unsafeHTML", "SearchableTextInput", "localStorage")) {
-            assertTrue(unsafe !in home, "Home prompt contains unsafe or legacy behavior: $unsafe")
+            assertTrue(unsafe !in home && unsafe !in player, "Practice contains unsafe or legacy behavior: $unsafe")
         }
-        for (required in listOf("SessionCounts(session)", "PracticeFeedback(session, view.index, reviewing = false, studyAids = studyAids)",
-            "PracticeFeedback(session, view.index, reviewing = true, studyAids = studyAids)", "SessionView.Complete ->", "SessionView.Review ->",
-            "PracticeCommand.Skip(session.id, session.revision)", "PracticeCommand.Reveal(session.id, session.revision)",
+        for (required in listOf("SessionView.Complete ->", "is SessionView.Review ->",
+            "PracticeCommand.Reveal(session.id, session.revision)",
             "PracticeCommand.Continue(session.id, session.revision)", "PracticeCommand.Retry(session.id, session.revision)",
-            "PracticeCommand.Previous(session.id, session.revision)", "PracticeCommand.Next(session.id, session.revision)",
             "PracticeCommand.Return(session.id, session.revision)", "PracticeCommand.Restart(session.id, session.revision, session.id)",
-            "PracticeCommand.Leave(session.id, session.revision)", "counts.skipped", "counts.revealed", "counts.selfAssessed",
-            "AuthoredFeedbackContent(outcome.feedback, studyAids)", "Session details", "Responses are not retained", "not automatically graded")) {
-            assertTrue(required in home, "Home missing feedback/navigation feature $required")
+            "PracticeCommand.Leave(session.id, session.revision)", "counts.selfAssessed",
+            "Nothing here is graded for you")) {
+            assertTrue(required in player, "Player missing feedback/navigation feature $required")
         }
-        val promptUi = home.substringAfter("private fun PracticePrompt(").substringBefore("private fun SessionCounts(")
+        val promptUi = player.substringAfter("private fun PracticePrompt(").substringBefore("private fun AnswerLine(")
         val widgetFile = "site/src/jsMain/kotlin/com/github/nanaki_93/components/widgets/JapaneseTextPresentation.kt"
         val passageUi = fs.readFileSync(path.resolve(root, widgetFile), "utf8") as String
-        val feedbackUi = home.substringAfter("private fun PracticeFeedback(") + passageUi
+        val feedbackUi = player.substringAfter("private fun PracticeFeedback(") + passageUi
         val topicsFile = "site/src/jsMain/kotlin/com/github/nanaki_93/pages/Topics.kt"
         val topicsUi = fs.readFileSync(path.resolve(root, topicsFile), "utf8") as String
         assertTrue("PreviewJapaneseText(turn.text, preferences)" in topicsUi && "PreviewJapaneseText(phrase.text, preferences)" in topicsUi)
@@ -935,11 +936,13 @@ class LocalPracticeCoordinatorTest {
             "attr(\"lang\", \"ja\")", "overflow-wrap", "visibleAids(text, preferences, answerHidden = false)")) {
             assertTrue(required in passageUi, "Missing shared Japanese rendering: $required")
         }
-        for (required in listOf("JapanesePassage(japanese, showRuby = visibleAids(japanese, studyAids, answerHidden = true).ruby)",
+        for (required in listOf("ChoiceGrid(exercise, studyAids, chosenId = null, resolved = false)",
             "JapanesePassage(exercise.stimulus, showRuby = visibleAids(exercise.stimulus, studyAids, answerHidden = true).ruby)",
-            "Readings and hints appear after you check, skip, or reveal", "JapaneseStudyText(example, studyAids)")) {
+            "JapaneseStudyText(example, studyAids)")) {
             assertTrue(required in promptUi, "Unresolved prompt must not expose an aid: $required")
         }
+        assertTrue("JapanesePassage(japanese, showRuby = visibleAids(japanese, studyAids, answerHidden = !resolved).ruby)" in player,
+            "A choice shows its reading only once the question is resolved")
         assertTrue("japanese.translation" !in promptUi && "stimulus.reading" !in promptUi && "stimulus.romaji" !in promptUi)
         for (required in listOf("JapaneseFeedbackText(japanese, preferences)", "Reading: ${'$'}{text.reading}",
             "Meaning: ${'$'}it", "Gloss: ${'$'}it", "text.romaji?.takeIf { preferences.showRomaji }",
@@ -951,7 +954,7 @@ class LocalPracticeCoordinatorTest {
         assertTrue("if (text.segments.isEmpty() || !showRuby) Text(text.surface)" in passageUi)
         assertTrue("if (answerHidden) return VisibleAids(false, null, null, null)" in passageUi)
         assertTrue("TagElement<HTMLElement>(\"rt\"" in passageUi && "Text(segment.surface)" in passageUi)
-        val saveUi = home.substringAfter("internal fun SavePreferencesSection(").substringBefore("/** Keep raw drafts")
+        val saveUi = home.substringAfter("internal fun SavePreferencesSection(").substringBefore("/** Reset is a separate")
         for (required in listOf("progress.state.collectAsState()", "H2 { Text(\"Save & preferences\") }",
             "saveStatusMessage(saved)", "PersistenceStatus.MemoryOnly", "progress.retrySaving()",
             "Fieldset {", "Legend { Text(\"Color mode\") }", "InputType.Radio", "Label(attrs",
@@ -1030,7 +1033,8 @@ class LocalPracticeCoordinatorTest {
             "[data-theme=\"dark\"]" in tokens && "--surface-elevated: var(--color-bg-secondary)" in css &&
             "background: var(--color-bg-primary)" in css && "background: var(--color-bg-secondary)" in css,
             "The selected theme must reach the page and card surfaces through the canonical CSS tokens")
-        val reviewUi = home.substringAfter("is SessionView.Review -> {").substringBefore("SessionView.Complete -> {")
+        val reviewUi = player.substringAfter("is SessionView.Review ->").substringBefore("SessionView.Complete ->")
+        assertTrue("PracticeCommand.Return(" in reviewUi)
         for (forbidden in listOf("PracticeCommand.Submit(", "PracticeCommand.Retry(", "PracticeCommand.Continue(", "PracticeCommand.Skip(", "PracticeCommand.Reveal(")) {
             assertTrue(forbidden !in reviewUi, "History must be read-only: $forbidden")
         }

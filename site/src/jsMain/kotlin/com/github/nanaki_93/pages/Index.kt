@@ -1,50 +1,26 @@
 package com.github.nanaki_93.pages
 
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.SideEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
-import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
-import com.github.nanaki_93.content.AnswerRepresentation
+import androidx.compose.runtime.mutableStateOf
 import com.github.nanaki_93.content.BundledContent
 import com.github.nanaki_93.content.DocumentKind
 import com.github.nanaki_93.content.PracticeSet
 import com.github.nanaki_93.content.Topic
-import com.github.nanaki_93.content.ChoiceExercise
-import com.github.nanaki_93.content.CompletionExercise
-import com.github.nanaki_93.content.Exercise
-import com.github.nanaki_93.content.ProductionExercise
-import com.github.nanaki_93.content.ReadingExercise
-import com.github.nanaki_93.practice.Assessment
-import com.github.nanaki_93.practice.PracticeOutcome
-import com.github.nanaki_93.practice.InvalidReason
-import com.github.nanaki_93.practice.PracticeAnswer
-import com.github.nanaki_93.practice.PracticeSession
 import com.github.nanaki_93.components.widgets.StudyWelcome
 import com.github.nanaki_93.components.widgets.DailyPlanSection
 import com.github.nanaki_93.components.widgets.RoadToJapanPlan
 import com.github.nanaki_93.components.widgets.todayWindow
 import com.github.nanaki_93.content.projectDailyPlan
-import com.github.nanaki_93.components.widgets.StudyProgress
-import com.github.nanaki_93.components.widgets.FocusStudyHeading
 import com.github.nanaki_93.components.widgets.PrimaryButton
-import com.github.nanaki_93.components.widgets.AuthoredFeedbackContent
-import com.github.nanaki_93.components.widgets.JapaneseAnswerInput
-import com.github.nanaki_93.components.widgets.JapaneseResponseArea
-import com.github.nanaki_93.components.widgets.JapaneseSubmissionGuard
-import com.github.nanaki_93.components.widgets.LearnFirstNotes
-import com.github.nanaki_93.components.widgets.LocalKanaInputHint
-import com.github.nanaki_93.practice.kanaInputHintFor
-import com.github.nanaki_93.components.widgets.JapanesePassage
-import com.github.nanaki_93.components.widgets.JapaneseStudyText
 import com.github.nanaki_93.components.widgets.ZeroBeginnerReferenceDesk
 import com.github.nanaki_93.components.widgets.ZeroToJapanRoadmapSection
-import com.github.nanaki_93.components.widgets.visibleAids
 import com.github.nanaki_93.components.widgets.SecondaryButton
 import com.github.nanaki_93.content.BrowserContentTextSource
 import com.github.nanaki_93.content.BundledContentLoader
@@ -55,7 +31,6 @@ import com.github.nanaki_93.LocalProgress
 import com.github.nanaki_93.initialSilkMode
 import com.github.nanaki_93.progress.CheckpointView
 import com.github.nanaki_93.progress.SavedColorMode
-import com.github.nanaki_93.progress.SavePreferences
 import com.github.nanaki_93.progress.SaveProblem
 import com.github.nanaki_93.progress.BackupProblem
 import com.github.nanaki_93.progress.ResetScope
@@ -82,10 +57,7 @@ import com.github.nanaki_93.storage.ProtectedReplacementResult
 import com.github.nanaki_93.practice.PracticeCheckpointResolution
 import com.varabyte.kobweb.silk.theme.colors.ColorMode
 import com.github.nanaki_93.practice.LocalPracticeState
-import com.github.nanaki_93.practice.PracticeCommand
-import com.github.nanaki_93.practice.SessionView
 import com.varabyte.kobweb.core.Page
-import com.varabyte.kobweb.silk.components.navigation.Link
 import org.jetbrains.compose.web.attributes.InputType
 import org.jetbrains.compose.web.dom.Fieldset
 import org.jetbrains.compose.web.dom.Input
@@ -95,7 +67,6 @@ import org.jetbrains.compose.web.dom.TagElement
 import org.jetbrains.compose.web.dom.Span
 import org.w3c.dom.HTMLElement
 import org.jetbrains.compose.web.dom.Div
-import org.jetbrains.compose.web.dom.H1
 import org.jetbrains.compose.web.dom.H2
 import org.jetbrains.compose.web.dom.H3
 import org.jetbrains.compose.web.dom.Main
@@ -123,10 +94,6 @@ fun HomePage() {
     val ready = state as? LocalPracticeState.Ready
     Main(attrs = { classes(if (ready?.session == null) "study-dashboard" else "learning-page", if (ready?.session == null) "home-page" else "practice-page") }) {
         if (ready?.session == null) StudyWelcome()
-        else {
-            Span(attrs = { classes("eyebrow") }) { Text("A LITTLE PRACTICE") }
-            H1 { Text("One step at a time.") }
-        }
         when (val current = state) {
             LocalPracticeState.Loading -> {
                 H2 { Text("Loading reviewed practice") }
@@ -227,53 +194,7 @@ fun HomePage() {
                 } else {
                     // Commands capture the rendered identity/revision. The coordinator applies them
                     // synchronously, so a second click from this render is stale and cannot advance.
-                    val send: (PracticeCommand) -> Unit = coordinator::dispatch
-                    SessionCounts(session)
-                    current.content.practiceSets[session.setId]?.let { set ->
-                        LearnFirstNotes(set, studyAids, open = (session.view as? SessionView.Prompt)?.index == 0)
-                    }
-                    when (val view = session.view) {
-                        is SessionView.Prompt -> PracticePrompt(session, view, studyAids, send) { answer ->
-                            send(PracticeCommand.Submit(session.id, session.revision, answer))
-                        }
-                        is SessionView.Feedback -> {
-                            PracticeFeedback(session, view.index, reviewing = false, studyAids = studyAids)
-                            SecondaryButton("Retry this exercise", onClick = { send(PracticeCommand.Retry(session.id, session.revision)) })
-                            if (view.index > 0) SecondaryButton("Previous resolved exercise", onClick = {
-                                send(PracticeCommand.Previous(session.id, session.revision))
-                            })
-                            PrimaryButton(if (view.index == session.plan.lastIndex) "Complete session" else "Continue to next exercise", onClick = {
-                                send(PracticeCommand.Continue(session.id, session.revision))
-                            })
-                        }
-                        is SessionView.Review -> {
-                            PracticeFeedback(session, view.index, reviewing = true, studyAids = studyAids)
-                            if (view.index > 0) SecondaryButton("Previous resolved exercise", onClick = {
-                                send(PracticeCommand.Previous(session.id, session.revision))
-                            })
-                            SecondaryButton("Next resolved exercise or return", onClick = {
-                                send(PracticeCommand.Next(session.id, session.revision))
-                            })
-                            SecondaryButton("Return to current place", onClick = {
-                                send(PracticeCommand.Return(session.id, session.revision))
-                            })
-                        }
-                        SessionView.Complete -> {
-                            FocusStudyHeading("exercise-heading", "complete-${session.id}")
-                            H2(attrs = { id("exercise-heading"); attr("tabindex", "-1") }) { Text("Session complete") }
-                            P { Text("This run's checkpoint is saved locally when possible. Typed responses are not retained; this summary does not measure mastery or proficiency.") }
-                            SecondaryButton("Review previous exercise", onClick = {
-                                send(PracticeCommand.Previous(session.id, session.revision))
-                            })
-                        }
-                        SessionView.Left -> Unit
-                    }
-                    SecondaryButton("Restart session", onClick = {
-                        send(PracticeCommand.Restart(session.id, session.revision, session.id))
-                    })
-                    SecondaryButton("Back to practice sets", onClick = {
-                        send(PracticeCommand.Leave(session.id, session.revision))
-                    })
+                    PracticePlayer(session, current.content.practiceSets[session.setId], studyAids, coordinator::dispatch)
                     ZeroBeginnerReferenceDesk()
                 }
             }
@@ -744,175 +665,4 @@ internal fun replacementMessage(result: ProtectedReplacementResult): String = wh
     ProtectedReplacementResult.Conflict -> "Another tab changed the saved text. Replacement stopped; saving is paused."
     is ProtectedReplacementResult.Failure -> "Replacement failed. The unreadable original remains stored."
     is ProtectedReplacementResult.InvalidReplacement -> "Replacement could not be prepared. The unreadable original remains stored."
-}
-
-/** Keep raw drafts local to the prompt. The evaluator, not the UI, judges blank and authored answers. */
-internal fun promptAnswer(
-    exercise: Exercise, choiceId: String?, draft: String, assessment: Assessment?, exampleRevealed: Boolean,
-): PracticeAnswer? = when (exercise) {
-    is ChoiceExercise -> PracticeAnswer.Choice(choiceId ?: "")
-    is ReadingExercise, is CompletionExercise -> PracticeAnswer.Text(draft)
-    // The session reducer accepts typed self-assessments; the prompt must require a prior example reveal.
-    is ProductionExercise -> if (exampleRevealed) assessment?.let { PracticeAnswer.SelfAssessment(draft, it) } else null
-}
-
-@Composable
-private fun PracticePrompt(
-    session: PracticeSession, view: SessionView.Prompt, studyAids: SavePreferences,
-    send: (PracticeCommand) -> Unit, submit: (PracticeAnswer) -> Unit,
-) {
-    FocusStudyHeading("exercise-heading", session.id to view.index)
-    val exercise = session.plan[view.index].exercise
-    // This composable leaves composition on feedback; retry or another exercise gets fresh drafts.
-    var draft by remember(session.id, exercise.id) { mutableStateOf("") }
-    var selectedChoice by remember(session.id, exercise.id) { mutableStateOf<String?>(null) }
-    var assessment by remember(session.id, exercise.id) { mutableStateOf<Assessment?>(null) }
-    var missingAssessment by remember(session.id, exercise.id) { mutableStateOf(false) }
-    var exampleRevealed by remember(session.id, exercise.id) { mutableStateOf(false) }
-    val submissionGuard = remember(session.id, exercise.id) { JapaneseSubmissionGuard() }
-    // No form surrounds these controls: Enter has only this guarded path; it cannot
-    // trigger an implicit form submission. Textareas are intentionally not wired to Enter.
-    fun submitPrompt(nativeComposing: Boolean = false) {
-        if ((exercise is ReadingExercise || exercise is CompletionExercise) && !submissionGuard.canSubmit(nativeComposing)) return
-        val answer = promptAnswer(exercise, selectedChoice, draft, assessment, exampleRevealed)
-        if (answer == null) missingAssessment = true else submit(answer)
-    }
-
-    H2(attrs = { id("exercise-heading"); attr("tabindex", "-1") }) { Text("Exercise ${view.index + 1} of ${session.plan.size}") }
-    P(attrs = { classes("exercise-prompt") }) { Text(when (exercise) {
-        is ChoiceExercise -> exercise.prompt
-        is ReadingExercise -> exercise.prompt
-        is CompletionExercise -> exercise.prompt
-        is ProductionExercise -> exercise.prompt
-    }) }
-    when (exercise) {
-        is ChoiceExercise -> Fieldset(attrs = { classes("answer-options") }) {
-            Legend { Text("Choose one answer") }
-            for (option in exercise.options) {
-                Label(attrs = { classes("practice-choice") }) {
-                    Input(type = InputType.Radio, attrs = {
-                        attr("name", "choice-${session.id}-${exercise.id}")
-                        checked(selectedChoice == option.id)
-                        onChange { selectedChoice = option.id }
-                    })
-                    val japanese = option.text
-                    // Even a checked "show readings" preference cannot identify a choice before resolution.
-                    if (japanese != null) JapanesePassage(japanese, showRuby = visibleAids(japanese, studyAids, answerHidden = true).ruby) else Text(option.label.orEmpty())
-                }
-            }
-        }
-        is ReadingExercise -> CompositionLocalProvider(LocalKanaInputHint provides kanaInputHintFor(exercise)) {
-            // Stimulus reading, ruby, meaning and romaji can all give away the typed answer.
-            P { JapanesePassage(exercise.stimulus, showRuby = visibleAids(exercise.stimulus, studyAids, answerHidden = true).ruby) }
-            Label(attrs = { attr("for", "practice-response") }) {
-                Text(if (exercise.answerRepresentation == AnswerRepresentation.KANA) "Reading in kana" else "Reading in romaji")
-            }
-            JapaneseAnswerInput(draft, { draft = it }, submissionGuard, ::submitPrompt)
-        }
-        is CompletionExercise -> CompositionLocalProvider(LocalKanaInputHint provides kanaInputHintFor(exercise)) {
-            val parts = exercise.template.split("{blank}")
-            P { Span(attrs = { attr("lang", "ja"); classes("practice-japanese"); style { property("overflow-wrap", "anywhere") } }) {
-                Text(parts[0]); Text("＿＿＿"); Text(parts[1])
-            } }
-            Label(attrs = { attr("for", "practice-response") }) { Text("Fill the blank in Japanese") }
-            JapaneseAnswerInput(draft, { draft = it }, submissionGuard, ::submitPrompt)
-        }
-        is ProductionExercise -> {
-            Label(attrs = { attr("for", "practice-response") }) { Text("Your response in Japanese") }
-            JapaneseResponseArea(draft, { draft = it })
-            if (!exampleRevealed) {
-                P { Text("Reveal the authored example before assessing your response. This is not automatically graded.") }
-                PrimaryButton("Reveal example and criteria", onClick = { exampleRevealed = true })
-            } else {
-                // A prompt-local reveal leaves the response available for self-assessment. The reducer's
-                // Reveal command resolves an item as revealed instead, so it cannot serve this step.
-                for ((index, example) in exercise.exampleResponses.withIndex()) {
-                    P { Text("Example response ${index + 1} (not your answer):") }
-                    JapaneseStudyText(example, studyAids)
-                }
-                P { Text("Compare your response with the authored criteria. Your assessment is not an automatic grade.") }
-                for ((index, criterion) in exercise.criteria.withIndex()) {
-                    P { Text("Criterion ${index + 1}: $criterion") }
-                }
-                Fieldset {
-                    Legend { Text("Your self-assessment") }
-                    for ((rating, label) in listOf(Assessment.MET_CRITERIA to "I met the criteria", Assessment.NEEDS_PRACTICE to "I need more practice")) {
-                        Label(attrs = { classes("practice-choice") }) {
-                            Input(type = InputType.Radio, attrs = {
-                                attr("name", "assessment-${session.id}-${exercise.id}")
-                                checked(assessment == rating)
-                                onChange { assessment = rating; missingAssessment = false }
-                            })
-                            Text(label)
-                        }
-                    }
-                }
-            }
-        }
-    }
-    if (exercise is ReadingExercise || exercise is ChoiceExercise || exercise is CompletionExercise) {
-        P(attrs = { classes("muted") }) { Text("Readings and hints appear after you check, skip, or reveal your answer.") }
-    }
-    val validation = view.validation
-    if (validation != null) P(attrs = { attr("role", "alert") }) {
-        Text(when (validation) {
-            InvalidReason.BLANK_INPUT -> "Enter a response or choose an answer before submitting."
-            InvalidReason.UNKNOWN_CHOICE -> "Choose one of the available answers."
-            InvalidReason.WRONG_ANSWER_TYPE -> "This answer type does not match the exercise."
-        })
-    }
-    if (missingAssessment) P(attrs = { attr("role", "alert") }) { Text("Choose a self-assessment before submitting.") }
-    if (exercise !is ProductionExercise || exampleRevealed) {
-        PrimaryButton("Submit answer", onClick = { submitPrompt() })
-    }
-    SecondaryButton("Skip this exercise", onClick = { send(PracticeCommand.Skip(session.id, session.revision)) })
-    SecondaryButton("Reveal answer and end attempt", onClick = { send(PracticeCommand.Reveal(session.id, session.revision)) })
-    if (view.index > 0) SecondaryButton("Previous resolved exercise", onClick = {
-        send(PracticeCommand.Previous(session.id, session.revision))
-    })
-}
-
-@Composable
-private fun SessionCounts(session: PracticeSession) {
-    val counts = session.counts
-    Div(attrs = { classes("session-progress") }) {
-        Div(attrs = { classes("section-heading") }) {
-            Span { Text("Your practice session") }
-            Span { Text("${counts.completed} / ${session.plan.size} complete") }
-        }
-        StudyProgress("Practice exercises completed", counts.completed, session.plan.size)
-    }
-    TagElement<HTMLElement>("details", applyAttrs = { classes("session-details") }) {
-        TagElement<HTMLElement>("summary", applyAttrs = {}) { Text("Session details") }
-        P { Text("${counts.correct} correct · ${counts.incorrect} incorrect · ${counts.skipped} skipped · ${counts.revealed} revealed · ${counts.selfAssessed} self-assessed. Responses are not retained.") }
-    }
-}
-
-/** The stored outcome is read-only in review; only the active feedback view offers Retry/Continue. */
-@Composable
-private fun PracticeFeedback(session: PracticeSession, index: Int, reviewing: Boolean, studyAids: SavePreferences) {
-    FocusStudyHeading("exercise-heading", session.id to index)
-    val outcome = session.outcomes[index] ?: return
-    H2(attrs = { id("exercise-heading"); attr("tabindex", "-1") }) { Text(if (reviewing) "Review exercise ${index + 1} of ${session.plan.size}" else "Feedback · exercise ${index + 1} of ${session.plan.size}") }
-    val exercise = session.plan[index].exercise
-    P { Text(when (exercise) {
-        is ChoiceExercise -> exercise.prompt
-        is ReadingExercise -> exercise.prompt
-        is CompletionExercise -> exercise.prompt
-        is ProductionExercise -> exercise.prompt
-    }) }
-    if (exercise is CompletionExercise) P { Span(attrs = { attr("lang", "ja"); classes("practice-japanese"); style { property("overflow-wrap", "anywhere") } }) {
-        Text(exercise.template.replace("{blank}", "＿＿＿"))
-    } }
-    P(attrs = { classes("feedback-result", if (outcome is PracticeOutcome.Correct) "feedback-result--correct" else "feedback-result--retry"); attr("role", "status") }) { Text(when (outcome) {
-        is PracticeOutcome.Correct -> "Correct · Nicely done!"
-        is PracticeOutcome.Incorrect -> "Not quite"
-        is PracticeOutcome.Skipped -> "Skipped · not correct"
-        is PracticeOutcome.Revealed -> "Revealed · not correct"
-        is PracticeOutcome.SelfAssessed -> when (outcome.assessment) {
-            Assessment.MET_CRITERIA -> "Self-assessed: met criteria (not automatically graded)"
-            Assessment.NEEDS_PRACTICE -> "Self-assessed: needs practice (not automatically graded)"
-        }
-    }) }
-    AuthoredFeedbackContent(outcome.feedback, studyAids)
 }
