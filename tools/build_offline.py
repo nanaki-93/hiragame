@@ -16,6 +16,8 @@ def build(artifact):
     if not shell.is_file() or not (owned / 'hiragame.js').is_file():
         raise ValueError('Production shell and executable are required')
     html = shell.read_text()
+    if 'viewport-fit=cover' not in html:
+        html = html.replace('content="width=device-width, initial-scale=1"', 'content="width=device-width, initial-scale=1, viewport-fit=cover"')
     tag = '<script src="/hiragame/offline.js" defer></script>'
     if tag not in html:
         html = html.replace('</body>', tag + '\n</body>')

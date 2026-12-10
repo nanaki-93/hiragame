@@ -12,6 +12,7 @@ fun ListeningControls(transcript: String, recording: AudioAsset? = null) {
     var state by remember(transcript) { mutableStateOf(AudioState.IDLE) }
     val identity = remember(transcript) { Any() }
     val active = browserAudioOwner === identity
+    LaunchedEffect(Unit) { js("window.speechSynthesis && window.speechSynthesis.getVoices()") }
     DisposableEffect(transcript) {
         onDispose { if (browserAudioOwner === identity) { browserAudio.stop(); browserAudio.changed = {}; browserAudioOwner = null } }
     }

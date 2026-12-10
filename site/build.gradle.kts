@@ -64,7 +64,15 @@ kobweb {
             head.add {
                 link(rel = "stylesheet", href = "/hiragame/tokens.css")
                 link(rel = "stylesheet", href = "/hiragame/learning.css")
+                link(rel = "apple-touch-icon", href = "/hiragame/icons/apple-touch-icon.png") {
+                    attributes["sizes"] = "180x180"
+                }
                 meta(name = "keywords", content = "hiragana, japanese, learning, game, education")
+                meta(name = "apple-mobile-web-app-capable", content = "yes")
+                meta(name = "mobile-web-app-capable", content = "yes")
+                meta(name = "apple-mobile-web-app-status-bar-style", content = "default")
+                meta(name = "apple-mobile-web-app-title", content = "Hiragame")
+                meta(name = "theme-color", content = "#f7f5ef")
             }
         }
 

@@ -34,3 +34,15 @@ class OfflineReleaseTests(unittest.TestCase):
         self.build(); path = self.owned / 'precache.json'; data = json.loads(path.read_text())
         data['assets'][0]['url'] = 'https://third.party/file.js'; path.write_text(json.dumps(data))
         self.assertIn('Unsafe precache URL', validate_release.validate(self.root))
+    def test_viewport_fit_cover_is_added_idempotently(self):
+        (self.root / 'index.html').write_text(
+            '<html><head><meta content="width=device-width, initial-scale=1" name="viewport"></head>'
+            '<body><script src="/hiragame/hiragame.js"></script></body></html>'
+        )
+        first = self.build()
+        shell = (self.owned / 'index.html').read_text()
+        self.assertIn('content="width=device-width, initial-scale=1, viewport-fit=cover"', shell)
+        second = self.build()
+        self.assertEqual(first, second)
+        self.assertEqual(shell, (self.owned / 'index.html').read_text())
+        self.assertEqual(1, shell.count('viewport-fit=cover'))

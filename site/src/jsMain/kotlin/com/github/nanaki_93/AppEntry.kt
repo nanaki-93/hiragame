@@ -70,7 +70,11 @@ fun AppEntry(content: @Composable () -> Unit) {
         }
         CompositionLocalProvider(LocalProgress provides owner) {
             val mode = ColorMode.current
-            SideEffect { kotlinx.browser.document.documentElement?.setAttribute("data-theme", if (mode == ColorMode.DARK) "dark" else "light") }
+            SideEffect {
+                kotlinx.browser.document.documentElement?.setAttribute("data-theme", if (mode == ColorMode.DARK) "dark" else "light")
+                kotlinx.browser.document.querySelector("meta[name='theme-color']")
+                    ?.setAttribute("content", if (mode == ColorMode.DARK) "#171f22" else "#f7f5ef")
+            }
             Surface(Modifier.fillMaxHeight()) {
                 content()
             }
