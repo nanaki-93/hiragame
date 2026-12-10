@@ -67,7 +67,9 @@ import org.jetbrains.compose.web.dom.H3
 import org.jetbrains.compose.web.dom.Main
 import org.jetbrains.compose.web.dom.P
 import org.jetbrains.compose.web.dom.Section
+import org.jetbrains.compose.web.dom.TagElement
 import org.jetbrains.compose.web.dom.Text
+import org.w3c.dom.HTMLElement
 
 /** Only a single, bounded catalog key is accepted. Query text is never a content path or save ID. */
 private fun requestedLessonId(): String? {
@@ -216,6 +218,26 @@ private fun LessonPlayer(
                     P { Text(if (stage.empty == EmptyLessonStage.NO_DIALOGUE_TURNS)
                         "No dialogue turns are authored for this lesson. Continue when ready."
                         else "Read the exchange one turn at a time. Select Next to begin; audio is not needed.") }
+                    if (lesson.dialogue.turns.isNotEmpty()) {
+                        val playlist = lesson.dialogue.turns.map { turn ->
+                            val speaker = lesson.dialogue.speakers.firstOrNull { it.id == turn.speakerId }
+                            com.github.nanaki_93.audio.ShadowingItem(
+                                speaker = speaker?.let { "${it.name} · ${it.role}" },
+                                surface = turn.text.surface,
+                                reading = turn.text.reading,
+                                translation = turn.text.translation,
+                            )
+                        }
+                        TagElement<HTMLElement>("details", applyAttrs = { classes("learn-first") }) {
+                            TagElement<HTMLElement>("summary", applyAttrs = {}) {
+                                Span(attrs = { classes("eyebrow") }) { Text("COMMUTE / AIRPODS") }
+                                Span(attrs = { classes("learn-first-title") }) { Text("Hands-free dialogue shadowing (${playlist.size} turns)") }
+                            }
+                            Div(attrs = { classes("learn-first-note") }) {
+                                com.github.nanaki_93.audio.ShadowingPlaylist(lesson.title, playlist)
+                            }
+                        }
+                    }
                     val generalPhrases = lesson.phrases.filter { it.sourceTurnId == null }
                     if (generalPhrases.isNotEmpty()) {
                         H3 { Text("Useful phrases for this situation") }

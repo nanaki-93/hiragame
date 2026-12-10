@@ -485,3 +485,13 @@ main section.year-plan { margin: 36px 0 0; padding: 0; border: none; background:
   .daily-task > :last-child:not(.daily-task-copy) { grid-column: 2; justify-self: start; }
   .year-step { grid-template-columns: 1fr; gap: 4px; }
 }
+
+/* Review listening mode, audio bar, and hands-free shadowing playlist. */
+.review-mode-toggle { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 0 0 16px; }
+.review-audio-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 10px 0 14px; }
+.review-audio-bar .hear-btn { margin: 0; }
+.listening-prompt-card { padding: 20px; margin: 18px 0; background: var(--surface-subtle); border: 1px solid var(--color-border); border-left: 3px solid var(--color-accent); border-radius: 9px; }
+.shadow-playlist { display: flex; flex-direction: column; gap: 10px; padding-top: 4px; }
+.shadow-playlist-controls { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.shadow-active-line { padding: 14px 16px; border-radius: 8px; background: var(--color-bg-secondary); border: 1px solid var(--color-border); }
+.shadow-active-line h4 { margin: 6px 0 4px; }
