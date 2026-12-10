@@ -19,6 +19,7 @@ import com.github.nanaki_93.practice.quickSmallAndMarks
 import com.github.nanaki_93.practice.toggleDakuten
 import com.github.nanaki_93.practice.toggleHandakuten
 import com.github.nanaki_93.practice.toggleSmallKana
+import kotlinx.browser.window
 import org.jetbrains.compose.web.attributes.InputType
 import org.jetbrains.compose.web.attributes.disabled
 import org.jetbrains.compose.web.dom.Button
@@ -34,7 +35,15 @@ internal val LocalKanaInputHint = compositionLocalOf { KanaInputHint() }
 
 // On from the start: a learner without a Japanese keyboard types "ka" and gets か.
 private var sessionRomajiTypingEnabled by mutableStateOf(true)
-private var sessionKanaPadOpen by mutableStateOf(true)
+private var sessionKanaPadOpen by mutableStateOf<Boolean?>(null)
+
+internal fun defaultKanaPadOpen(viewportWidth: Int): Boolean = viewportWidth > 640
+
+private fun initialKanaPadOpen(): Boolean = try {
+    defaultKanaPadOpen(window.innerWidth)
+} catch (_: Throwable) {
+    true
+}
 
 /** Composition events belong to one prompt, never the save or the reducer. */
 internal class JapaneseSubmissionGuard {
@@ -59,7 +68,7 @@ private fun KanaInputAssistant(
     hint: KanaInputHint,
     maxLength: Int,
 ) {
-    var padOpen by remember { mutableStateOf(sessionKanaPadOpen) }
+    var padOpen by remember { mutableStateOf(sessionKanaPadOpen ?: initialKanaPadOpen()) }
     var activeTab by remember { mutableStateOf(KanaPadTab.BASIC) }
 
     Div(attrs = { classes("kana-assistant"); attr("role", "region"); attr("aria-label", "Japanese kana input helper") }) {
@@ -232,6 +241,11 @@ internal fun JapaneseAnswerInput(
         id(inputId)
         classes("practice-answer")
         attr("maxlength", "200")
+        attr("autocapitalize", "none")
+        attr("autocorrect", "off")
+        attr("spellcheck", "false")
+        attr("enterkeyhint", "done")
+        if (!hint.isRomajiTarget && !romajiEnabled) attr("lang", "ja")
         value(draft)
         onInput {
             if (it.nativeEvent.asDynamic().isComposing == true) guard.compositionStarted()
@@ -287,6 +301,10 @@ internal fun JapaneseResponseArea(draft: String, onDraft: (String) -> Unit, inpu
         id(inputId)
         classes("practice-answer")
         attr("maxlength", "1000")
+        attr("autocapitalize", "none")
+        attr("autocorrect", "off")
+        attr("spellcheck", "false")
+        if (!romajiEnabled) attr("lang", "ja")
         onInput {
             val next = if (romajiEnabled && it.nativeEvent.asDynamic().isComposing != true) {
                 convertRomajiInput(it.value, script).take(1000)
