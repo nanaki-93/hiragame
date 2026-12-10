@@ -40,6 +40,14 @@
         "destination": "/hiragame/index.html"
       },
       {
+        "source": "/hiragame/pocket",
+        "destination": "/hiragame/index.html"
+      },
+      {
+        "source": "/hiragame/pocket/",
+        "destination": "/hiragame/index.html"
+      },
+      {
         "source": "/hiragame/settings",
         "destination": "/hiragame/index.html"
       },

@@ -12,7 +12,7 @@ from urllib.request import Request, build_opener, ProxyHandler, HTTPRedirectHand
 MAX_REQUEST = 24_000
 MAX_RESPONSE = 512_000
 MODEL = re.compile(r'[A-Za-z0-9][A-Za-z0-9._:/-]{0,119}')
-ROUTES = {'/hiragame/', '/hiragame/topics', '/hiragame/lesson', '/hiragame/review', '/hiragame/settings'}
+ROUTES = {'/hiragame/', '/hiragame/topics', '/hiragame/lesson', '/hiragame/review', '/hiragame/pocket', '/hiragame/settings'}
 
 
 def validate_proxy_request(method, path, headers, raw, port):

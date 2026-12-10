@@ -6,7 +6,7 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-ROUTES = ['/hiragame', '/hiragame/topics', '/hiragame/lesson', '/hiragame/review', '/hiragame/settings']
+ROUTES = ['/hiragame', '/hiragame/topics', '/hiragame/lesson', '/hiragame/review', '/hiragame/pocket', '/hiragame/settings']
 
 
 def build(artifact):

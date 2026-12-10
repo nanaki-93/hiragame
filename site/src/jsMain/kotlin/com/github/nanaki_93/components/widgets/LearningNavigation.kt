@@ -35,7 +35,8 @@ fun LearningNavigation() {
             Nav(attrs = { classes("learning-nav"); attr("aria-label", "Main navigation") }) {
                 for ((destination, label, icon) in listOf(
                     Triple("/", "My path", "path"), Triple("/topics", "Lessons", "book"),
-                    Triple("/review", "Review", "review"), Triple("/settings", "Settings", "settings"),
+                    Triple("/review", "Review", "review"), Triple("/pocket", "Pocket", "pocket"),
+                    Triple("/settings", "Settings", "settings"),
                 )) {
                     val active = path == destination.trimEnd('/') || (destination == "/topics" && path == "/lesson")
                     Link(destination, modifier = Modifier.attrsModifier {

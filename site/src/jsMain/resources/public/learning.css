@@ -46,6 +46,7 @@ a.brand { display: flex; align-items: center; gap: 12px; text-decoration: none; 
 .study-icon--book { --icon: url('icons/book.svg'); }
 .study-icon--review { --icon: url('icons/review.svg'); }
 .study-icon--settings { --icon: url('icons/settings.svg'); }
+.study-icon--pocket { --icon: url('icons/pocket.svg'); }
 .study-icon--sun { --icon: url('icons/sun.svg'); }
 .study-icon--moon { --icon: url('icons/moon.svg'); }
 .study-icon--arrow { --icon: url('icons/arrow.svg'); }
@@ -510,3 +511,17 @@ button.furigana-peek {
 }
 button.furigana-peek:hover, button.furigana-peek:focus-visible { background: var(--color-accent-muted); filter: none; }
 main p.peek-hint { font-size: 11px; margin-top: -2px; }
+
+/* Pocket phrasebook: fast lookup, tap-to-hear, and full-width show-big cards. */
+.pocket-page { max-width: 860px; }
+.pocket-search input { font-size: 16px; }
+.pocket-filters { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0; }
+.pocket-list { display: grid; gap: 12px; margin-top: 12px; }
+.pocket-card { margin: 0; padding: 18px; background: var(--surface-subtle); border: 1px solid var(--color-border); border-radius: 10px; }
+.pocket-card--big { border-color: var(--color-accent); background: var(--color-bg-secondary); box-shadow: var(--shadow-md); }
+main p.pocket-japanese { font-family: var(--font-serif); font-size: 1.45rem; line-height: 1.65; color: var(--color-text-primary); margin: 10px 0 4px; }
+main p.pocket-japanese--big { font-family: var(--font-serif); font-size: clamp(1.9rem, 6vw, 2.5rem); line-height: 1.5; color: var(--color-text-primary); margin: 12px 0 6px; }
+main p.pocket-reading { font-size: 13px; color: var(--color-text-secondary); margin: 0 0 6px; }
+main p.pocket-meaning { font-size: 15px; font-weight: 600; color: var(--color-text-primary); margin: 0 0 8px; }
+.pocket-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 10px; }
+.pocket-actions .hear-btn { margin: 0; }

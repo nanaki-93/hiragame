@@ -68,7 +68,7 @@ class ContentFixtureTest {
         assertTrue(catalog.audioAssets.isEmpty())
         val practiceEntries = catalog.entries.filter { it.kind == DocumentKind.PRACTICE }
         assertTrue(practiceEntries.size > 11) // seed, both scripts, and introductory vocabulary
-        assertEquals(setOf("kana-foundations", "katakana-foundations", "beginner-grammar", "kanji-starter", "foundational-vocabulary"),
+        assertEquals(setOf("kana-foundations", "katakana-foundations", "beginner-grammar", "kanji-starter", "foundational-vocabulary", "real-world-reading"),
             practiceEntries.map { it.topicId }.toSet())
         // The beginner course: every grammar unit and kanji set decodes and opens with learn-first notes.
         val course = practiceEntries.filter { it.topicId == "beginner-grammar" || it.topicId == "kanji-starter" }
@@ -78,7 +78,7 @@ class ContentFixtureTest {
             assertTrue(set.grammarNotes.isNotEmpty(), unit.id)
             assertTrue(set.exercises.size in 1..10, unit.id)
         }
-        assertEquals(13, catalog.contentVersion)
+        assertEquals(14, catalog.contentVersion)
         val entry = practiceEntries.single { it.id == "practice-kana-a-i" }
         assertEquals(DocumentKind.PRACTICE, entry.kind)
         assertEquals("practice-kana-a-i", entry.id)
@@ -119,6 +119,7 @@ class ContentFixtureTest {
             val beginnerCourse = microEntry.topicId == "beginner-grammar" || microEntry.topicId == "kanji-starter"
             val note = when {
                 beginnerCourse -> "beginner-course.md"
+                microEntry.topicId == "real-world-reading" -> "real-world-reading.md"
                 microEntry.id.endsWith("-sound") -> "kana-read-the-sign.md" // sign shown, sound typed in letters
                 else -> "f05-foundations.md"
             }
