@@ -1,0 +1,462 @@
+{
+  "formatVersion": 1,
+  "contentVersion": 14,
+  "id": "practice-real-world-slack-pr",
+  "topicId": "real-world-reading",
+  "title": "Slack & GitHub PR · Written engineering Japanese",
+  "description": "Read common Japanese Slack messages, PR review comments and incident terms, and see how written phrasing shifts from spoken standups.",
+  "grammarNotes": [
+    {
+      "id": "note-rws-register",
+      "explanation": "Written Slack and PR comments often omit particles or use concise noun phrases (確認お願いします, 修正しました) to stay polite and scannable, while spoken standups add softening phrases like 一点だけ確認させてください.",
+      "examples": [
+        {
+          "surface": "PRを出しました。確認お願いします。",
+          "reading": "ぴーあーるをだしました。かくにんおねがいします。",
+          "translation": "I opened a PR. Please take a look.",
+          "segments": [
+            {
+              "surface": "PRを"
+            },
+            {
+              "surface": "出",
+              "reading": "だ"
+            },
+            {
+              "surface": "しました。"
+            },
+            {
+              "surface": "確認",
+              "reading": "かくにん"
+            },
+            {
+              "surface": "お"
+            },
+            {
+              "surface": "願",
+              "reading": "ねが"
+            },
+            {
+              "surface": "いします。"
+            }
+          ]
+        },
+        {
+          "surface": "一点だけ確認させてください。",
+          "reading": "いってんだけかくにんさせてください。",
+          "translation": "Let me check just one point.",
+          "segments": [
+            {
+              "surface": "一点",
+              "reading": "いってん"
+            },
+            {
+              "surface": "だけ"
+            },
+            {
+              "surface": "確認",
+              "reading": "かくにん"
+            },
+            {
+              "surface": "させてください。"
+            }
+          ]
+        },
+        {
+          "surface": "本番環境への影響範囲を切り分けます。",
+          "reading": "ほんばんかんきょうへのえいきょうはんいをきりわけます。",
+          "translation": "I will isolate the blast radius on production.",
+          "segments": [
+            {
+              "surface": "本番環境",
+              "reading": "ほんばんかんきょう"
+            },
+            {
+              "surface": "への"
+            },
+            {
+              "surface": "影響範囲",
+              "reading": "えいきょうはんい"
+            },
+            {
+              "surface": "を"
+            },
+            {
+              "surface": "切",
+              "reading": "き"
+            },
+            {
+              "surface": "り"
+            },
+            {
+              "surface": "分",
+              "reading": "わ"
+            },
+            {
+              "surface": "けます。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewerType": "agent",
+    "reviewDate": "2026-12-11",
+    "reviewNote": "real-world-reading.md",
+    "provenance": "Independently authored practical Japanese reading exercises, notes, examples, options and feedback; standard Japanese technical loanwords, workplace expressions, and public signage vocabulary are linguistic facts.",
+    "rights": "publishable",
+    "rightsBasis": "Original agent-written prompts, examples, translations and explanations; no copied text, audio or third-party assets."
+  },
+  "reviewItems": [
+    {
+      "id": "review-rws-kakunin",
+      "targetKind": "exercise",
+      "targetId": "exercise-rws-kakunin",
+      "skill": "Read 確認お願いします (please check)",
+      "direction": "kanji-to-reading"
+    },
+    {
+      "id": "review-rws-shuusei",
+      "targetKind": "exercise",
+      "targetId": "exercise-rws-shuusei",
+      "skill": "Read 修正しました (I fixed it)",
+      "direction": "kanji-to-reading"
+    },
+    {
+      "id": "review-rws-saigen",
+      "targetKind": "exercise",
+      "targetId": "exercise-rws-saigen",
+      "skill": "Read 再現手順 (steps to reproduce)",
+      "direction": "kanji-to-reading"
+    },
+    {
+      "id": "review-rws-kiriwake",
+      "targetKind": "exercise",
+      "targetId": "exercise-rws-kiriwake",
+      "skill": "Read 切り分け (cause isolation)",
+      "direction": "kanji-to-reading"
+    },
+    {
+      "id": "review-rws-honban",
+      "targetKind": "exercise",
+      "targetId": "exercise-rws-honban",
+      "skill": "Read 本番環境 (production environment)",
+      "direction": "kanji-to-reading"
+    },
+    {
+      "id": "review-rws-shouchi",
+      "targetKind": "exercise",
+      "targetId": "exercise-rws-shouchi",
+      "skill": "Acknowledge a PR request politely with 承知しました",
+      "direction": "situation-to-form"
+    },
+    {
+      "id": "review-rws-eikyou",
+      "targetKind": "exercise",
+      "targetId": "exercise-rws-eikyou",
+      "skill": "Read 影響範囲 (scope of impact)",
+      "direction": "kanji-to-reading"
+    },
+    {
+      "id": "review-rws-itten",
+      "targetKind": "exercise",
+      "targetId": "exercise-rws-itten",
+      "skill": "Raise one point politely with 一点だけ",
+      "direction": "cue-to-fill"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "exercise-rws-kakunin",
+      "type": "reading",
+      "prompt": "Read this PR message in hiragana.",
+      "stimulus": {
+        "surface": "確認お願いします",
+        "reading": "かくにんおねがいします",
+        "translation": "please check / review",
+        "segments": [
+          {
+            "surface": "確認",
+            "reading": "かくにん"
+          },
+          {
+            "surface": "お"
+          },
+          {
+            "surface": "願",
+            "reading": "ねが"
+          },
+          {
+            "surface": "いします"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "かくにんおねがいします",
+            "reading": "かくにんおねがいします",
+            "translation": "please check / review",
+            "romaji": "kakunin onegaishimasu"
+          }
+        }
+      ],
+      "explanation": "確認お願いします (かくにんおねがいします) is the standard way to ask for review on Slack or GitHub."
+    },
+    {
+      "id": "exercise-rws-shuusei",
+      "type": "reading",
+      "prompt": "Read this PR reply in hiragana.",
+      "stimulus": {
+        "surface": "修正しました",
+        "reading": "しゅうせいしました",
+        "translation": "I fixed / updated it",
+        "segments": [
+          {
+            "surface": "修正",
+            "reading": "しゅうせい"
+          },
+          {
+            "surface": "しました"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "しゅうせいしました",
+            "reading": "しゅうせいしました",
+            "translation": "I fixed / updated it",
+            "romaji": "shuusei shimashita"
+          }
+        }
+      ],
+      "explanation": "修正しました (しゅうせいしました) means \"I have fixed/updated it\" after addressing review feedback."
+    },
+    {
+      "id": "exercise-rws-saigen",
+      "type": "reading",
+      "prompt": "Read this bug-report heading in hiragana.",
+      "stimulus": {
+        "surface": "再現手順",
+        "reading": "さいげんてじゅん",
+        "translation": "steps to reproduce",
+        "segments": [
+          {
+            "surface": "再現手順",
+            "reading": "さいげんてじゅん"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "さいげんてじゅん",
+            "reading": "さいげんてじゅん",
+            "translation": "steps to reproduce",
+            "romaji": "saigen tejun"
+          }
+        }
+      ],
+      "explanation": "再現手順 (さいげんてじゅん) appears in almost every Japanese bug ticket template."
+    },
+    {
+      "id": "exercise-rws-kiriwake",
+      "type": "reading",
+      "prompt": "Read this debugging term in hiragana.",
+      "stimulus": {
+        "surface": "切り分け",
+        "reading": "きりわけ",
+        "translation": "isolating the cause",
+        "segments": [
+          {
+            "surface": "切",
+            "reading": "き"
+          },
+          {
+            "surface": "り"
+          },
+          {
+            "surface": "分",
+            "reading": "わ"
+          },
+          {
+            "surface": "け"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "きりわけ",
+            "reading": "きりわけ",
+            "translation": "isolating the cause",
+            "romaji": "kiriwake"
+          }
+        }
+      ],
+      "explanation": "切り分け (きりわけ) means narrowing down which layer or component caused a bug."
+    },
+    {
+      "id": "exercise-rws-honban",
+      "type": "reading",
+      "prompt": "Read this environment term in hiragana.",
+      "stimulus": {
+        "surface": "本番環境",
+        "reading": "ほんばんかんきょう",
+        "translation": "production environment",
+        "segments": [
+          {
+            "surface": "本番環境",
+            "reading": "ほんばんかんきょう"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "ほんばんかんきょう",
+            "reading": "ほんばんかんきょう",
+            "translation": "production environment",
+            "romaji": "honban kankyou"
+          }
+        }
+      ],
+      "explanation": "本番環境 (ほんばんかんきょう) means production environment (often contrasted with ステージング環境)."
+    },
+    {
+      "id": "exercise-rws-shouchi",
+      "type": "choice",
+      "prompt": "A teammate leaves a review comment asking you to rename a variable. Which reply politely means \"Understood, I will update it\"?",
+      "options": [
+        {
+          "id": "option-rws-shouchi-a",
+          "text": {
+            "surface": "承知しました。対応します。",
+            "reading": "しょうちしました。たいおうします。",
+            "translation": "Understood. I will handle it.",
+            "segments": [
+              {
+                "surface": "承知",
+                "reading": "しょうち"
+              },
+              {
+                "surface": "しました。"
+              },
+              {
+                "surface": "対応",
+                "reading": "たいおう"
+              },
+              {
+                "surface": "します。"
+              }
+            ]
+          }
+        },
+        {
+          "id": "option-rws-shouchi-b",
+          "text": {
+            "surface": "おつかれさまでした。",
+            "reading": "おつかれさまでした。",
+            "translation": "Good work today (closing greeting)."
+          }
+        },
+        {
+          "id": "option-rws-shouchi-c",
+          "text": {
+            "surface": "お先にお願いします。",
+            "reading": "おさきにおねがいします。",
+            "translation": "Please go ahead first."
+          }
+        }
+      ],
+      "correctOptionId": "option-rws-shouchi-a",
+      "explanation": "承知しました (しょうちしました) is polite business Japanese for \"Understood / Got it.\""
+    },
+    {
+      "id": "exercise-rws-eikyou",
+      "type": "reading",
+      "prompt": "Read this incident-review term in hiragana.",
+      "stimulus": {
+        "surface": "影響範囲",
+        "reading": "えいきょうはんい",
+        "translation": "scope of impact / blast radius",
+        "segments": [
+          {
+            "surface": "影響範囲",
+            "reading": "えいきょうはんい"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "えいきょうはんい",
+            "reading": "えいきょうはんい",
+            "translation": "scope of impact / blast radius",
+            "romaji": "eikyou hani"
+          }
+        }
+      ],
+      "explanation": "影響範囲 (えいきょうはんい) asks which users, services, or screens are affected."
+    },
+    {
+      "id": "exercise-rws-itten",
+      "type": "completion",
+      "prompt": "Complete the polite PR/meeting opener meaning \"Let me check just one point.\"",
+      "template": "{blank}確認させてください。",
+      "acceptedAnswers": [
+        {
+          "surface": "一点だけ",
+          "reading": "いってんだけ",
+          "translation": "just one point",
+          "segments": [
+            {
+              "surface": "一点",
+              "reading": "いってん"
+            },
+            {
+              "surface": "だけ"
+            }
+          ]
+        }
+      ],
+      "expectedCompletedExample": {
+        "surface": "一点だけ確認させてください。",
+        "reading": "いってんだけかくにんさせてください。",
+        "translation": "Let me check just one point.",
+        "segments": [
+          {
+            "surface": "一点",
+            "reading": "いってん"
+          },
+          {
+            "surface": "だけ"
+          },
+          {
+            "surface": "確認",
+            "reading": "かくにん"
+          },
+          {
+            "surface": "させてください。"
+          }
+        ]
+      },
+      "explanation": "一点だけ確認させてください softens a question in a PR review (\"LGTM, just one quick check...\")."
+    }
+  ]
+}

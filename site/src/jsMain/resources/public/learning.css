@@ -495,3 +495,18 @@ main section.year-plan { margin: 36px 0 0; padding: 0; border: none; background:
 .shadow-playlist-controls { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
 .shadow-active-line { padding: 14px 16px; border-radius: 8px; background: var(--color-bg-secondary); border: 1px solid var(--color-border); }
 .shadow-active-line h4 { margin: 6px 0 4px; }
+button.furigana-peek {
+  display: inline !important;
+  padding: 0 2px;
+  margin: 0;
+  border: none;
+  border-bottom: 1.5px dotted var(--color-accent);
+  border-radius: 3px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  line-height: inherit;
+  vertical-align: baseline;
+}
+button.furigana-peek:hover, button.furigana-peek:focus-visible { background: var(--color-accent-muted); filter: none; }
+main p.peek-hint { font-size: 11px; margin-top: -2px; }

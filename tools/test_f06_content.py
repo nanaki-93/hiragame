@@ -225,7 +225,7 @@ class F06ContentTest(unittest.TestCase):
         self.assertEqual([entry["id"] for entry in entries[:6]],
                          [f"lesson-{name}" for name, _, _ in starters] + ["lesson-confirm-meeting-time"])
         self.assertEqual(len(entries), 19)
-        self.assertEqual(catalog["contentVersion"], 13)
+        self.assertEqual(catalog["contentVersion"], 14)
         topics = {topic["id"] for topic in catalog["topics"]}
         note = (ROOT.parents[5] / "content-source/review-notes/f06-starter-lessons.md").read_text(encoding="utf-8")
         documents = {}
@@ -233,7 +233,7 @@ class F06ContentTest(unittest.TestCase):
         for entry in catalog["entries"]:
             doc = load(entry["path"])
             self.assertEqual((doc["formatVersion"], doc["contentVersion"], doc["id"], doc["topicId"]),
-                             (1, 13, entry["id"], entry["topicId"]))
+                             (1, 14, entry["id"], entry["topicId"]))
             self.assertIn(entry["topicId"], topics)
             self.assertNotIn(doc["id"], all_ids)
             all_ids.add(doc["id"])

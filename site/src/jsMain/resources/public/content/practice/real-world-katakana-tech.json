@@ -1,0 +1,382 @@
+{
+  "formatVersion": 1,
+  "contentVersion": 14,
+  "id": "practice-real-world-katakana-tech",
+  "topicId": "real-world-reading",
+  "title": "Tech katakana · Deploy, merge, conflict & scope",
+  "description": "Decode ten katakana software-engineering loanwords heard daily in Japanese standups, Slack threads and code reviews.",
+  "grammarNotes": [
+    {
+      "id": "note-rwk-loans",
+      "explanation": "Japanese engineering teams use katakana loanwords for Git, deployment, and architecture terms. Long vowel marks (ー) and small vowels (ファ, ティ) change the rhythm — read them aloud before typing the hiragana sound.",
+      "examples": [
+        {
+          "surface": "本番にデプロイします。",
+          "reading": "ほんばんにでぷろいします。",
+          "translation": "I will deploy to production.",
+          "segments": [
+            {
+              "surface": "本番",
+              "reading": "ほんばん"
+            },
+            {
+              "surface": "にデプロイします。"
+            }
+          ]
+        },
+        {
+          "surface": "マージする前にコンフリクトを直します。",
+          "reading": "まーじするまえにこんふりくとをなおします。",
+          "translation": "I will fix the conflict before merging.",
+          "segments": [
+            {
+              "surface": "マージする"
+            },
+            {
+              "surface": "前",
+              "reading": "まえ"
+            },
+            {
+              "surface": "にコンフリクトを"
+            },
+            {
+              "surface": "直",
+              "reading": "なお"
+            },
+            {
+              "surface": "します。"
+            }
+          ]
+        },
+        {
+          "surface": "スコープとパフォーマンスを確認します。",
+          "reading": "すこーぷとぱふぉーまんすをかくにんします。",
+          "translation": "I will check scope and performance.",
+          "segments": [
+            {
+              "surface": "スコープとパフォーマンスを"
+            },
+            {
+              "surface": "確認",
+              "reading": "かくにん"
+            },
+            {
+              "surface": "します。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewerType": "agent",
+    "reviewDate": "2026-12-11",
+    "reviewNote": "real-world-reading.md",
+    "provenance": "Independently authored practical Japanese reading exercises, notes, examples, options and feedback; standard Japanese technical loanwords, workplace expressions, and public signage vocabulary are linguistic facts.",
+    "rights": "publishable",
+    "rightsBasis": "Original agent-written prompts, examples, translations and explanations; no copied text, audio or third-party assets."
+  },
+  "reviewItems": [
+    {
+      "id": "review-rwk-deploy",
+      "targetKind": "exercise",
+      "targetId": "exercise-rwk-deploy",
+      "skill": "Read デプロイ (deploy)",
+      "direction": "katakana-to-reading"
+    },
+    {
+      "id": "review-rwk-refactor",
+      "targetKind": "exercise",
+      "targetId": "exercise-rwk-refactor",
+      "skill": "Read リファクタリング (refactoring)",
+      "direction": "katakana-to-reading"
+    },
+    {
+      "id": "review-rwk-merge",
+      "targetKind": "exercise",
+      "targetId": "exercise-rwk-merge",
+      "skill": "Read マージ (merge)",
+      "direction": "katakana-to-reading"
+    },
+    {
+      "id": "review-rwk-conflict",
+      "targetKind": "exercise",
+      "targetId": "exercise-rwk-conflict",
+      "skill": "Read コンフリクト (merge conflict)",
+      "direction": "katakana-to-reading"
+    },
+    {
+      "id": "review-rwk-scope",
+      "targetKind": "exercise",
+      "targetId": "exercise-rwk-scope",
+      "skill": "Read スコープ (scope)",
+      "direction": "katakana-to-reading"
+    },
+    {
+      "id": "review-rwk-review",
+      "targetKind": "exercise",
+      "targetId": "exercise-rwk-review",
+      "skill": "Read レビュー (code review)",
+      "direction": "katakana-to-reading"
+    },
+    {
+      "id": "review-rwk-staging",
+      "targetKind": "exercise",
+      "targetId": "exercise-rwk-staging",
+      "skill": "Read ステージング (staging environment)",
+      "direction": "katakana-to-reading"
+    },
+    {
+      "id": "review-rwk-rollback",
+      "targetKind": "exercise",
+      "targetId": "exercise-rwk-rollback",
+      "skill": "Read ロールバック (rollback)",
+      "direction": "katakana-to-reading"
+    },
+    {
+      "id": "review-rwk-perf",
+      "targetKind": "exercise",
+      "targetId": "exercise-rwk-perf",
+      "skill": "Read パフォーマンス (performance)",
+      "direction": "katakana-to-reading"
+    },
+    {
+      "id": "review-rwk-maint",
+      "targetKind": "exercise",
+      "targetId": "exercise-rwk-maint",
+      "skill": "Understand メンテナンス (maintenance)",
+      "direction": "katakana-to-meaning"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "exercise-rwk-deploy",
+      "type": "reading",
+      "prompt": "Read this katakana engineering word and type its sound in hiragana.",
+      "stimulus": {
+        "surface": "デプロイ",
+        "reading": "でぷろい",
+        "translation": "deploy"
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "でぷろい",
+            "reading": "でぷろい",
+            "translation": "deploy",
+            "romaji": "depuroi"
+          }
+        }
+      ],
+      "explanation": "デプロイ = でぷろい (deploy). Often used as デプロイする (to deploy)."
+    },
+    {
+      "id": "exercise-rwk-refactor",
+      "type": "reading",
+      "prompt": "Read this katakana engineering word and type its sound in hiragana.",
+      "stimulus": {
+        "surface": "リファクタリング",
+        "reading": "りふぁくたりんぐ",
+        "translation": "refactoring"
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "りふぁくたりんぐ",
+            "reading": "りふぁくたりんぐ",
+            "translation": "refactoring",
+            "romaji": "rifakutaringu"
+          }
+        }
+      ],
+      "explanation": "リファクタリング = りふぁくたりんぐ (refactoring). Note small ぁ in ファ."
+    },
+    {
+      "id": "exercise-rwk-merge",
+      "type": "reading",
+      "prompt": "Read this katakana engineering word and type its sound in hiragana.",
+      "stimulus": {
+        "surface": "マージ",
+        "reading": "まーじ",
+        "translation": "merge"
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "まーじ",
+            "reading": "まーじ",
+            "translation": "merge",
+            "romaji": "maaji"
+          }
+        }
+      ],
+      "explanation": "マージ = まーじ (merge). Keep the long vowel ー in the middle."
+    },
+    {
+      "id": "exercise-rwk-conflict",
+      "type": "reading",
+      "prompt": "Read this katakana engineering word and type its sound in hiragana.",
+      "stimulus": {
+        "surface": "コンフリクト",
+        "reading": "こんふりくと",
+        "translation": "merge conflict"
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "こんふりくと",
+            "reading": "こんふりくと",
+            "translation": "merge conflict",
+            "romaji": "konfurikuto"
+          }
+        }
+      ],
+      "explanation": "コンフリクト = こんふりくと (merge conflict)."
+    },
+    {
+      "id": "exercise-rwk-scope",
+      "type": "reading",
+      "prompt": "Read this katakana engineering word and type its sound in hiragana.",
+      "stimulus": {
+        "surface": "スコープ",
+        "reading": "すこーぷ",
+        "translation": "scope"
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "すこーぷ",
+            "reading": "すこーぷ",
+            "translation": "scope",
+            "romaji": "sukoopu"
+          }
+        }
+      ],
+      "explanation": "スコープ = すこーぷ (scope). Used in スコープ外 (out of scope)."
+    },
+    {
+      "id": "exercise-rwk-review",
+      "type": "reading",
+      "prompt": "Read this katakana engineering word and type its sound in hiragana.",
+      "stimulus": {
+        "surface": "レビュー",
+        "reading": "れびゅー",
+        "translation": "code review"
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "れびゅー",
+            "reading": "れびゅー",
+            "translation": "code review",
+            "romaji": "rebyuu"
+          }
+        }
+      ],
+      "explanation": "レビュー = れびゅー (review). Note small ゅ plus long vowel ー."
+    },
+    {
+      "id": "exercise-rwk-staging",
+      "type": "reading",
+      "prompt": "Read this katakana engineering word and type its sound in hiragana.",
+      "stimulus": {
+        "surface": "ステージング",
+        "reading": "すてーじんぐ",
+        "translation": "staging environment"
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "すてーじんぐ",
+            "reading": "すてーじんぐ",
+            "translation": "staging environment",
+            "romaji": "suteejingu"
+          }
+        }
+      ],
+      "explanation": "ステージング = すてーじんぐ (staging). Often paired with 環境 (environment)."
+    },
+    {
+      "id": "exercise-rwk-rollback",
+      "type": "reading",
+      "prompt": "Read this katakana engineering word and type its sound in hiragana.",
+      "stimulus": {
+        "surface": "ロールバック",
+        "reading": "ろーるばっく",
+        "translation": "rollback"
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "ろーるばっく",
+            "reading": "ろーるばっく",
+            "translation": "rollback",
+            "romaji": "roorubakku"
+          }
+        }
+      ],
+      "explanation": "ロールバック = ろーるばっく (rollback). Note both the long vowel ー and small っ."
+    },
+    {
+      "id": "exercise-rwk-perf",
+      "type": "reading",
+      "prompt": "Read this katakana engineering word and type its sound in hiragana.",
+      "stimulus": {
+        "surface": "パフォーマンス",
+        "reading": "ぱふぉーまんす",
+        "translation": "performance"
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "ぱふぉーまんす",
+            "reading": "ぱふぉーまんす",
+            "translation": "performance",
+            "romaji": "pafoomansu"
+          }
+        }
+      ],
+      "explanation": "パフォーマンス = ぱふぉーまんす (performance). Note small ぉ in フォ plus ー."
+    },
+    {
+      "id": "exercise-rwk-maint",
+      "type": "choice",
+      "prompt": "Your team announces \"深夜にメンテナンスを行います。\". What is メンテナンス?",
+      "options": [
+        {
+          "id": "option-rwk-maint-a",
+          "label": "Maintenance (scheduled downtime or upkeep)"
+        },
+        {
+          "id": "option-rwk-maint-b",
+          "label": "Load balancing across servers"
+        },
+        {
+          "id": "option-rwk-maint-c",
+          "label": "Branch deletion after release"
+        }
+      ],
+      "correctOptionId": "option-rwk-maint-a",
+      "explanation": "メンテナンス (めんてなんす) means maintenance."
+    }
+  ]
+}

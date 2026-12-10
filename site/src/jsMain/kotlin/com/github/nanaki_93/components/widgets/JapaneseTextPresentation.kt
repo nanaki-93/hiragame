@@ -1,10 +1,17 @@
 package com.github.nanaki_93.components.widgets
 
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.compositionLocalOf
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import com.github.nanaki_93.content.JapaneseText
 import com.github.nanaki_93.practice.AuthoredFeedback
 import com.github.nanaki_93.practice.ReadingExpectedAnswer
 import com.github.nanaki_93.progress.SavePreferences
+import org.jetbrains.compose.web.dom.Button
 import org.jetbrains.compose.web.dom.P
 import org.jetbrains.compose.web.dom.Span
 import org.jetbrains.compose.web.dom.TagElement
@@ -13,6 +20,11 @@ import org.w3c.dom.HTMLElement
 
 /** An unresolved answer-bearing stimulus or choice receives NO aids, regardless of preferences. */
 internal data class VisibleAids(val ruby: Boolean, val reading: String?, val meaning: String?, val romaji: String?)
+
+internal val LocalPeekableReadings = compositionLocalOf { false }
+
+internal fun hasPeekableReadings(text: JapaneseText, showRuby: Boolean, peekable: Boolean): Boolean =
+    !showRuby && peekable && text.segments.any { it.reading != null }
 
 internal fun visibleAids(text: JapaneseText, preferences: SavePreferences, answerHidden: Boolean): VisibleAids {
     if (answerHidden) return VisibleAids(false, null, null, null)
@@ -25,13 +37,47 @@ internal fun visibleAids(text: JapaneseText, preferences: SavePreferences, answe
 
 /** All authored content is emitted as escaped text nodes; only authored segments can become ruby. */
 @Composable
-internal fun JapanesePassage(text: JapaneseText, showRuby: Boolean, practiceTypography: Boolean = true) {
+internal fun JapanesePassage(
+    text: JapaneseText,
+    showRuby: Boolean,
+    practiceTypography: Boolean = true,
+    peekable: Boolean = LocalPeekableReadings.current,
+) {
+    val canPeek = hasPeekableReadings(text, showRuby, peekable)
+    var peeked by remember(text.surface) { mutableStateOf(emptySet<Int>()) }
     Span(attrs = {
         attr("lang", "ja")
         if (practiceTypography) classes("practice-japanese")
         style { property("overflow-wrap", "anywhere"); property("min-width", "0") }
     }) {
-        if (text.segments.isEmpty() || !showRuby) Text(text.surface)
+        if (canPeek && text.segments.isNotEmpty()) {
+            text.segments.forEachIndexed { index, segment ->
+                val reading = segment.reading
+                if (reading == null) {
+                    Text(segment.surface)
+                } else {
+                    val revealed = index in peeked
+                    Button(attrs = {
+                        attr("type", "button")
+                        classes("furigana-peek")
+                        attr("aria-expanded", "$revealed")
+                        attr("aria-label", "${segment.surface}: tap to ${if (revealed) "hide" else "show"} reading")
+                        onClick {
+                            peeked = if (revealed) peeked - index else peeked + index
+                        }
+                    }) {
+                        if (revealed) {
+                            TagElement<HTMLElement>("ruby", applyAttrs = null) {
+                                Text(segment.surface)
+                                TagElement<HTMLElement>("rt", applyAttrs = null) { Text(reading) }
+                            }
+                        } else {
+                            Text(segment.surface)
+                        }
+                    }
+                }
+            }
+        } else if (text.segments.isEmpty() || !showRuby) Text(text.surface)
         else for (segment in text.segments) {
             val reading = segment.reading
             if (reading == null) Text(segment.surface)
@@ -47,7 +93,12 @@ internal fun JapanesePassage(text: JapaneseText, showRuby: Boolean, practiceTypo
 @Composable
 internal fun JapaneseStudyText(text: JapaneseText, preferences: SavePreferences) {
     val aids = visibleAids(text, preferences, answerHidden = false)
-    P { JapanesePassage(text, aids.ruby) }
+    CompositionLocalProvider(LocalPeekableReadings provides true) {
+        P { JapanesePassage(text, aids.ruby) }
+    }
+    if (hasPeekableReadings(text, aids.ruby, peekable = true)) {
+        P(attrs = { classes("muted", "peek-hint") }) { Text("Tap underlined kanji to peek its reading.") }
+    }
     aids.reading?.let { P { Text("Reading: $it") } }
     aids.meaning?.let { P { Text("Meaning/gloss: $it") } }
     aids.romaji?.let { P { Text("Authored romaji: $it") } }
@@ -56,7 +107,9 @@ internal fun JapaneseStudyText(text: JapaneseText, preferences: SavePreferences)
 /** Feedback is not an optional hint: provide authored reading and meaning even with aids off. */
 @Composable
 internal fun JapaneseFeedbackText(text: JapaneseText, preferences: SavePreferences) {
-    P { JapanesePassage(text, showRuby = preferences.showReadings) }
+    CompositionLocalProvider(LocalPeekableReadings provides true) {
+        P { JapanesePassage(text, showRuby = preferences.showReadings) }
+    }
     P { Text("Reading: ${text.reading}") }
     text.translation?.let { P { Text("Meaning: $it") } }
     text.gloss?.let { P { Text("Gloss: $it") } }
@@ -67,11 +120,13 @@ internal fun JapaneseFeedbackText(text: JapaneseText, preferences: SavePreferenc
 @Composable
 internal fun PreviewJapaneseText(text: JapaneseText, preferences: SavePreferences) {
     val aids = visibleAids(text, preferences, answerHidden = false)
-    P(attrs = { style { property("overflow-wrap", "anywhere"); property("min-width", "0") } }) {
-        JapanesePassage(text, aids.ruby, practiceTypography = false)
+    CompositionLocalProvider(LocalPeekableReadings provides true) {
+        P(attrs = { style { property("overflow-wrap", "anywhere"); property("min-width", "0") } }) {
+            JapanesePassage(text, aids.ruby, practiceTypography = false)
+        }
     }
     aids.reading?.let { P { Text("Reading: $it") } }
-    aids.meaning?.let { P { Text("Meaning: $it") } }
+    aids.meaning?.let { P { Text("Meaning/gloss: $it") } }
     aids.romaji?.let { P { Text("Authored romaji: $it") } }
     text.context?.let { P { Text("Context: $it") } }
     text.register?.let { P { Text("Register: $it") } }

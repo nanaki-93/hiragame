@@ -226,7 +226,7 @@ class LocalPracticeCoordinatorTest {
         val ready = assertIs<LocalPracticeState.Ready>(coordinator.state.value)
         assertTrue(progress.state.value.snapshot.practiceProgress.isEmpty())
         val groups = practiceTopicGroups(ready.content)
-        assertEquals(listOf("kana-foundations", "katakana-foundations", "beginner-grammar", "kanji-starter", "foundational-vocabulary"),
+        assertEquals(listOf("kana-foundations", "katakana-foundations", "beginner-grammar", "kanji-starter", "foundational-vocabulary", "real-world-reading"),
             groups.map { it.topic.id }) // lesson-only topic has no practice disclosure
         // Every set appears once; within a topic, catalog (path) order is kept even when the path interleaves topics.
         assertEquals(ready.availablePracticeSets.keys, groups.flatMap { it.sets }.map { it.id }.toSet())

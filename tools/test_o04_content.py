@@ -20,7 +20,7 @@ class CurriculumExpansionTest(unittest.TestCase):
         for index, slug in enumerate(SLUGS):
             with self.subTest(slug=slug):
                 doc = json.loads((CONTENT / entries["lesson-" + slug]["path"]).read_text())
-                self.assertEqual(13, doc["contentVersion"])
+                self.assertEqual(14, doc["contentVersion"])
                 self.assertEqual(doc["communicationGoal"], topics[doc["topicId"]]["description"])
                 self.assertLessEqual(doc["durationMinutes"], 10)
                 self.assertEqual(6, len(doc["dialogue"]["turns"]))

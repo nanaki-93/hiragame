@@ -100,7 +100,7 @@ class TopicCatalogIntegrationTest {
 
     @Test fun canonicalObjectivesRemainSelectableAndMetadataComesFromValidatedDocuments() = runTest {
         val content = loaded()
-        assertEquals(13, content.catalog.contentVersion)
+        assertEquals(14, content.catalog.contentVersion)
         assertEquals(starterIds + seedId, content.lessons.keys.toList().take(6))
         val progress = owner(MemoryProgressStore())
         try {
@@ -178,7 +178,7 @@ class TopicCatalogIntegrationTest {
             malformedManifest.load(); runCurrent()
             assertIs<LocalCatalogState.Error>(malformedManifest.state.value)
         } finally { malformedManifest.dispose() }
-        val wrongVersion = canonical(path(seedId)).replace("\"contentVersion\": 13", "\"contentVersion\": 2")
+        val wrongVersion = canonical(path(seedId)).replace("\"contentVersion\": 14", "\"contentVersion\": 2")
         val invalid = source(overrides = mapOf(path(seedId) to wrongVersion))
         assertEquals(path(seedId), assertIs<BundledContentException>(runCatching {
             BundledContentLoader(invalid).load()

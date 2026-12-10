@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "contentVersion": 13,
+  "contentVersion": 14,
   "topics": [
     {
       "id": "kana-foundations",
@@ -116,6 +116,11 @@
       "id": "life-clinic-pharmacy",
       "title": "Clinic and pharmacy visits",
       "description": "Describe a basic symptom at a clinic reception and confirm medicine timing at a pharmacy in an illustrative exchange."
+    },
+    {
+      "id": "real-world-reading",
+      "title": "Real-world Japan & tech reading",
+      "description": "Katakana tech loanwords, Japanese Slack and PR comments, and everyday signs from shops, stations and clinics."
     }
   ],
   "entries": [
@@ -838,6 +843,24 @@
       "topicId": "life-clinic-pharmacy",
       "kind": "lesson",
       "path": "lessons/lesson-clinic-pharmacy.json"
+    },
+    {
+      "id": "practice-real-world-katakana-tech",
+      "kind": "practice",
+      "topicId": "real-world-reading",
+      "path": "practice/real-world-katakana-tech.json"
+    },
+    {
+      "id": "practice-real-world-slack-pr",
+      "kind": "practice",
+      "topicId": "real-world-reading",
+      "path": "practice/real-world-slack-pr.json"
+    },
+    {
+      "id": "practice-real-world-daily-signs",
+      "kind": "practice",
+      "topicId": "real-world-reading",
+      "path": "practice/real-world-daily-signs.json"
     }
   ]
 }

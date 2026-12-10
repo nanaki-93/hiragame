@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "contentVersion": 13,
+  "contentVersion": 14,
   "id": "practice-kana-a-i",
   "topicId": "kana-foundations",
   "title": "Romaji beginner option: あ and い",
@@ -67,7 +67,10 @@
       },
       "answerRepresentation": "romaji",
       "acceptedAnswers": [
-        { "type": "romaji", "text": "i" }
+        {
+          "type": "romaji",
+          "text": "i"
+        }
       ],
       "explanation": "The basic reading of い is い, written i in romaji here."
     }

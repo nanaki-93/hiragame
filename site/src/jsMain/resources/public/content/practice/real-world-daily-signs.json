@@ -1,0 +1,429 @@
+{
+  "formatVersion": 1,
+  "contentVersion": 14,
+  "id": "practice-real-world-daily-signs",
+  "topicId": "real-world-reading",
+  "title": "Daily Japan signs · Shops, trains & clinics",
+  "description": "Recognise eight kanji signs and labels you see every day in supermarkets, konbini, stations and clinics.",
+  "grammarNotes": [
+    {
+      "id": "note-rwd-signs",
+      "explanation": "Public signs in Japan pack key information into 2–4 kanji compounds: tax status (税込), discounts (半額), expiry dates (賞味期限), train stopping patterns (各駅停車), and reception desks (受付).",
+      "examples": [
+        {
+          "surface": "このお弁当は半額です。",
+          "reading": "このおべんとうははんがくです。",
+          "translation": "This bento is half price.",
+          "segments": [
+            {
+              "surface": "このお"
+            },
+            {
+              "surface": "弁当",
+              "reading": "べんとう"
+            },
+            {
+              "surface": "は"
+            },
+            {
+              "surface": "半額",
+              "reading": "はんがく"
+            },
+            {
+              "surface": "です。"
+            }
+          ]
+        },
+        {
+          "surface": "次の電車は各駅停車です。",
+          "reading": "つぎのでんしゃはかくえきていしゃです。",
+          "translation": "The next train is a local train.",
+          "segments": [
+            {
+              "surface": "次",
+              "reading": "つぎ"
+            },
+            {
+              "surface": "の"
+            },
+            {
+              "surface": "電車",
+              "reading": "でんしゃ"
+            },
+            {
+              "surface": "は"
+            },
+            {
+              "surface": "各駅停車",
+              "reading": "かくえきていしゃ"
+            },
+            {
+              "surface": "です。"
+            }
+          ]
+        },
+        {
+          "surface": "二階で乗り換えができます。",
+          "reading": "にかいでのりかえができます。",
+          "translation": "You can transfer on the second floor.",
+          "segments": [
+            {
+              "surface": "二階",
+              "reading": "にかい"
+            },
+            {
+              "surface": "で"
+            },
+            {
+              "surface": "乗",
+              "reading": "の"
+            },
+            {
+              "surface": "り"
+            },
+            {
+              "surface": "換",
+              "reading": "か"
+            },
+            {
+              "surface": "えができます。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewerType": "agent",
+    "reviewDate": "2026-12-11",
+    "reviewNote": "real-world-reading.md",
+    "provenance": "Independently authored practical Japanese reading exercises, notes, examples, options and feedback; standard Japanese technical loanwords, workplace expressions, and public signage vocabulary are linguistic facts.",
+    "rights": "publishable",
+    "rightsBasis": "Original agent-written prompts, examples, translations and explanations; no copied text, audio or third-party assets."
+  },
+  "reviewItems": [
+    {
+      "id": "review-rwd-zeikomi",
+      "targetKind": "exercise",
+      "targetId": "exercise-rwd-zeikomi",
+      "skill": "Read 税込 (tax included)",
+      "direction": "kanji-to-reading"
+    },
+    {
+      "id": "review-rwd-hangaku",
+      "targetKind": "exercise",
+      "targetId": "exercise-rwd-hangaku",
+      "skill": "Read 半額 (half price)",
+      "direction": "kanji-to-reading"
+    },
+    {
+      "id": "review-rwd-shoumi",
+      "targetKind": "exercise",
+      "targetId": "exercise-rwd-shoumi",
+      "skill": "Read 賞味期限 (best-before date)",
+      "direction": "kanji-to-reading"
+    },
+    {
+      "id": "review-rwd-eigyou",
+      "targetKind": "exercise",
+      "targetId": "exercise-rwd-eigyou",
+      "skill": "Read 営業中 (open for business)",
+      "direction": "kanji-to-reading"
+    },
+    {
+      "id": "review-rwd-kinen",
+      "targetKind": "exercise",
+      "targetId": "exercise-rwd-kinen",
+      "skill": "Read 禁煙 (no smoking)",
+      "direction": "kanji-to-reading"
+    },
+    {
+      "id": "review-rwd-kakueki",
+      "targetKind": "exercise",
+      "targetId": "exercise-rwd-kakueki",
+      "skill": "Recognise 各駅停車 (local train)",
+      "direction": "sign-to-meaning"
+    },
+    {
+      "id": "review-rwd-norikae",
+      "targetKind": "exercise",
+      "targetId": "exercise-rwd-norikae",
+      "skill": "Read 乗り換え (transfer)",
+      "direction": "kanji-to-reading"
+    },
+    {
+      "id": "review-rwd-uketsuke",
+      "targetKind": "exercise",
+      "targetId": "exercise-rwd-uketsuke",
+      "skill": "Read 受付 (reception)",
+      "direction": "kanji-to-reading"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "exercise-rwd-zeikomi",
+      "type": "reading",
+      "prompt": "Read this price-tag label in hiragana.",
+      "stimulus": {
+        "surface": "税込",
+        "reading": "ぜいこみ",
+        "translation": "tax included",
+        "segments": [
+          {
+            "surface": "税込",
+            "reading": "ぜいこみ"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "ぜいこみ",
+            "reading": "ぜいこみ",
+            "translation": "tax included",
+            "romaji": "zeikomi"
+          }
+        }
+      ],
+      "explanation": "税込 (ぜいこみ) means consumption tax is already included in the displayed price."
+    },
+    {
+      "id": "exercise-rwd-hangaku",
+      "type": "reading",
+      "prompt": "Read this supermarket sticker in hiragana.",
+      "stimulus": {
+        "surface": "半額",
+        "reading": "はんがく",
+        "translation": "half price",
+        "segments": [
+          {
+            "surface": "半額",
+            "reading": "はんがく"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "はんがく",
+            "reading": "はんがく",
+            "translation": "half price",
+            "romaji": "hangaku"
+          }
+        }
+      ],
+      "explanation": "半額 (はんがく) means 50% off (half price)."
+    },
+    {
+      "id": "exercise-rwd-shoumi",
+      "type": "reading",
+      "prompt": "Read this food-package label in hiragana.",
+      "stimulus": {
+        "surface": "賞味期限",
+        "reading": "しょうみきげん",
+        "translation": "best-before date",
+        "segments": [
+          {
+            "surface": "賞味期限",
+            "reading": "しょうみきげん"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "しょうみきげん",
+            "reading": "しょうみきげん",
+            "translation": "best-before date",
+            "romaji": "shoumi kigen"
+          }
+        }
+      ],
+      "explanation": "賞味期限 (しょうみきげん) is the best-before date on packaged food."
+    },
+    {
+      "id": "exercise-rwd-eigyou",
+      "type": "reading",
+      "prompt": "Read this shop-door sign in hiragana.",
+      "stimulus": {
+        "surface": "営業中",
+        "reading": "えいぎょうちゅう",
+        "translation": "open for business",
+        "segments": [
+          {
+            "surface": "営業中",
+            "reading": "えいぎょうちゅう"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "えいぎょうちゅう",
+            "reading": "えいぎょうちゅう",
+            "translation": "open for business",
+            "romaji": "eigyouchuu"
+          }
+        }
+      ],
+      "explanation": "営業中 (えいぎょうちゅう) means currently open (opposite of 準備中, preparing/closed)."
+    },
+    {
+      "id": "exercise-rwd-kinen",
+      "type": "reading",
+      "prompt": "Read this restaurant/building sign in hiragana.",
+      "stimulus": {
+        "surface": "禁煙",
+        "reading": "きんえん",
+        "translation": "no smoking",
+        "segments": [
+          {
+            "surface": "禁煙",
+            "reading": "きんえん"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "きんえん",
+            "reading": "きんえん",
+            "translation": "no smoking",
+            "romaji": "kinen"
+          }
+        }
+      ],
+      "explanation": "禁煙 (きんえん) means non-smoking / no smoking."
+    },
+    {
+      "id": "exercise-rwd-kakueki",
+      "type": "choice",
+      "prompt": "On a train platform sign, which one stops at every station (local train)?",
+      "options": [
+        {
+          "id": "option-rwd-kakueki-a",
+          "text": {
+            "surface": "各駅停車",
+            "reading": "かくえきていしゃ",
+            "translation": "local train (stops at every station)",
+            "segments": [
+              {
+                "surface": "各駅停車",
+                "reading": "かくえきていしゃ"
+              }
+            ]
+          }
+        },
+        {
+          "id": "option-rwd-kakueki-b",
+          "text": {
+            "surface": "急行",
+            "reading": "きゅうこう",
+            "translation": "express train",
+            "segments": [
+              {
+                "surface": "急行",
+                "reading": "きゅうこう"
+              }
+            ]
+          }
+        },
+        {
+          "id": "option-rwd-kakueki-c",
+          "text": {
+            "surface": "回送",
+            "reading": "かいそう",
+            "translation": "out of service / deadhead train",
+            "segments": [
+              {
+                "surface": "回送",
+                "reading": "かいそう"
+              }
+            ]
+          }
+        }
+      ],
+      "correctOptionId": "option-rwd-kakueki-a",
+      "explanation": "各駅停車 (かくえきていしゃ) stops at every station; 急行 skips stations and 回送 does not carry passengers."
+    },
+    {
+      "id": "exercise-rwd-norikae",
+      "type": "reading",
+      "prompt": "Read this station sign in hiragana.",
+      "stimulus": {
+        "surface": "乗り換え",
+        "reading": "のりかえ",
+        "translation": "train transfer",
+        "segments": [
+          {
+            "surface": "乗",
+            "reading": "の"
+          },
+          {
+            "surface": "り"
+          },
+          {
+            "surface": "換",
+            "reading": "か"
+          },
+          {
+            "surface": "え"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "のりかえ",
+            "reading": "のりかえ",
+            "translation": "train transfer",
+            "romaji": "norikae"
+          }
+        }
+      ],
+      "explanation": "乗り換え (のりかえ) points toward connecting train lines."
+    },
+    {
+      "id": "exercise-rwd-uketsuke",
+      "type": "reading",
+      "prompt": "Read this clinic/office sign in hiragana.",
+      "stimulus": {
+        "surface": "受付",
+        "reading": "うけつけ",
+        "translation": "reception / check-in desk",
+        "segments": [
+          {
+            "surface": "受付",
+            "reading": "うけつけ"
+          }
+        ]
+      },
+      "answerRepresentation": "kana",
+      "acceptedAnswers": [
+        {
+          "type": "kana",
+          "text": {
+            "surface": "うけつけ",
+            "reading": "うけつけ",
+            "translation": "reception / check-in desk",
+            "romaji": "uketsuke"
+          }
+        }
+      ],
+      "explanation": "受付 (うけつけ) is the reception or check-in counter at a clinic, ward office, or company building."
+    }
+  ]
+}
