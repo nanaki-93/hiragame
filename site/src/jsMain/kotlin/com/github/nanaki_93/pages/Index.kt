@@ -146,7 +146,10 @@ fun HomePage() {
                         }
                     }
                     StudyFold("Long-term study plan") { RoadToJapanPlan(plan.stage) }
-                    StudyFold("Study desk · kana, grammar and phrases") { ZeroBeginnerReferenceDesk() }
+                    StudyFold("Study desk · kana, grammar and phrases") {
+                        com.github.nanaki_93.components.widgets.StudyCompanionLink()
+                        ZeroBeginnerReferenceDesk()
+                    }
                     val checkpoints = coordinator.savedCheckpoints()
                     // The saved record is never replaced just because a set or exercise is missing.
                     for ((setId, resolution) in checkpoints) {

@@ -575,3 +575,7 @@ main section.daily-plan { padding: clamp(16px, 3vw, 28px); }
 
 .plan-offline { display: flex; align-items: center; flex-wrap: wrap; column-gap: 8px; font-size: 13px; color: var(--color-text-secondary); }
 .plan-offline a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: underline; }
+
+.companion-settings { margin-top: 20px; overflow-wrap: anywhere; }
+.companion-settings summary { padding-block: 14px; cursor: pointer; font-weight: 600; }
+#companion-url { width: 100%; padding: 12px; min-height: 46px; font-size: 16px; border: 1px solid var(--color-border); border-radius: 8px; color: var(--color-text-primary); background: var(--color-bg-primary); }

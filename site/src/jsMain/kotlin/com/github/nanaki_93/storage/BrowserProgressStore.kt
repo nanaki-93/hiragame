@@ -77,7 +77,7 @@ private fun classifyStorageFailure(error: Throwable): StoreFailure = when (error
     else -> StoreFailure.OTHER
 }
 
-private object WindowStoragePlatform : BrowserStoragePlatform {
+internal object WindowStoragePlatform : BrowserStoragePlatform {
     override fun acquire(): BrowserStorageArea {
         val browser: dynamic = js("window")
         val storage: dynamic = browser.localStorage // acquisition itself can throw SecurityError

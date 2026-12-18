@@ -16,5 +16,6 @@ fun SettingsPage() {
         SavePreferencesSection(LocalProgress.current)
         com.github.nanaki_93.components.widgets.PersonalGlossary(LocalProgress.current)
         com.github.nanaki_93.offline.OfflineStatus(controls = true)
+        com.github.nanaki_93.components.widgets.StudyCompanionSettings()
     }
 }
