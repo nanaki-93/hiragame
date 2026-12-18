@@ -10,6 +10,8 @@ import com.github.nanaki_93.content.BrowserContentTextSource
 import com.github.nanaki_93.content.BrowserFetchTransport
 import com.github.nanaki_93.content.BundledContentLoader
 import com.github.nanaki_93.content.StudyContent
+import com.github.nanaki_93.pages.LessonBrowser
+import com.github.nanaki_93.pages.LocalLessonBrowser
 import com.github.nanaki_93.content.loadStudyPack
 import androidx.compose.runtime.staticCompositionLocalOf
 import com.varabyte.kobweb.compose.ui.Modifier
@@ -89,7 +91,10 @@ fun AppEntry(content: @Composable () -> Unit) {
                 }
             }
         }
-        CompositionLocalProvider(LocalProgress provides owner, LocalStudyContent provides study) {
+        val browser = remember { LessonBrowser() }
+        CompositionLocalProvider(
+            LocalProgress provides owner, LocalStudyContent provides study, LocalLessonBrowser provides browser,
+        ) {
             val mode = ColorMode.current
             SideEffect {
                 kotlinx.browser.document.documentElement?.setAttribute("data-theme", if (mode == ColorMode.DARK) "dark" else "light")

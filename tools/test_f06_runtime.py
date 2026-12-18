@@ -46,8 +46,14 @@ class TopicsNavigationTests(unittest.TestCase):
 
     def test_catalog_controls_and_cards_are_read_only_and_view_local(self):
         topics = (PAGES / 'Topics.kt').read_text(encoding='utf-8')
+        browser = (PAGES / 'LessonBrowser.kt').read_text(encoding='utf-8')
         for local in ('topicId', 'beginnerPath', 'selectedLessonId', 'area', 'query'):
-            self.assertRegex(topics, rf'var {local} by remember \{{ mutableStateOf(?:<[^>]+>)?\(')
+            field = 'preview' if local == 'selectedLessonId' else local
+            self.assertIn(f'var {local} by browser.{field}', topics)
+            self.assertIn(f'val {field} = mutableStateOf', browser)
+        self.assertIn('RestoreLessonPosition(browser, selectedLessonId)', topics)
+        self.assertNotIn('localStorage', browser)
+        self.assertIn('window.removeEventListener("scroll", scroll)', browser)
         self.assertIn('view.topics', topics)
         self.assertIn('view.cards', topics)
         self.assertIn('view.beginnerPathCards', topics)

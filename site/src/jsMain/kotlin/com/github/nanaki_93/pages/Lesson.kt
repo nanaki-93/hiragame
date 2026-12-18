@@ -85,10 +85,16 @@ private val LESSON_ID = Regex("[A-Za-z0-9][A-Za-z0-9_-]*")
 @Composable
 fun LessonPage() {
     val lessonId = requestedLessonId()
+    val browser = LocalLessonBrowser.current
+    // The lesson's return link leads straight to the list that launched it, even via Preview.
+    androidx.compose.runtime.SideEffect {
+        browser.preview.value = null
+        browser.previewY = null
+    }
     Main(attrs = { classes("learning-page", "lesson-page") }) {
         Div(attrs = { classes("lesson-page-heading") }) {
             Span(attrs = { classes("eyebrow") }) { Text("READ · PRACTISE · SPEAK") }
-            Link(path = "/topics") { Text("← All lessons") }
+            Link(path = "/topics") { Text("← Back to lessons") }
         }
         H1 { Text("Learn in context.") }
         if (lessonId == null) Section {

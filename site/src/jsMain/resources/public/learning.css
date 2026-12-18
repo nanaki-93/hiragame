@@ -17,6 +17,8 @@
   --shadow-md: 0 8px 24px #00000018;
 }
 *, *::before, *::after { box-sizing: border-box; }
+/* Restore a lesson list or follow the on-screen keyboard without animating through unrelated content. */
+html:has(.catalog-page, .practice-answer) { scroll-behavior: auto !important; }
 html { background: var(--color-bg-primary); color: var(--color-text-primary); -webkit-font-smoothing: antialiased; scroll-padding-top: 110px; }
 body { margin: 0; font-family: var(--font-ui); font-size: 1rem; line-height: 1.65; background: var(--color-bg-primary); }
 ::selection { background: var(--color-accent-muted); color: var(--color-text-primary); }

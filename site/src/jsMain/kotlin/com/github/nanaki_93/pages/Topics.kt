@@ -3,6 +3,7 @@ package com.github.nanaki_93.pages
 import com.github.nanaki_93.LocalStudyContent
 
 import androidx.compose.runtime.Composable
+import org.w3c.dom.events.Event
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
@@ -64,11 +65,12 @@ fun TopicsPage() {
     val coordinator = remember(study, scope) { LocalCatalogCoordinator(scope, study::load) }
     val state by coordinator.state.collectAsState()
     val saved by progress.state.collectAsState()
-    var topicId by remember { mutableStateOf<String?>(null) }
-    var beginnerPath by remember { mutableStateOf(false) }
-    var area by remember { mutableStateOf("all") }
-    var query by remember { mutableStateOf("") }
-    var selectedLessonId by remember { mutableStateOf<String?>(null) }
+    val browser = LocalLessonBrowser.current
+    var topicId by browser.topicId
+    var beginnerPath by browser.beginnerPath
+    var area by browser.area
+    var query by browser.query
+    var selectedLessonId by browser.preview
     var supportNotice by remember { mutableStateOf<String?>(null) }
 
     DisposableEffect(coordinator) {
@@ -95,6 +97,7 @@ fun TopicsPage() {
                 PrimaryButton("Retry loading", onClick = coordinator::retryLoad)
             }
             is LocalCatalogState.Ready -> {
+                RestoreLessonPosition(browser, selectedLessonId)
                 val view = projectLessonCatalog(current.content.catalog, current.content.lessons,
                     saved.snapshot, CatalogViewOptions(topicId, beginnerPath))
                 val allCards = view.topics.flatMap { it.cards }
@@ -129,7 +132,15 @@ fun TopicsPage() {
                             })
                         }
                     }
-                    TagElement<HTMLElement>("details", applyAttrs = { classes("catalog-options") }) {
+                    TagElement<HTMLElement>("details", applyAttrs = {
+                        classes("catalog-options")
+                        ref { options ->
+                            options.asDynamic().open = browser.optionsOpen
+                            val toggle: (Event) -> Unit = { browser.optionsOpen = options.hasAttribute("open") }
+                            options.addEventListener("toggle", toggle)
+                            onDispose { options.removeEventListener("toggle", toggle) }
+                        }
+                    }) {
                         TagElement<HTMLElement>("summary", applyAttrs = {}) { Text("More study options") }
                         Div(attrs = { classes("catalog-options-fields") }) {
                             Label(attrs = { attr("for", "lesson-topic") }) { Text("Topic") }
@@ -176,6 +187,8 @@ fun TopicsPage() {
                     }
                     Div(attrs = { classes("lesson-grid") }) {
                         for (card in matching) LessonCatalogCard(card) {
+                            browser.listY = kotlinx.browser.window.scrollY
+                            browser.previewY = null
                             selectedLessonId = card.lessonId; supportNotice = null
                         }
                     }
