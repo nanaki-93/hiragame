@@ -5,7 +5,10 @@ const fs = require('node:fs');
 const crypto = require('node:crypto');
 const payloads = new Map([
   ['/hiragame/index.html', '<html>shell</html>'],
-  ['/hiragame/content/catalog.json', '{"version":1}'],
+  ['/hiragame/study-pack.json', '{"catalog.json":"{}"}'],
+  ['/hiragame/learning.css', 'styles'],
+  ['/hiragame/tokens.css', 'tokens'],
+  ['/hiragame/hiragame.js', 'script'],
   ['/hiragame/content/audio/one.mp3', 'recording fixture']
 ]);
 const assets = [...payloads].map(([url, body]) => ({url, sha256: crypto.createHash('sha256').update(body).digest('hex')}));
@@ -39,19 +42,33 @@ function setup() {
 function request(path, mode='same-origin') { return { url: 'https://example.test'+path, method:'GET', mode }; }
 (async () => {
   const app = setup(); app.stores.set('unrelated-cache', new Map()); app.stores.set('hiragame-release-old', new Map());
+  const fetchFixture = app.context.fetch;
+  let inFlight = 0, peak = 0;
+  app.context.fetch = async (...args) => {
+    peak = Math.max(peak, ++inFlight);
+    await new Promise(setImmediate);
+    try { return await fetchFixture(...args); } finally { inFlight--; }
+  };
   await app.run('installRelease()');
-  assert.equal(app.stores.get('hiragame-release-test').size, 3);
+  assert.equal(peak, 4);
+  assert.equal(app.stores.get('hiragame-release-test').size, payloads.size);
+  app.context.req = request('/hiragame/study-pack.json');
+  assert.equal(await (await app.run('cachedResponse(req)')).text(), payloads.get('/hiragame/study-pack.json'));
+  app.fail('/hiragame/study-pack.json');
+  await assert.rejects(app.run('installRelease(true)'));
+  assert.equal(inFlight, 0);
+  assert.equal(app.stores.get('hiragame-release-test').size, payloads.size);
   app.context.req = request('/hiragame/lesson?lessonId=one','navigate');
   assert.equal(await (await app.run('cachedResponse(req)')).text(), '<html>shell</html>');
   app.context.req = request('/hiragame/content/audio/one.mp3'); app.fail('/hiragame/content/audio/one.mp3');
   assert.equal(await (await app.run('cachedResponse(req)')).text(), 'recording fixture');
   app.context.req = request('/hiragame/content/audio/missing.mp3'); assert.equal((await app.run('cachedResponse(req)')).status,404);
   app.context.req = request('/hiragame/missing.js','navigate'); assert.equal((await app.run('cachedResponse(req)')).status,404);
-  app.stores.get('hiragame-release-test').delete('/hiragame/content/catalog.json');
-  app.context.req = request('/hiragame/content/catalog.json'); assert.equal((await app.run('cachedResponse(req)')).status,503);
+  app.stores.get('hiragame-release-test').delete('/hiragame/study-pack.json');
+  app.context.req = request('/hiragame/study-pack.json'); assert.equal((await app.run('cachedResponse(req)')).status,503);
   app.context.req = {url:'https://third.party/api', method:'GET'}; assert.equal(app.run('requestKind(req)'), 'network');
   await app.run('cleanOldCaches()'); assert(app.stores.has('unrelated-cache')); assert(!app.stores.has('hiragame-release-old'));
-  const partial = setup(); partial.stores.set('hiragame-release-old', new Map()); partial.fail('/hiragame/content/catalog.json');
+  const partial = setup(); partial.stores.set('hiragame-release-old', new Map()); partial.fail('/hiragame/study-pack.json');
   await assert.rejects(partial.run('installRelease()')); assert(!partial.stores.has('hiragame-release-test')); assert(partial.stores.has('hiragame-release-old'));
   const changed = setup(); changed.context.fetch = async () => new Response('wrong release'); await assert.rejects(changed.run('installRelease()'));
   const update = setup(); let vote = false;

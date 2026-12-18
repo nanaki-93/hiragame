@@ -20,14 +20,28 @@ async function digest(bytes) {
 }
 async function installRelease(preserveExisting = false) {
   const cache = await caches.open(CACHE);
-  try {
-    for (const asset of ASSETS) {
-      const url = new URL(asset.url, self.location.origin);
-      if (!owned(url) || url.search || url.hash) throw new Error('Unowned precache asset');
-      const response = await fetch(url.href, { cache: 'no-store', credentials: 'same-origin' });
-      if (!response.ok || response.redirected || await digest(await response.clone().arrayBuffer()) !== asset.sha256) throw new Error('Incomplete release');
-      await cache.put(asset.url, response);
+  // Limit concurrent downloads, including repairs. Settle every writer before removing a partial cache.
+  let cursor = 0;
+  let failed = false;
+  async function worker() {
+    while (!failed && cursor < ASSETS.length) {
+      const asset = ASSETS[cursor++];
+      try {
+        const url = new URL(asset.url, self.location.origin);
+        if (!owned(url) || url.search || url.hash) throw new Error('Unowned precache asset');
+        const response = await fetch(url.href, { cache: 'no-store', credentials: 'same-origin' });
+        if (!response.ok || response.redirected || await digest(await response.clone().arrayBuffer()) !== asset.sha256) throw new Error('Incomplete release');
+        await cache.put(asset.url, response);
+      } catch (error) {
+        failed = true;
+        throw error;
+      }
     }
+  }
+  try {
+    const results = await Promise.allSettled(Array.from({ length: Math.min(4, ASSETS.length) }, worker));
+    const failure = results.find(result => result.status === 'rejected');
+    if (failure) throw failure.reason;
   } catch (error) {
     if (!preserveExisting) await caches.delete(CACHE);
     throw error;
