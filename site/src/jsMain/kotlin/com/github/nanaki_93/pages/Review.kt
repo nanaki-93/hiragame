@@ -98,7 +98,7 @@ fun ReviewPage() {
             error != null -> { P { Text(error!!) }; PrimaryButton("Retry content", onClick = { load++ }) }
             data == null -> P { Text("Loading reviewed phrases…") }
             else -> {
-                val now = kotlin.js.Date.now().toLong()
+                val now = if (session == null) studyTime(saved.snapshot) else kotlin.js.Date.now().toLong()
                 val cards = eligibleReviewCards(data.lessons.values, data.practiceSets.values, saved.snapshot)
                 val due = reviewDueCount(cards, saved.snapshot, now)
                 if (session == null) Div(attrs = { classes("review-stats") }) {

@@ -6,12 +6,36 @@ import com.github.nanaki_93.storage.PersistenceStatus
 import com.github.nanaki_93.components.widgets.*
 import org.jetbrains.compose.web.dom.*
 import kotlinx.browser.window
+import kotlinx.browser.document
+import org.w3c.dom.events.Event
 
 /** Activity state is runtime-only and starts conservatively until the owner is hydrated. */
 @Composable
 fun SessionActivity(active: Boolean) {
     SideEffect { window.asDynamic().hiragameSessionActive = active }
     DisposableEffect(Unit) { onDispose { window.asDynamic().hiragameSessionActive = false } }
+    if (active) DisposableEffect(Unit) {
+        // Preserve the live composition (including any draft). Never put answers into storage.
+        var position: Double? = null
+        var frame = 0
+        val visibility: (Event) -> Unit = {
+            window.cancelAnimationFrame(frame)
+            if (document.asDynamic().hidden == true) position = window.scrollY
+            else position?.let { y ->
+                frame = window.requestAnimationFrame {
+                    if (window.scrollY != y) window.scrollTo(0.0, y)
+                    position = null
+                }
+            }
+        }
+        document.addEventListener("visibilitychange", visibility)
+        window.addEventListener("pageshow", visibility)
+        onDispose {
+            window.cancelAnimationFrame(frame)
+            document.removeEventListener("visibilitychange", visibility)
+            window.removeEventListener("pageshow", visibility)
+        }
+    }
 }
 
 @Composable

@@ -19,6 +19,7 @@ import com.github.nanaki_93.components.widgets.StudyWelcome
 import com.github.nanaki_93.components.widgets.DailyPlanSection
 import com.github.nanaki_93.components.widgets.RoadToJapanPlan
 import com.github.nanaki_93.components.widgets.todayWindow
+import com.github.nanaki_93.components.widgets.studyTime
 import com.github.nanaki_93.content.projectDailyPlan
 import com.github.nanaki_93.components.widgets.PrimaryButton
 import com.github.nanaki_93.components.widgets.ZeroBeginnerReferenceDesk
@@ -129,11 +130,12 @@ fun HomePage() {
                     val reviewCards = com.github.nanaki_93.review.eligibleReviewCards(
                         current.content.lessons.values, current.content.practiceSets.values, saved.snapshot,
                     )
-                    val dueCount = com.github.nanaki_93.review.reviewDueCount(reviewCards, saved.snapshot, kotlin.js.Date.now().toLong())
+                    val now = studyTime(saved.snapshot)
+                    val dueCount = com.github.nanaki_93.review.reviewDueCount(reviewCards, saved.snapshot, now)
                     val newCount = reviewCards.count { card -> saved.snapshot.reviewItems.none { it.itemId == card.item.id } }
                     val plan = projectDailyPlan(
                         current.content.catalog, current.availablePracticeSets, current.content.lessons, saved.snapshot,
-                        todayWindow(), dueCount, newCount,
+                        todayWindow(now), dueCount, newCount,
                     )
                     DailyPlanSection(plan, roadmap) { setId, resumable ->
                         if (resumable) coordinator.resume(setId) else coordinator.start(setId)
