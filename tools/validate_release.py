@@ -7,7 +7,7 @@ import re
 import struct
 from pathlib import Path
 from urllib.parse import urlsplit
-from build_offline import ROOT, ROUTES
+from build_offline import ROOT, ROUTES, study_documents
 
 
 def validate(artifact, hosting=None):
@@ -17,6 +17,10 @@ def validate(artifact, hosting=None):
         metadata = json.loads((owned / 'precache.json').read_text())
         if metadata['routes'] != ROUTES: errors.append('Release routes differ from supported routes')
         expected = {('/hiragame/' + p.relative_to(owned).as_posix()) for p in owned.rglob('*') if p.is_file() and p.name not in ('sw.js', 'precache.json') and p.suffix != '.map'}
+        docs = study_documents(owned)
+        if json.loads((owned / 'study-pack.json').read_text(encoding='utf-8')) != docs:
+            errors.append('Study pack mismatch with published documents')
+        expected -= {'/hiragame/content/' + name for name in docs}
         urls = [a['url'] for a in metadata['assets']]
         if len(urls) != len(set(urls)) or set(urls) != expected: errors.append('Precache must cover production assets exactly once')
         for asset in metadata['assets']:
@@ -28,6 +32,7 @@ def validate(artifact, hosting=None):
             data = target.read_bytes()
             if hashlib.sha256(data).hexdigest() != asset['sha256'] or len(data) != asset['bytes']: errors.append('Asset digest/size mismatch: ' + asset['url'])
         shell = (owned / 'index.html').read_text()
+        if shell.count('<meta name="hiragame-pack" content="1">') != 1: errors.append('Missing study pack marker')
         if shell != (artifact / 'index.html').read_text(): errors.append('Shell copies differ')
         for ref in re.findall(r'(?:src|href)="([^"]+)"', shell):
             if not ref.startswith('/hiragame/') or ref not in expected: errors.append('Unowned or missing shell resource: ' + ref)

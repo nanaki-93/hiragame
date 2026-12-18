@@ -1,5 +1,7 @@
 package com.github.nanaki_93.pages
 
+import com.github.nanaki_93.LocalStudyContent
+
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.collectAsState
@@ -14,8 +16,6 @@ import com.github.nanaki_93.components.widgets.FocusStudyHeading
 import com.github.nanaki_93.components.widgets.PrimaryButton
 import com.github.nanaki_93.components.widgets.PreviewJapaneseText
 import com.github.nanaki_93.components.widgets.SecondaryButton
-import com.github.nanaki_93.content.BrowserContentTextSource
-import com.github.nanaki_93.content.BundledContentLoader
 import com.github.nanaki_93.content.CatalogViewOptions
 import com.github.nanaki_93.content.Lesson
 import com.github.nanaki_93.content.LessonCard
@@ -60,7 +60,8 @@ import org.jetbrains.compose.web.dom.Text
 fun TopicsPage() {
     val scope = rememberCoroutineScope()
     val progress = LocalProgress.current
-    val coordinator = remember(scope) { LocalCatalogCoordinator(scope, BundledContentLoader(BrowserContentTextSource())) }
+    val study = LocalStudyContent.current
+    val coordinator = remember(study, scope) { LocalCatalogCoordinator(scope, study::load) }
     val state by coordinator.state.collectAsState()
     val saved by progress.state.collectAsState()
     var topicId by remember { mutableStateOf<String?>(null) }

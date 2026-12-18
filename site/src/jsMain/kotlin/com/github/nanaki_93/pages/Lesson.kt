@@ -1,5 +1,7 @@
 package com.github.nanaki_93.pages
 
+import com.github.nanaki_93.LocalStudyContent
+
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.DisposableEffect
@@ -26,8 +28,6 @@ import com.github.nanaki_93.components.widgets.FocusStudyHeading
 import com.github.nanaki_93.components.widgets.StudyIcon
 import com.github.nanaki_93.components.widgets.PrimaryButton
 import com.github.nanaki_93.components.widgets.SecondaryButton
-import com.github.nanaki_93.content.BrowserContentTextSource
-import com.github.nanaki_93.content.BundledContentLoader
 import com.github.nanaki_93.lesson.LessonCheckpointMismatch
 import com.github.nanaki_93.lesson.LessonCheckpointResolution
 import com.github.nanaki_93.lesson.LessonCommand
@@ -102,8 +102,9 @@ fun LessonPage() {
 private fun LessonEntry(lessonId: String) {
     val scope = rememberCoroutineScope()
     val progress = LocalProgress.current
-    val coordinator = remember(scope, progress, lessonId) {
-        LocalLessonCoordinator(scope, progress, BundledContentLoader(BrowserContentTextSource()))
+    val study = LocalStudyContent.current
+    val coordinator = remember(study, scope, progress, lessonId) {
+        LocalLessonCoordinator(scope, progress, study::load)
     }
     val state by coordinator.state.collectAsState()
     val saved by progress.state.collectAsState()

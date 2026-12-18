@@ -1,5 +1,7 @@
 package com.github.nanaki_93.pages
 
+import com.github.nanaki_93.LocalStudyContent
+
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.SideEffect
@@ -22,8 +24,6 @@ import com.github.nanaki_93.components.widgets.PrimaryButton
 import com.github.nanaki_93.components.widgets.ZeroBeginnerReferenceDesk
 import com.github.nanaki_93.components.widgets.ZeroToJapanRoadmapSection
 import com.github.nanaki_93.components.widgets.SecondaryButton
-import com.github.nanaki_93.content.BrowserContentTextSource
-import com.github.nanaki_93.content.BundledContentLoader
 import com.github.nanaki_93.content.EmptyContentReason
 import com.github.nanaki_93.content.projectZeroToJapanRoadmap
 import com.github.nanaki_93.practice.LocalPracticeCoordinator
@@ -80,7 +80,8 @@ import org.jetbrains.compose.web.dom.Text
 fun HomePage() {
     val scope = rememberCoroutineScope()
     val progress = LocalProgress.current
-    val coordinator = remember(progress) { LocalPracticeCoordinator(scope, progress, BundledContentLoader(BrowserContentTextSource())) }
+    val study = LocalStudyContent.current
+    val coordinator = remember(study, progress) { LocalPracticeCoordinator(scope, progress, study::load) }
     val state by coordinator.state.collectAsState()
     val saved by progress.state.collectAsState()
     com.github.nanaki_93.offline.SessionActivity((state as? LocalPracticeState.Ready)?.session != null)

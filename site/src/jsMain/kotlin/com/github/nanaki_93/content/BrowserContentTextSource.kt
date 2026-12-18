@@ -30,7 +30,7 @@ class BrowserContentTextSource internal constructor(private val transport: Conte
 }
 
 /** Browser globals are accessed only when get is invoked, never during Node test initialization. */
-private object BrowserFetchTransport : ContentHttpTransport {
+internal object BrowserFetchTransport : ContentHttpTransport {
     override suspend fun get(url: String): ContentHttpResponse = suspendCancellableCoroutine { continuation ->
         val browser: dynamic = js("globalThis")
         val controller: dynamic = if (js("typeof globalThis.AbortController !== 'undefined'") as Boolean)

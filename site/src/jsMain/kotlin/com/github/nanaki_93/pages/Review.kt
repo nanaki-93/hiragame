@@ -1,5 +1,7 @@
 package com.github.nanaki_93.pages
 
+import com.github.nanaki_93.LocalStudyContent
+
 import androidx.compose.runtime.*
 import com.github.nanaki_93.LocalProgress
 import com.github.nanaki_93.audio.AudioSource
@@ -57,6 +59,7 @@ private fun ReviewAudioControls(
 fun ReviewPage() {
     val owner = LocalProgress.current
     val saved by owner.state.collectAsState()
+    val study = LocalStudyContent.current
     var bundle by remember { mutableStateOf<BundledContent?>(null) }
     var error by remember { mutableStateOf<String?>(null) }
     var load by remember { mutableStateOf(0) }
@@ -81,7 +84,7 @@ fun ReviewPage() {
     }
     LaunchedEffect(load) {
         error = null
-        try { bundle = (BundledContentLoader(BrowserContentTextSource()).load() as? CatalogLoad.Ready)?.content
+        try { bundle = (study.load() as? CatalogLoad.Ready)?.content
             if (bundle == null) error = "No reviewed content is available." }
         catch (e: CancellationException) { throw e }
         catch (_: Exception) { error = "Content could not load. Retry or return to Topics." }

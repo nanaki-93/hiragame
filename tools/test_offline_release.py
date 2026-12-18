@@ -23,8 +23,17 @@ class OfflineReleaseTests(unittest.TestCase):
     def test_recursive_owned_assets_deterministic_build(self):
         first = self.build(); second = self.build()
         self.assertEqual(first, second)
-        self.assertIn('/hiragame/content/lessons/nested.json', [a['url'] for a in first['assets']])
+        urls = [a['url'] for a in first['assets']]
+        self.assertIn('/hiragame/study-pack.json', urls)
+        self.assertNotIn('/hiragame/content/lessons/nested.json', urls)
+        docs = json.loads((self.owned / 'study-pack.json').read_text())
+        self.assertEqual({'lessons/nested.json': '{"fixture":true}'}, docs)
         self.assertEqual([], validate_release.validate(self.root, build_offline.ROOT / 'firebase.json'))
+    def test_packed_text_verified_even_if_source_changes(self):
+        self.build()
+        (self.owned / 'content/lessons/nested.json').write_text('{}')
+        self.assertIn('Study pack mismatch with published documents', validate_release.validate(self.root))
+
     def test_tampering_and_missing_assets_fail(self):
         self.build(); (self.owned / 'hiragame.js').write_text('changed')
         self.assertTrue(any('mismatch' in error for error in validate_release.validate(self.root)))

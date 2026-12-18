@@ -9,13 +9,31 @@ ROOT = Path(__file__).resolve().parents[1]
 ROUTES = ['/hiragame', '/hiragame/topics', '/hiragame/lesson', '/hiragame/review', '/hiragame/pocket', '/hiragame/settings']
 
 
+def study_documents(owned):
+    """One transport for the reviewed text. Audio and other binary resources stay separate."""
+    root = owned / 'content'
+    docs = {}
+    for path in sorted(root.rglob('*.json')):
+        if path.is_symlink() or not path.resolve().is_relative_to(root.resolve()):
+            raise ValueError(f'Unsafe content path: {path}')
+        docs[path.relative_to(root).as_posix()] = path.read_bytes().decode('utf-8')
+    return docs
+
+
 def build(artifact):
     artifact = artifact.resolve()
     owned = artifact / 'hiragame'
     shell = artifact / 'index.html'
     if not shell.is_file() or not (owned / 'hiragame.js').is_file():
         raise ValueError('Production shell and executable are required')
+    documents = study_documents(owned)
+    pack = owned / 'study-pack.json'
+    if pack.is_symlink(): raise ValueError('Symlink in study pack output')
+    pack.write_text(json.dumps(documents, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     html = shell.read_text()
+    marker = '<meta name="hiragame-pack" content="1">'
+    if marker not in html:
+        html = html.replace('</head>', marker + '\n</head>')
     if 'viewport-fit=cover' not in html:
         html = html.replace('content="width=device-width, initial-scale=1"', 'content="width=device-width, initial-scale=1, viewport-fit=cover"')
     tag = '<script src="/hiragame/offline.js" defer></script>'
@@ -30,6 +48,7 @@ def build(artifact):
     for path in sorted(owned.rglob('*')):
         if path.is_symlink(): raise ValueError(f'Symlink in production output: {path}')
         if not path.is_file() or path.name in ('sw.js', 'precache.json') or path.suffix == '.map': continue
+        if path.is_relative_to(owned / 'content') and path.suffix == '.json': continue
         data = path.read_bytes()
         assets.append({'url': '/hiragame/' + path.relative_to(owned).as_posix(),
                        'sha256': hashlib.sha256(data).hexdigest(), 'bytes': len(data)})

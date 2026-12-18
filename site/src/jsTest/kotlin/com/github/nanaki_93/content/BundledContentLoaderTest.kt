@@ -8,6 +8,8 @@ import kotlinx.coroutines.delay
 import kotlinx.coroutines.test.advanceTimeBy
 import kotlinx.coroutines.test.runCurrent
 import kotlinx.coroutines.test.runTest
+import kotlinx.serialization.encodeToString
+import kotlinx.serialization.json.Json
 import kotlin.test.Test
 import kotlin.test.assertEquals
 import kotlin.test.assertFailsWith
@@ -56,6 +58,43 @@ class BundledContentLoaderTest {
         val exception = assertFailsWith<BundledContentException> { BundledContentLoader(source).load() }
         assertEquals(path, exception.affectedPath)
         return exception
+    }
+
+
+    @Test fun onePackedReadSurvivesNavigationAndStillValidatesEveryDocument() = runTest {
+        var requests = 0
+        val transport = object : ContentHttpTransport {
+            override suspend fun get(url: String): ContentHttpResponse {
+                assertEquals("/hiragame/study-pack.json", url)
+                requests++
+                delay(250)
+                return ContentHttpResponse(200, true, Json.encodeToString(fake().files))
+            }
+        }
+        val shared = StudyContent(this) { loadStudyPack(transport) }
+        val first = async { shared.load() }
+        runCurrent()
+        val second = async { shared.load() }
+        first.cancel()
+        val ready = assertIs<CatalogLoad.Ready>(second.await())
+        assertEquals(setOf("lesson"), ready.content.lessons.keys)
+        assertEquals(setOf("set"), ready.content.practiceSets.keys)
+        assertTrue(ready === shared.load())
+        assertEquals(1, requests)
+    }
+
+    @Test fun invalidPacksFailClosedAndASecondLoadRetries() = runTest {
+        var documents = fake(practiceDoc = practice(version = 2)).files
+        val shared = StudyContent(this) {
+            loadStudyPack(object : ContentHttpTransport {
+                override suspend fun get(url: String) = ContentHttpResponse(200, true, Json.encodeToString(documents))
+            })
+        }
+        assertEquals(practicePath, assertFailsWith<BundledContentException> { shared.load() }.affectedPath)
+        documents = fake().files - lessonPath
+        assertEquals(lessonPath, assertFailsWith<BundledContentException> { shared.load() }.affectedPath)
+        documents = fake().files
+        assertIs<CatalogLoad.Ready>(shared.load())
     }
 
     @Test fun mixedNestedContentIsFullyLoadedWithoutAudio() = runTest {

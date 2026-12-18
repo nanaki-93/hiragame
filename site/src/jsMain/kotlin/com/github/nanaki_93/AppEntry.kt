@@ -5,6 +5,12 @@ import androidx.compose.runtime.SideEffect
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
+import com.github.nanaki_93.content.BrowserContentTextSource
+import com.github.nanaki_93.content.BrowserFetchTransport
+import com.github.nanaki_93.content.BundledContentLoader
+import com.github.nanaki_93.content.StudyContent
+import com.github.nanaki_93.content.loadStudyPack
 import androidx.compose.runtime.staticCompositionLocalOf
 import com.varabyte.kobweb.compose.ui.Modifier
 import com.varabyte.kobweb.compose.ui.modifiers.fillMaxHeight
@@ -25,6 +31,10 @@ import com.github.nanaki_93.storage.readLegacyColorMode
  * read to that content, where the same owner is provided to every page and disposed with the app.
  */
 private var initializingOwner: LocalProgressOwner? = null
+
+internal val LocalStudyContent = staticCompositionLocalOf<StudyContent> {
+    error("Study content must be provided by AppEntry")
+}
 
 val LocalProgress = staticCompositionLocalOf<LocalProgressOwner> {
     error("Progress owner must be provided by AppEntry")
@@ -68,7 +78,18 @@ fun AppEntry(content: @Composable () -> Unit) {
                 owner.dispose()
             }
         }
-        CompositionLocalProvider(LocalProgress provides owner) {
+        val scope = rememberCoroutineScope()
+        val study = remember(scope) {
+            StudyContent(scope) {
+                if (kotlinx.browser.document.querySelector("meta[name=hiragame-pack]") != null) {
+                    loadStudyPack(BrowserFetchTransport)
+                } else {
+                    // Development serves the original JSON files for live content editing.
+                    BundledContentLoader(BrowserContentTextSource()).load()
+                }
+            }
+        }
+        CompositionLocalProvider(LocalProgress provides owner, LocalStudyContent provides study) {
             val mode = ColorMode.current
             SideEffect {
                 kotlinx.browser.document.documentElement?.setAttribute("data-theme", if (mode == ColorMode.DARK) "dark" else "light")

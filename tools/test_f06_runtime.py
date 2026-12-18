@@ -31,7 +31,8 @@ class TopicsNavigationTests(unittest.TestCase):
     def test_catalog_uses_validated_content_and_live_app_scoped_save(self):
         topics = (PAGES / 'Topics.kt').read_text(encoding='utf-8')
         self.assertIn('val progress = LocalProgress.current', topics)
-        self.assertIn('LocalCatalogCoordinator(scope, BundledContentLoader(BrowserContentTextSource()))', topics)
+        self.assertIn('val study = LocalStudyContent.current', topics)
+        self.assertIn('LocalCatalogCoordinator(scope, study::load)', topics)
         self.assertIn('coordinator.state.collectAsState()', topics)
         self.assertIn('progress.state.collectAsState()', topics)
         self.assertRegex(topics, r'projectLessonCatalog\(current\.content\.catalog, current\.content\.lessons,\s*saved\.snapshot, CatalogViewOptions\(topicId, beginnerPath\)\)')
