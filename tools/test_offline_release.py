@@ -29,6 +29,15 @@ class OfflineReleaseTests(unittest.TestCase):
         docs = json.loads((self.owned / 'study-pack.json').read_text())
         self.assertEqual({'lessons/nested.json': '{"fixture":true}'}, docs)
         self.assertEqual([], validate_release.validate(self.root, build_offline.ROOT / 'firebase.json'))
+    def test_no_development_status_or_debug_maps_in_production(self):
+        (self.owned / 'hiragame.js').write_text('new EventSource("/api/kobweb-status")\n//# sourceMappingURL=hiragame.js.map')
+        (self.owned / 'hiragame.js.map').write_text('{}')
+        self.build()
+        errors = validate_release.validate(self.root)
+        self.assertIn('Development status connection in production script', errors)
+        self.assertIn('Source map in Hosting output', errors)
+        self.assertIn('Source map reference in production script', errors)
+
     def test_packed_text_verified_even_if_source_changes(self):
         self.build()
         (self.owned / 'content/lessons/nested.json').write_text('{}')

@@ -14,6 +14,13 @@ def validate(artifact, hosting=None):
     errors = []
     owned = artifact / 'hiragame'
     try:
+        if any(artifact.rglob('*.map')):
+            errors.append('Source map in Hosting output')
+        script = (owned / 'hiragame.js').read_bytes()
+        if b'/api/kobweb-status' in script:
+            errors.append('Development status connection in production script')
+        if b'sourceMappingURL=' in script:
+            errors.append('Source map reference in production script')
         metadata = json.loads((owned / 'precache.json').read_text())
         if metadata['routes'] != ROUTES: errors.append('Release routes differ from supported routes')
         expected = {('/hiragame/' + p.relative_to(owned).as_posix()) for p in owned.rglob('*') if p.is_file() and p.name not in ('sw.js', 'precache.json') and p.suffix != '.map'}
@@ -48,6 +55,7 @@ def validate(artifact, hosting=None):
         if metadata['release'] != release or (owned / 'sw.js').read_text() != worker: errors.append('Worker release mismatch')
         if hosting:
             config = json.loads(hosting.read_text())['hosting']
+            if '**/*.map' not in config.get('ignore', []): errors.append('Hosting must ignore source maps')
             rewrites = config['rewrites']
             permitted = {route + suffix for route in ROUTES for suffix in ('', '/')}
             if {r['source'] for r in rewrites} != permitted or any(r['destination'] != '/hiragame/index.html' for r in rewrites): errors.append('Hosting must rewrite only exact app routes; missing assets must stay missing')

@@ -16,7 +16,7 @@ help:
 	  'Requires JDK 21. Set JAVA_HOME to select your JDK.'
 
 run:
-	$(GRADLE) $(GRADLE_ARGS) :site:kobwebStart --continuous
+	$(GRADLE) $(GRADLE_ARGS) -PkobwebEnv=DEV :site:kobwebStart --continuous
 
 stop:
 	$(GRADLE) $(GRADLE_ARGS) :site:kobwebStop

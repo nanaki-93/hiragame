@@ -122,7 +122,7 @@ tasks.register<Sync>("reorganizeOutput") {
     into(productionDir.map { it.dir("public") })
 
     from(productionDir) {
-        include("**/*.js", "**/*.js.map")
+        include("**/*.js")
         exclude("public/**")
         into("hiragame")
     }
@@ -132,7 +132,7 @@ tasks.register<Sync>("reorganizeOutput") {
         include("index.html")
     }
     from(processedPublic) {
-        exclude("index.html")
+        exclude("index.html", "**/*.map")
         into("hiragame")
     }
     doLast {
