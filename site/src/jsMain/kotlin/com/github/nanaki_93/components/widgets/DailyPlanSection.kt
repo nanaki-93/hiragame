@@ -64,6 +64,7 @@ internal fun DailyPlanSection(
                     else -> P { Text("Open your path below to choose what to study.") }
                 }
                 val others = plan.tasks.filterNot { it === next }
+                com.github.nanaki_93.offline.PlanOfflineNotice()
                 if (others.isNotEmpty()) Ol(attrs = { classes("daily-tasks"); attr("aria-label", "Also in today’s plan") }) {
                     others.forEachIndexed { i, task -> DailyTaskRow(i + 1, task, onPractice) }
                 }

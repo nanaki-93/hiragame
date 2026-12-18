@@ -4,10 +4,16 @@
   const listeners = new Set();
   let registration;
   let state = 'Preparing offline support…';
-  const emit = value => { state = value; listeners.forEach(fn => fn(value)); };
+  // Transient update messages must not erase a missing-download warning.
+  let availability = 'unknown';
+  const emit = (value, next = availability) => {
+    state = value;
+    availability = next;
+    listeners.forEach(fn => fn(value, availability));
+  };
   const safe = () => window.hiragameProgressSaved === true && window.hiragameSessionActive !== true;
   const api = window.hiragameOffline = {
-    subscribe(fn) { listeners.add(fn); fn(state); return () => listeners.delete(fn); },
+    subscribe(fn) { listeners.add(fn); fn(state, availability); return () => listeners.delete(fn); },
     check() { if (registration) registration.update().catch(() => emit('Update check failed. Keep using the current release or retry online.')); },
     apply() {
       if (!safe()) { emit('Finish your activity and save or export progress before applying an update.'); return; }
@@ -15,7 +21,7 @@
       else emit('No downloaded update is waiting.');
     },
     async download(repair = true) {
-      if (!('serviceWorker' in navigator)) { emit('Offline caching is unsupported here. Text lessons still work online.'); return; }
+      if (!('serviceWorker' in navigator)) { emit('Offline caching is unsupported here. Text lessons still work online.', 'unsupported'); return; }
       try {
         registration = await navigator.serviceWorker.register('/hiragame/sw.js', { scope: '/hiragame/', updateViaCache: 'none' });
         const report = () => {
@@ -26,7 +32,7 @@
         const observe = () => {
           const worker = registration.installing;
           worker?.addEventListener('statechange', () => {
-            if (worker.state === 'redundant') emit('Caching failed or was interrupted. The previous release and progress are retained. Retry online.');
+            if (worker.state === 'redundant') emit('Caching failed or was interrupted. The previous release and progress are retained. Retry online.', 'repair');
             else report();
           });
           report();
@@ -34,10 +40,10 @@
         registration.addEventListener('updatefound', observe);
         observe();
         if (repair && registration.active && !registration.waiting) {
-          emit('Checking and downloading this release again…');
+          emit('Checking and downloading this release again…', 'downloading');
           registration.active.postMessage({ type: 'REPAIR_CACHE' });
         }
-      } catch (_) { emit('Offline caching failed or is unavailable. Retry online; lessons and backups remain available.'); }
+      } catch (_) { emit('Offline caching failed or is unavailable. Retry online; lessons and backups remain available.', 'repair'); }
     },
     async clear() {
       if (!safe()) { emit('Finish the activity and save progress before clearing downloaded assets.'); return; }
@@ -56,15 +62,18 @@
         if (ready) { document.body.inert = true; setTimeout(() => { document.body.inert = false; }, 4000); }
         event.source?.postMessage({ type: 'SAFE', nonce: event.data.nonce, safe: ready });
       }
-      if (event.data?.type === 'CACHE_READY') emit(event.data.complete ? 'This release is cached. Browser storage may be evicted; keep a progress backup.' : 'Some assets are missing or could not download. Reconnect and select Download app / retry; existing progress is retained.');
+      if (event.data?.type === 'CACHE_READY') {
+        if (event.data.complete === true) emit('This release is cached. Browser storage may be evicted; keep a progress backup.', 'ready');
+        else emit('Some assets are missing or could not download. Reconnect and select Download app / retry; existing progress is retained.', 'repair');
+      }
       if (event.data?.type === 'ASSETS_CLEARED') {
         document.body.inert = false; registration = null;
-        emit('Downloaded assets removed; progress retained. Reconnect and reload, then download again.');
+        emit('Downloaded assets removed; progress retained. Reconnect and reload, then download again.', 'removed');
       }
       if (event.data?.type === 'UPDATE_DEFERRED') emit('Update deferred: another tab is active, unsaved or not responding. Close or finish it, then retry.');
       if (event.data?.type === 'OFFLINE_ERROR') {
         document.body.inert = false;
-        emit('Offline storage or the update action is unavailable. Check browser storage permissions, reconnect and retry. Learner progress was not changed.');
+        emit('Offline storage or the update action is unavailable. Check browser storage permissions, reconnect and retry. Learner progress was not changed.', 'repair');
       }
     });
     navigator.serviceWorker.addEventListener('controllerchange', () => {

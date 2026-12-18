@@ -109,5 +109,27 @@ function request(path, mode='same-origin') { return { url: 'https://example.test
   assert.equal(new Set(requests.map(r=>r.nonce)).size,2);
   for(const r of requests) concurrent.listeners.message({data:{type:'SAFE',nonce:r.nonce,safe:true},source:asyncClient});
   assert.equal(await firstVote,true); assert.equal(await secondVote,true);
+  // Home receives readiness separately from temporary messages shown in Settings.
+  const handlers = {};
+  const adapter = {
+    window: {dispatchEvent() {}, hiragameProgressSaved: true},
+    navigator: {serviceWorker: {
+      addEventListener(type, listener) { handlers[type] = listener; },
+      register: async () => ({active: {postMessage() {}}, addEventListener() {}})
+    }},
+    Event: class {}, document: {body: {}}
+  };
+  vm.runInNewContext(fs.readFileSync('site/src/jsMain/resources/public/offline.js', 'utf8'), adapter);
+  await new Promise(setImmediate);
+  const access = [], api = adapter.window.hiragameOffline;
+  const stop = api.subscribe((_, status) => access.push(status));
+  handlers.message({data: {type: 'CACHE_READY', complete: false}});
+  api.apply();
+  await api.download();
+  handlers.message({data: {type: 'CACHE_READY', complete: true}});
+  handlers.message({data: {type: 'ASSETS_CLEARED'}});
+  stop();
+  handlers.message({data: {type: 'OFFLINE_ERROR'}});
+  assert.deepEqual(access, ['unknown', 'repair', 'repair', 'downloading', 'ready', 'removed']);
   console.log('Offline policy: cache integrity, routing, concurrent updates, root-tab safety, scoped clearing and failure reporting passed.');
 })().catch(error => {console.error(error); process.exitCode=1;});

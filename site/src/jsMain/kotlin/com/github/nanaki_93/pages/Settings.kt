@@ -12,7 +12,7 @@ fun SettingsPage() {
         Span(attrs = { classes("eyebrow") }) { Text("MAKE YOURSELF COMFORTABLE") }
         H1 { Text("Your study space.") }
         P { Text("Adjust your reading support, appearance, and backups.") }
-        P { Text("Progress stays in this browser. Export a backup before clearing site data or moving devices.") }
+        P { Text("Progress stays in this browser. Studying on your phone won’t update your Mac. Export a backup here and import it on your other device.") }
         SavePreferencesSection(LocalProgress.current)
         com.github.nanaki_93.components.widgets.PersonalGlossary(LocalProgress.current)
         com.github.nanaki_93.offline.OfflineStatus(controls = true)

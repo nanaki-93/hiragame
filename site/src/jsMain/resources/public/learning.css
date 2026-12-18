@@ -572,3 +572,6 @@ main section.daily-plan { padding: clamp(16px, 3vw, 28px); }
   .study-rhythm p { line-height: 1.45; margin: 4px 0; }
   .study-fold > .fold-body { padding: 0 8px 8px; }
 }
+
+.plan-offline { display: flex; align-items: center; flex-wrap: wrap; column-gap: 8px; font-size: 13px; color: var(--color-text-secondary); }
+.plan-offline a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: underline; }
