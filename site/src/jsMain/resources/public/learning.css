@@ -419,7 +419,7 @@ button { display: inline-flex !important; align-items: center; justify-content: 
   .learning-page:has(.practice-answer) { padding-inline: 12px; }
   .practice-answer { font-size: 18px !important; scroll-margin-top: 86px; }
   textarea.practice-answer { min-height: 76px; max-height: 22dvh; }
-  body:has(.practice-answer:focus, .answer-actions:focus-within, .kana-assistant:focus-within, .kana-pad) .learning-nav { display: none; }
+  body:has(.practice-answer:focus, .answer-actions:focus-within, .kana-pad) .learning-nav { display: none; }
   .practice-answer:focus + .answer-actions .answer-return,
   .answer-actions:focus-within .answer-return,
   .answer-actions:has([aria-expanded="true"]) .answer-return { display: inline-flex; align-items: center; justify-content: center; }
@@ -549,7 +549,10 @@ main p.pocket-meaning { font-size: 15px; font-weight: 600; color: var(--color-te
 main section.daily-plan { padding: clamp(16px, 3vw, 28px); }
 .daily-plan .next-study-copy h2 { max-width: none; margin: 8px 0; font: 500 1.55rem/1.24 var(--font-serif); }
 .daily-plan .next-study-copy > p { font-size: 14px; line-height: 1.55; }
-.daily-plan .next-study-copy > .action-link { min-height: 48px; display: inline-flex; justify-content: center; margin: 2px 0 6px; }
+.daily-plan .next-study-copy > .action-link {
+  display: inline-flex; justify-content: center; min-height: 48px; margin: 2px 0 6px;
+  border: 0; font-size: 15px; font-weight: 600; cursor: pointer;
+}
 .daily-plan .daily-tasks { margin-bottom: 0; gap: 0; }
 .daily-plan .daily-task { padding: 9px 0; border: none; border-top: 1px solid var(--color-border); border-radius: 0; background: none; }
 .daily-plan .daily-task-detail { font-size: 12px; }
@@ -573,7 +576,7 @@ main section.daily-plan { padding: clamp(16px, 3vw, 28px); }
   .study-fold > .fold-body { padding: 0 8px 8px; }
 }
 
-.plan-offline { display: flex; align-items: center; flex-wrap: wrap; column-gap: 8px; font-size: 13px; color: var(--color-text-secondary); }
+.plan-offline { display: flex; align-items: center; flex-wrap: wrap; gap: 0 8px; padding-top: 6px; font-size: 13px; color: var(--color-text-secondary); }
 .plan-offline a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: underline; }
 
 .companion-settings { margin-top: 20px; overflow-wrap: anywhere; }

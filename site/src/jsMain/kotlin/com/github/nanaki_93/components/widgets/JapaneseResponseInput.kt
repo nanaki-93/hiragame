@@ -135,7 +135,7 @@ private fun KanaInputAssistant(
                     attr("aria-pressed", "$romajiEnabled")
                     onClick { onRomajiEnabled(!romajiEnabled) }
                 }) {
-                    Text("Romaji: ${if (romajiEnabled) "on" else "off"}")
+                    Text("Romaji ${if (romajiEnabled) "on" else "off"}")
                 }
             }
         }

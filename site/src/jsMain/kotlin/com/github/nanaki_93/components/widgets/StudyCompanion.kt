@@ -29,9 +29,10 @@ internal fun StudyCompanionSettings() {
         TagElement<HTMLElement>("summary", applyAttrs = {}) { Text("Kontrol Learning shortcut") }
         P { Text("Use only the site you verified in Firebase. The shortcut stays in this browser. Each app keeps its own progress.") }
         if (saved == null) {
-            Label(attrs = { attr("for", "companion-url") }) { Text("Your Kontrol address (https://….web.app)") }
+            Label(attrs = { attr("for", "companion-url") }) { Text("Kontrol site address") }
             Input(type = InputType.Url, attrs = {
                 id("companion-url")
+                attr("placeholder", "https://your-site.web.app")
                 attr("autocomplete", "off")
                 attr("autocapitalize", "none")
                 attr("spellcheck", "false")
