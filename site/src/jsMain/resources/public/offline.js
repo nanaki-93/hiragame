@@ -76,7 +76,16 @@
         emit('Offline storage or the update action is unavailable. Check browser storage permissions, reconnect and retry. Learner progress was not changed.', 'repair');
       }
     });
+    let controlled = !!navigator.serviceWorker.controller;
     navigator.serviceWorker.addEventListener('controllerchange', () => {
+      const controller = navigator.serviceWorker.controller;
+      if (!controller) { controlled = false; return; }
+      // The first install claims the running page. Keep its already loaded content and scroll position.
+      if (!controlled) {
+        controlled = true;
+        controller.postMessage({ type: 'CACHE_STATUS' });
+        return;
+      }
       // All open clients voted before activation. A last-moment activity still prevents a forced reload.
       if (safe()) location.reload();
       else emit('A new release is available. Finish and save this activity, then reload.');

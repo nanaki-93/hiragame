@@ -121,6 +121,17 @@ function request(path, mode='same-origin') { return { url: 'https://example.test
   };
   vm.runInNewContext(fs.readFileSync('site/src/jsMain/resources/public/offline.js', 'utf8'), adapter);
   await new Promise(setImmediate);
+  const notifications = [];
+  adapter.location = {reload() { notifications.push('reload'); }};
+  adapter.navigator.serviceWorker.controller = {postMessage(m) { notifications.push(m.type); }};
+  handlers.controllerchange();
+  assert.deepEqual(notifications, ['CACHE_STATUS']);
+  adapter.window.hiragameSessionActive = true;
+  handlers.controllerchange();
+  assert.deepEqual(notifications, ['CACHE_STATUS']);
+  adapter.window.hiragameSessionActive = false;
+  handlers.controllerchange();
+  assert.deepEqual(notifications, ['CACHE_STATUS', 'reload']);
   const access = [], api = adapter.window.hiragameOffline;
   const stop = api.subscribe((_, status) => access.push(status));
   handlers.message({data: {type: 'CACHE_READY', complete: false}});
