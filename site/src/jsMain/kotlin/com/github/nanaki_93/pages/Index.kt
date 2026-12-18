@@ -138,15 +138,13 @@ fun HomePage() {
                     DailyPlanSection(plan, roadmap) { setId, resumable ->
                         if (resumable) coordinator.resume(setId) else coordinator.start(setId)
                     }
-                    ZeroToJapanRoadmapSection(roadmap) { setId, resumable ->
-                        if (resumable) coordinator.resume(setId) else coordinator.start(setId)
+                    StudyFold("Your path to Japan") {
+                        ZeroToJapanRoadmapSection(roadmap) { setId, resumable ->
+                            if (resumable) coordinator.resume(setId) else coordinator.start(setId)
+                        }
                     }
-                    RoadToJapanPlan(plan.stage)
-                    ZeroBeginnerReferenceDesk()
-                    Div(attrs = { classes("section-heading") }) {
-                        H2 { Text("Practice your way") }
-                        Span(attrs = { classes("muted") }) { Text("Pick a set, or follow your next step above.") }
-                    }
+                    StudyFold("Long-term study plan") { RoadToJapanPlan(plan.stage) }
+                    StudyFold("Study desk · kana, grammar and phrases") { ZeroBeginnerReferenceDesk() }
                     val checkpoints = coordinator.savedCheckpoints()
                     // The saved record is never replaced just because a set or exercise is missing.
                     for ((setId, resolution) in checkpoints) {
@@ -164,34 +162,35 @@ fun HomePage() {
                     // Group only published, nonempty practice documents under their catalog topics.
                     // Details/summary keep dozens of sets available without a wall of primary actions.
                     val groups = practiceTopicGroups(current.content)
-                    for (group in groups) {
-                        TagElement<HTMLElement>("details", applyAttrs = {
-                            style { property("width", "100%"); property("text-align", "start"); property("overflow-wrap", "anywhere") }
-                        }) {
-                            TagElement<HTMLElement>("summary", applyAttrs = {}) {
-                                H3 { Text("${group.topic.title} · ${group.sets.size} sets") }
-                            }
-                            P { Text(group.topic.description) }
-                            for (set in group.sets) {
-                                val resolution = checkpoints[set.id]
-                                Section {
-                                    H3 { Text(set.title) }
-                                    P { Text("Goal: ${set.description} · ${minOf(10, set.exercises.size)} exercises in this run.") }
-                                    if (resolution is PracticeCheckpointResolution.Available) {
-                                        if (resolution.checkpoint.view != CheckpointView.COMPLETE) {
-                                            PrimaryButton("Resume ${set.title}", onClick = { coordinator.resume(set.id) })
-                                            P { Text("Starting a new run replaces this set's unfinished checkpoint. Other progress is kept.") }
-                                        } else P { Text("Previous run completed. You can start a new run.") }
-                                    }
-                                    if (resolution !is PracticeCheckpointResolution.Unavailable) {
-                                        SecondaryButton("Start ${set.title}", onClick = { coordinator.start(set.id) })
+                    StudyFold("Browse practice sets") {
+                        for (group in groups) {
+                            TagElement<HTMLElement>("details", applyAttrs = {
+                                style { property("width", "100%"); property("text-align", "start"); property("overflow-wrap", "anywhere") }
+                            }) {
+                                TagElement<HTMLElement>("summary", applyAttrs = {}) {
+                                    H3 { Text("${group.topic.title} · ${group.sets.size} sets") }
+                                }
+                                P { Text(group.topic.description) }
+                                for (set in group.sets) {
+                                    val resolution = checkpoints[set.id]
+                                    Section {
+                                        H3 { Text(set.title) }
+                                        P { Text("Goal: ${set.description} · ${minOf(10, set.exercises.size)} exercises in this run.") }
+                                        if (resolution is PracticeCheckpointResolution.Available) {
+                                            if (resolution.checkpoint.view != CheckpointView.COMPLETE) {
+                                                PrimaryButton("Resume ${set.title}", onClick = { coordinator.resume(set.id) })
+                                                P { Text("Starting a new run replaces this set's unfinished checkpoint. Other progress is kept.") }
+                                            } else P { Text("Previous run completed. You can start a new run.") }
+                                        }
+                                        if (resolution !is PracticeCheckpointResolution.Unavailable) {
+                                            SecondaryButton("Start ${set.title}", onClick = { coordinator.start(set.id) })
+                                        }
                                     }
                                 }
                             }
                         }
+                        if (groups.isEmpty()) P { Text("No exercises are available. Reload to check again.") }
                     }
-                    if (groups.isEmpty()) P { Text("No exercises are available. Reload to check again.") }
-                    SecondaryButton("Reload practice", onClick = coordinator::load)
                 } else {
                     // Commands capture the rendered identity/revision. The coordinator applies them
                     // synchronously, so a second click from this render is stale and cannot advance.
@@ -200,6 +199,23 @@ fun HomePage() {
                 }
             }
         }
+    }
+}
+
+/** Keep the full reference desk and practice catalog out of the first render. */
+@Composable
+private fun StudyFold(title: String, body: @Composable () -> Unit) {
+    var opened by remember { mutableStateOf(false) }
+    TagElement<HTMLElement>("details", applyAttrs = {
+        classes("study-fold")
+        ref { details ->
+            val toggle: (org.w3c.dom.events.Event) -> Unit = { opened = details.hasAttribute("open") }
+            details.addEventListener("toggle", toggle)
+            onDispose { details.removeEventListener("toggle", toggle) }
+        }
+    }) {
+        TagElement<HTMLElement>("summary", applyAttrs = {}) { Text(title) }
+        if (opened) Div(attrs = { classes("fold-body") }) { body() }
     }
 }
 

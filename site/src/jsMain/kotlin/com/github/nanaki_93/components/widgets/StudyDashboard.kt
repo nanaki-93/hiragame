@@ -18,16 +18,11 @@ internal fun FocusStudyHeading(targetId: String, screenKey: Any?) {
 internal fun StudyWelcome() {
     Div(attrs = { classes("study-welcome") }) {
         Div(attrs = { classes("welcome-copy") }) {
-            Span(attrs = { classes("eyebrow") }) { Text("YOUR JAPANESE JOURNEY") }
-            H1 { Text("A little closer to"); Br(); Em { Text("life in Japan.") } }
-            P { Text("From your first kana to your next engineering team.\nOne small step, every day.") }
-            Div(attrs = { classes("welcome-note") }) {
-                StudyIcon("clock"); Text("Make a little space for learning today.")
-            }
+            Span(attrs = { classes("eyebrow") }) { Text("MY PATH") }
+            H1 { Text("Today’s plan") }
         }
         Div(attrs = { classes("welcome-art"); attr("aria-hidden", "true") }) {
             Img(src = "/hiragame/images/japan-journey.svg", alt = "", attrs = { attr("width", "640"); attr("height", "330") })
-            Span(attrs = { classes("art-caption") }) { Text("THE JOURNEY STARTS WITH あ") }
         }
     }
 }

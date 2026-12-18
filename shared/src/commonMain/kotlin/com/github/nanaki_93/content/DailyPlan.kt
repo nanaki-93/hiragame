@@ -48,7 +48,9 @@ data class DailyStudyPlan(
     val coreTasks: List<DailyTask> get() = tasks.filterNot { it.optional }
     val minutes: Int get() = coreTasks.sumOf { it.minutes }
     val allDone: Boolean get() = coreTasks.isNotEmpty() && coreTasks.all { it.done }
-    val nextTask: DailyTask? get() = coreTasks.firstOrNull { !it.done } ?: tasks.firstOrNull { !it.done }
+    val nextTask: DailyTask? get() = coreTasks.firstOrNull { !it.done && it.resumable }
+        ?: coreTasks.firstOrNull { !it.done }
+        ?: tasks.firstOrNull { !it.done }
 }
 
 /** New units per day by stage: kana sets are tiny, lessons are long. About 20–25 minutes in all. */

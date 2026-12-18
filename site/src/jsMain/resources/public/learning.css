@@ -154,22 +154,13 @@ article { padding: 16px; margin-block: 10px; background: var(--surface-subtle); 
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
 
-/* The path dashboard: open paper, one next step, four visible destinations. */
+/* Daily reading and practice. */
 .study-dashboard { max-width: 1120px; width: calc(100% - 64px); margin: 0 auto 40px; }
-.study-welcome { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 36px; min-height: 304px; padding: 32px 0 22px; }
-.welcome-copy h1 { font-family: var(--font-serif); font-size: clamp(36px, 3.8vw, 51px); font-weight: 400; letter-spacing: -1.8px; margin: 16px 0 14px; line-height: 1.12; }
-.welcome-copy h1 em { font-style: normal; color: var(--color-accent); }
-.welcome-copy p { font-size: 13px; white-space: pre-line; line-height: 1.8; }
-.welcome-note { display: flex; align-items: center; gap: 7px; font-size: 11px; margin-top: 20px; color: var(--color-text-secondary); }
-.welcome-note .study-icon { width: 14px; height: 14px; flex-basis: 14px; }
-.welcome-art { align-self: end; position: relative; padding-bottom: 24px; }
+.study-welcome { display: grid; align-items: center; grid-template-columns: 1fr minmax(100px, 180px); padding: 18px 0; gap: 12px; }
+.welcome-copy h1 { font: 400 clamp(30px, 4vw, 40px)/1.1 var(--font-serif); margin: 3px 0; letter-spacing: -.035em; }
 .welcome-art img { display: block; width: 100%; height: auto; }
-.art-caption { font: 9px/1 var(--font-mono); letter-spacing: .16em; position: absolute; bottom: 8px; right: 0; color: var(--color-text-secondary); }
 .today-grid { display: grid; grid-template-columns: 1.85fr 1fr; gap: 20px; }
 main section.next-study-card { display: flex; align-items: flex-start; gap: 24px; padding: 28px; margin: 0; border-left: 3px solid var(--color-accent); box-shadow: var(--shadow-sm); }
-.next-study-symbol { display: grid; place-items: center; flex: 0 0 64px; width: 64px; height: 72px; border-radius: 8px; background: var(--surface-rose); color: var(--color-accent); }
-.next-study-symbol [lang="ja"] { font-size: 40px; color: inherit; }
-.next-study-symbol .study-icon { width: 30px; height: 30px; }
 .next-study-copy { min-width: 0; }
 .next-study-copy h2 { font-size: 19px; letter-spacing: -.4px; margin: 10px 0 6px; max-width: 430px; }
 .next-study-copy p { font-size: 12px; margin: 7px 0 14px; }
@@ -213,19 +204,11 @@ main .roadmap-note { font-size: 11px; margin: 12px 0 0; text-align: center; }
 .study-dashboard > .section-heading { margin-top: 28px; }
 @media (min-width: 641px) and (max-width: 1000px) {
   .roadmap-section .roadmap-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .next-study-symbol { display: none; }
 }
 @media (max-width: 640px) {
   .study-dashboard { width: calc(100% - 32px); }
-  .study-welcome { grid-template-columns: 1fr; gap: 0; padding: 26px 0 20px; min-height: auto; }
-  .welcome-copy h1 { font-size: 39px; }
-  .welcome-art { margin: 0 0 0 auto; width: 70%; max-width: 290px; padding-bottom: 18px; }
-  .welcome-note { margin-top: 12px; }
-  .art-caption { font-size: 7px; }
   .today-grid { grid-template-columns: 1fr; gap: 12px; }
   main section.next-study-card { padding: 20px; gap: 16px; }
-  .next-study-symbol { flex-basis: 44px; width: 44px; height: 54px; }
-  .next-study-symbol [lang="ja"] { font-size: 30px; }
   .next-study-copy h2 { font-size: 18px; }
   main section.review-summary { padding: 20px; }
   .section-heading { flex-wrap: wrap; align-items: flex-start; gap: 8px; }
@@ -429,26 +412,20 @@ button { display: inline-flex !important; align-items: center; justify-content: 
   .kana-key-btn { min-width: 36px; min-height: 38px; flex: 1; }
 }
 
-/* Daily plan: the day number, a short checklist and the learner's weekly rhythm. */
-.day-number { flex-direction: column; gap: 2px; align-content: center; }
-.day-number-label { font: 700 9px/1 var(--font-ui); letter-spacing: .16em; }
-.day-number-value { font: 400 30px/1 var(--font-serif); }
+/* Daily plan and weekly rhythm. */
 main section.daily-plan .next-study-copy { flex: 1; }
 .daily-tasks { list-style: none; margin: 14px 0 6px; padding: 0; display: grid; gap: 8px; }
 .daily-task { display: grid; grid-template-columns: 30px minmax(0, 1fr) auto; align-items: center; gap: 12px; padding: 10px 12px; border: 1px solid var(--color-border); border-radius: 8px; background: var(--color-bg-secondary); }
-.daily-task--next { border-color: var(--color-accent); box-shadow: var(--shadow-sm); }
 .daily-task--done { background: var(--surface-subtle); }
 .daily-task--done .daily-task-title { color: var(--color-text-secondary); text-decoration: line-through; text-decoration-thickness: 1px; }
 .daily-task--optional { border-style: dashed; }
 .daily-task-mark { display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; font: 600 12px/1 var(--font-ui); background: var(--color-bg-tertiary); color: var(--color-text-secondary); }
-.daily-task--next .daily-task-mark { background: var(--color-accent); color: var(--color-text-inverse); }
 .daily-task--done .daily-task-mark { background: var(--surface-green); color: var(--color-success); }
 .daily-task-mark .study-icon { width: 14px; height: 14px; }
 .daily-task-copy { display: flex; flex-direction: column; min-width: 0; }
 .daily-task-title { font-size: 13px; font-weight: 600; color: var(--color-text-primary); overflow-wrap: anywhere; }
 .daily-task-detail { font-size: 11px; color: var(--color-text-secondary); }
 .next-study-copy .daily-task button.text-link { min-height: 36px; padding: 0 4px; margin: 0; font-size: 12px; border-radius: 4px; }
-.next-study-copy .daily-task .action-link, .next-study-copy .daily-task button.action-link { min-height: 38px; padding: 8px 14px; margin: 0; font-size: 12px; border: none; }
 .week-strip { list-style: none; display: flex; justify-content: space-between; gap: 4px; margin: 14px 0 12px; padding: 0; }
 .week-day { display: flex; flex-direction: column; align-items: center; gap: 4px; }
 .week-day-dot { display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; border: 1.5px solid var(--color-border-strong); color: var(--color-text-inverse); }
@@ -525,3 +502,31 @@ main p.pocket-reading { font-size: 13px; color: var(--color-text-secondary); mar
 main p.pocket-meaning { font-size: 15px; font-weight: 600; color: var(--color-text-primary); margin: 0 0 8px; }
 .pocket-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 10px; }
 .pocket-actions .hear-btn { margin: 0; }
+
+/* A compact daily plan keeps the next action above the longer study material. */
+main section.daily-plan { padding: clamp(16px, 3vw, 28px); }
+.daily-plan .next-study-copy h2 { max-width: none; margin: 8px 0; font: 500 1.55rem/1.24 var(--font-serif); }
+.daily-plan .next-study-copy > p { font-size: 14px; line-height: 1.55; }
+.daily-plan .next-study-copy > .action-link { min-height: 48px; display: inline-flex; justify-content: center; margin: 2px 0 6px; }
+.daily-plan .daily-tasks { margin-bottom: 0; gap: 0; }
+.daily-plan .daily-task { padding: 9px 0; border: none; border-top: 1px solid var(--color-border); border-radius: 0; background: none; }
+.daily-plan .daily-task-detail { font-size: 12px; }
+.daily-plan .daily-task .text-link { min-height: 44px; font-size: 13px; margin: 0; padding: 0 4px; }
+.study-dashboard .study-fold { margin: 14px 0 0; }
+.study-fold > summary { font-size: 16px; font-weight: 600; }
+.study-fold > .fold-body { padding: 0 14px 14px; }
+.study-fold .section-heading { margin-top: 18px; }
+.study-fold .year-plan { margin-top: 14px; }
+@media (max-width: 640px) {
+  .study-dashboard .study-welcome { grid-template-columns: 1fr 84px; padding: 14px 0; gap: 4px; }
+  .study-dashboard .welcome-copy h1 { font-size: clamp(24px, 7.6vw, 31px); }
+  .daily-plan .next-study-copy > .action-link { width: 100%; }
+  .daily-plan .daily-task { grid-template-columns: 28px minmax(0,1fr) auto; gap: 8px; }
+  .daily-plan .daily-task > :last-child:not(.daily-task-copy) { grid-column: 3; }
+  main section.study-rhythm { padding: 14px 18px; }
+  .study-rhythm .review-summary-top { display: none; }
+  .study-rhythm h2 { font-size: 17px; margin: 0; }
+  .study-rhythm .week-strip { margin: 10px 0 6px; }
+  .study-rhythm p { line-height: 1.45; margin: 4px 0; }
+  .study-fold > .fold-body { padding: 0 8px 8px; }
+}

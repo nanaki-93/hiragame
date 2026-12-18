@@ -38,30 +38,34 @@ internal fun DailyPlanSection(
     val weekday = plan.week.last().weekday
     Div(attrs = { classes("today-grid") }) {
         Section(attrs = { classes("next-study-card", "daily-plan"); attr("aria-labelledby", "daily-plan-title") }) {
-            Div(attrs = { classes("next-study-symbol", "day-number"); attr("aria-hidden", "true") }) {
-                Span(attrs = { classes("day-number-label") }) { Text("DAY") }
-                Span(attrs = { classes("day-number-value") }) { Text(plan.dayNumber.toString()) }
-            }
             Div(attrs = { classes("next-study-copy") }) {
-                Span(attrs = { classes("eyebrow") }) { Text("DAY ${plan.dayNumber} · ${weekdayNames[weekday] ?: weekday}") }
+                Span(attrs = { classes("eyebrow") }) {
+                    Text("Day ${plan.dayNumber} · ${weekdayNames[weekday] ?: weekday}")
+                    if (next != null) Text(" · ${next.minutes} min")
+                }
                 H2(attrs = { id("daily-plan-title") }) {
                     Text(when {
-                        plan.tasks.isEmpty() -> "Your path is ready"
-                        plan.allDone -> "Today's plan is done. おつかれさまでした！"
-                        else -> "Today's plan · about ${plan.minutes} minutes"
+                        plan.allDone -> "Today’s plan is complete"
+                        next != null -> next.title
+                        else -> "Your path is ready"
                     })
                 }
-                if (plan.tasks.isEmpty()) {
-                    P { Text("Nothing is due yet. Open the path below whenever you like.") }
-                } else {
-                    Ol(attrs = { classes("daily-tasks") }) {
-                        plan.tasks.forEachIndexed { index, task ->
-                            DailyTaskRow(index + 1, task, isNext = task == next && !task.done, onPractice)
-                        }
+                when {
+                    next != null -> {
+                        P { Text(when {
+                            next.optional -> next.title
+                            next.resumable || next.kind != DailyTaskKind.LEARN -> next.detail
+                            next.documentKind == DocumentKind.LESSON -> "Read the dialogue and practise your reply."
+                            else -> "Learn the signs or words, then practise at your own pace."
+                        }) }
+                        DailyTaskAction(next, true, onPractice)
                     }
+                    plan.allDone -> P { Text("おつかれさまでした！ Come back tomorrow for the next set.") }
+                    else -> P { Text("Open your path below to choose what to study.") }
                 }
-                if (plan.allDone) P(attrs = { classes("muted") }) {
-                    Text("Short and daily beats long and rare. Come back tomorrow: your reviews will be waiting.")
+                val others = plan.tasks.filterNot { it === next }
+                if (others.isNotEmpty()) Ol(attrs = { classes("daily-tasks"); attr("aria-label", "Also in today’s plan") }) {
+                    others.forEachIndexed { i, task -> DailyTaskRow(i + 1, task, onPractice) }
                 }
             }
         }
@@ -103,12 +107,11 @@ internal fun DailyPlanSection(
 }
 
 @Composable
-private fun DailyTaskRow(number: Int, task: DailyTask, isNext: Boolean, onPractice: (String, Boolean) -> Unit) {
+private fun DailyTaskRow(number: Int, task: DailyTask, onPractice: (String, Boolean) -> Unit) {
     Li(attrs = {
         classes("daily-task")
         if (task.done) classes("daily-task--done")
         if (task.optional) classes("daily-task--optional")
-        if (isNext) classes("daily-task--next")
     }) {
         Span(attrs = { classes("daily-task-mark"); attr("aria-hidden", "true") }) {
             if (task.done) StudyIcon("check") else Text(if (task.optional) "+" else number.toString())
@@ -122,15 +125,17 @@ private fun DailyTaskRow(number: Int, task: DailyTask, isNext: Boolean, onPracti
                 Text(if (task.done || task.kind == DailyTaskKind.LEARN) task.detail else "${task.detail} · about ${task.minutes} min")
             }
         }
-        if (!task.done) DailyTaskAction(task, isNext, onPractice)
+        if (!task.done) DailyTaskAction(task, false, onPractice)
     }
 }
 
 @Composable
 private fun DailyTaskAction(task: DailyTask, primary: Boolean, onPractice: (String, Boolean) -> Unit) {
     val label = when {
-        task.kind == DailyTaskKind.REVIEW -> "Review"
-        task.resumable -> "Continue"
+        task.resumable -> if (primary) "Resume" else "Continue"
+        task.optional && primary -> "Study a little more"
+        task.kind == DailyTaskKind.REVIEW -> if (primary) "Start review" else "Review"
+        primary && task.kind == DailyTaskKind.LEARN -> if (task.documentKind == DocumentKind.LESSON) "Start lesson" else "Start practice"
         task.kind == DailyTaskKind.REPLAY -> "Replay"
         else -> "Start"
     }

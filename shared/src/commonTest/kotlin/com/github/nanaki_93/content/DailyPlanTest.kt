@@ -124,6 +124,10 @@ class DailyPlanTest {
         val tasks = plan(save).tasks
         assertEquals(listOf("practice-g2", "practice-g1"), tasks.map { it.documentId })
         assertTrue(tasks.first().resumable)
+        val withReview = plan(save, due = 3)
+        assertEquals("practice-g2", withReview.nextTask?.documentId)
+        assertEquals(DailyTaskKind.REVIEW, withReview.tasks.first().kind)
+        assertEquals(DailyTaskKind.REVIEW, plan(empty, due = 1).nextTask?.kind)
     }
 
     @Test fun lessonStagesTakeOneLessonAndAFinishedPathReplaysRolePlays() {
