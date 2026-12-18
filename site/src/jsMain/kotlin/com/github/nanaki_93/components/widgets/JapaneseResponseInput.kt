@@ -1,6 +1,8 @@
 package com.github.nanaki_93.components.widgets
 
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.DisposableEffect
+import kotlinx.browser.document
 import androidx.compose.runtime.compositionLocalOf
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -10,8 +12,6 @@ import com.github.nanaki_93.practice.KanaInputHint
 import com.github.nanaki_93.practice.KanaPadTab
 import com.github.nanaki_93.practice.KanaScript
 import com.github.nanaki_93.practice.applyKanjiCandidate
-import com.github.nanaki_93.practice.backspaceKana
-import com.github.nanaki_93.practice.convertRomajiInput
 import com.github.nanaki_93.practice.finalizeRomajiInput
 import com.github.nanaki_93.practice.kanaKeyRows
 import com.github.nanaki_93.practice.kanjiCandidatesForDraft
@@ -58,6 +58,41 @@ internal class JapaneseSubmissionGuard {
 }
 
 @Composable
+private fun AnswerActions(inputId: String, padOpen: Boolean, allowPad: Boolean, check: (() -> Unit)? = null) {
+    AnswerViewport(inputId, padOpen)
+    Div(attrs = { classes("answer-actions") }) {
+        if (allowPad) Button(attrs = {
+            attr("type", "button")
+            classes("kana-mode-btn")
+            attr("aria-expanded", "$padOpen")
+            attr("aria-controls", "$inputId-helper")
+            onClick {
+                val field = document.getElementById(inputId)?.asDynamic()
+                sessionKanaPadOpen = !padOpen
+                if (!padOpen) field?.blur()
+                else {
+                    field?.removeAttribute("inputmode")
+                    field?.focus(js("({ preventScroll: true })"))
+                }
+            }
+        }) { Text(if (padOpen) "Keyboard" else "Kana pad") }
+        Button(attrs = {
+            attr("type", "button")
+            classes("kana-mode-btn", "answer-return")
+            onClick {
+                if (padOpen) sessionKanaPadOpen = false
+                document.activeElement?.asDynamic()?.blur()
+            }
+        }) { Text(if (padOpen) "Close pad" else "Done typing") }
+        if (check != null) Button(attrs = {
+            attr("type", "button")
+            classes("player-btn", "player-btn--primary")
+            onClick { check() }
+        }) { Text("Check") }
+    }
+}
+
+@Composable
 private fun KanaInputAssistant(
     draft: String,
     onDraft: (String) -> Unit,
@@ -67,11 +102,14 @@ private fun KanaInputAssistant(
     onRomajiEnabled: (Boolean) -> Unit,
     hint: KanaInputHint,
     maxLength: Int,
+    inputId: String,
+    padOpen: Boolean,
 ) {
-    var padOpen by remember { mutableStateOf(sessionKanaPadOpen ?: initialKanaPadOpen()) }
+    fun edit(action: (KanaEdit) -> KanaEdit) = editField(inputId, onDraft, edit = action)
+    fun modify(change: (String) -> String) = edit { it.modify(change) }
     var activeTab by remember { mutableStateOf(KanaPadTab.BASIC) }
 
-    Div(attrs = { classes("kana-assistant"); attr("role", "region"); attr("aria-label", "Japanese kana input helper") }) {
+    Div(attrs = { id("$inputId-helper"); classes("kana-assistant"); attr("role", "region"); attr("aria-label", "Japanese kana input helper") }) {
         Div(attrs = { classes("kana-toolbar") }) {
             Div(attrs = { classes("kana-toolbar-group") }) {
                 Button(attrs = {
@@ -97,30 +135,30 @@ private fun KanaInputAssistant(
                     attr("aria-pressed", "$romajiEnabled")
                     onClick { onRomajiEnabled(!romajiEnabled) }
                 }) {
-                    Text("Letters → kana: ${if (romajiEnabled) "on" else "off"}")
-                }
-                Button(attrs = {
-                    attr("type", "button")
-                    classes("kana-mode-btn")
-                    attr("aria-expanded", "$padOpen")
-                    onClick {
-                        padOpen = !padOpen
-                        sessionKanaPadOpen = padOpen
-                    }
-                }) {
-                    Text(if (padOpen) "Hide the signs" else "Show the signs")
+                    Text("Romaji: ${if (romajiEnabled) "on" else "off"}")
                 }
             }
         }
 
         P(attrs = { classes("muted", "kana-romaji-hint") }) {
             val sample = if (script == KanaScript.KATAKANA) "カ" else "か"
-            Text(if (romajiEnabled) "Type the sound in letters and it turns into kana (ka → $sample), or pick the sign below."
-            else "Letters stay as you type them. Pick the signs below, or use your own Japanese keyboard.")
+            Text(if (romajiEnabled) "Type the sound in letters and it turns into kana (ka → $sample), or open the kana pad."
+            else "Letters stay as you type them. Open the kana pad, or use your own Japanese keyboard.")
         }
 
         if (hint.allowKanjiSuggestions) {
-            val candidates = kanjiCandidatesForDraft(draft)
+            var end by remember { mutableStateOf(draft.length) }
+            DisposableEffect(inputId) {
+                val field = document.getElementById(inputId)
+                val update: (Event) -> Unit = { end = field?.asDynamic()?.selectionEnd as? Int ?: end }
+                field?.addEventListener("selectionchange", update)
+                field?.addEventListener("input", update)
+                onDispose {
+                    field?.removeEventListener("selectionchange", update)
+                    field?.removeEventListener("input", update)
+                }
+            }
+            val candidates = kanjiCandidatesForDraft(draft.take(end))
             if (candidates.isNotEmpty()) {
                 Div(attrs = { classes("kana-kanji-bar") }) {
                     Span(attrs = { classes("kana-kanji-label") }) { Text("漢字 Kanji:") }
@@ -128,7 +166,7 @@ private fun KanaInputAssistant(
                         Button(attrs = {
                             attr("type", "button")
                             classes("kana-kanji-chip")
-                            onClick { onDraft(applyKanjiCandidate(draft, candidate).take(maxLength)) }
+                            onClick { modify { applyKanjiCandidate(it, candidate) } }
                         }) { Text(candidate.label) }
                     }
                 }
@@ -138,47 +176,55 @@ private fun KanaInputAssistant(
         if (padOpen) {
             Div(attrs = { classes("kana-pad") }) {
                 Div(attrs = { classes("kana-quick-bar") }) {
+                    for (right in listOf(false, true)) {
+                        Button(attrs = {
+                            attr("type", "button")
+                            attr("aria-label", if (right) "Move cursor right" else "Move cursor left")
+                            classes("kana-action-btn", "kana-cursor")
+                            onClick { edit { it.move(right) } }
+                        }) { Text(if (right) "→" else "←") }
+                    }
                     Button(attrs = {
                         attr("type", "button")
                         classes("kana-action-btn")
-                        attr("title", "Toggle voiced mark (゛) on last kana")
+                        attr("title", "Toggle voiced mark (゛) before the cursor")
                         if (draft.isEmpty()) disabled()
-                        onClick { onDraft(toggleDakuten(draft)) }
+                        onClick { modify(::toggleDakuten) }
                     }) { Text("゛ Voiced") }
                     Button(attrs = {
                         attr("type", "button")
                         classes("kana-action-btn")
-                        attr("title", "Toggle p-sound mark (゜) on last kana")
+                        attr("title", "Toggle p-sound mark (゜) before the cursor")
                         if (draft.isEmpty()) disabled()
-                        onClick { onDraft(toggleHandakuten(draft)) }
+                        onClick { modify(::toggleHandakuten) }
                     }) { Text("゜ P-sound") }
                     Button(attrs = {
                         attr("type", "button")
                         classes("kana-action-btn")
-                        attr("title", "Toggle small kana (っ, ゃ, ゅ, ょ) on last kana")
+                        attr("title", "Toggle small kana (っ, ゃ, ゅ, ょ) before the cursor")
                         if (draft.isEmpty()) disabled()
-                        onClick { onDraft(toggleSmallKana(draft)) }
+                        onClick { modify(::toggleSmallKana) }
                     }) { Text("小 Small") }
                     Button(attrs = {
                         attr("type", "button")
-                        classes("kana-action-btn")
+                        classes("kana-action-btn", "kana-delete")
                         if (draft.isEmpty()) disabled()
-                        onClick { onDraft(backspaceKana(draft)) }
-                    }) { Text("⌫ Backspace") }
+                        onClick { edit { it.delete() } }
+                    }) { Text("⌫ Delete") }
                     Button(attrs = {
                         attr("type", "button")
-                        classes("kana-action-btn")
+                        classes("kana-action-btn", "kana-clear")
                         if (draft.isEmpty()) disabled()
-                        onClick { onDraft("") }
+                        onClick { edit { KanaEdit("", 0) } }
                     }) { Text("Clear") }
                 }
 
                 Div(attrs = { classes("kana-tab-bar") }) {
                     val tabs = listOf(
-                        KanaPadTab.BASIC to if (script == KanaScript.KATAKANA) "Basic (ア–ン)" else "Basic (あ–ん)",
-                        KanaPadTab.VOICED to if (script == KanaScript.KATAKANA) "Voiced (ガ–ポ)" else "Voiced (が–ぽ)",
-                        KanaPadTab.COMBOS to if (script == KanaScript.KATAKANA) "Combos (キャ–ピョ)" else "Combos (きゃ–ぴょ)",
-                        KanaPadTab.ALL to "All signs",
+                        KanaPadTab.BASIC to "Basic",
+                        KanaPadTab.VOICED to "Voiced",
+                        KanaPadTab.COMBOS to "Combos",
+                        KanaPadTab.ALL to "All",
                     )
                     for ((tab, label) in tabs) {
                         Button(attrs = {
@@ -186,7 +232,10 @@ private fun KanaInputAssistant(
                             classes("kana-tab-btn")
                             if (activeTab == tab) classes("kana-tab-btn--active")
                             attr("aria-pressed", "${activeTab == tab}")
-                            onClick { activeTab = tab }
+                            onClick {
+                                activeTab = tab
+                                document.querySelector("#$inputId-helper .kana-rows-grid")?.asDynamic()?.scrollTop = 0
+                            }
                         }) { Text(label) }
                     }
                 }
@@ -195,13 +244,16 @@ private fun KanaInputAssistant(
                     for (row in kanaKeyRows(script, activeTab)) {
                         Div(attrs = { classes("kana-key-group") }) {
                             Span(attrs = { classes("kana-key-group-label"); attr("lang", "ja") }) { Text(row.label) }
-                            Div(attrs = { classes("kana-key-row") }) {
+                            Div(attrs = {
+                                classes("kana-key-row")
+                                if (row.keys.size % 3 == 0) classes("kana-key-row--three")
+                            }) {
                                 for (sign in row.keys) {
                                     Button(attrs = {
                                         attr("type", "button")
                                         attr("lang", "ja")
                                         classes("kana-key-btn")
-                                        onClick { onDraft((draft + sign).take(maxLength)) }
+                                        onClick { edit { it.insert(sign, maxLength) } }
                                     }) { Text(sign) }
                                 }
                             }
@@ -217,7 +269,7 @@ private fun KanaInputAssistant(
                                     attr("lang", "ja")
                                     attr("title", if (mark == "ー") "Long vowel mark" else "Small $mark, used in combinations")
                                     classes("kana-key-btn", "kana-key-btn--small")
-                                    onClick { onDraft((draft + mark).take(maxLength)) }
+                                    onClick { edit { it.insert(mark, maxLength) } }
                                 }) { Text(mark) }
                             }
                         }
@@ -237,7 +289,9 @@ internal fun JapaneseAnswerInput(
     val hint = LocalKanaInputHint.current
     var script by remember(hint.defaultScript) { mutableStateOf(hint.defaultScript) }
     val romajiEnabled = !hint.isRomajiTarget && sessionRomajiTypingEnabled
+    val padOpen = !hint.isRomajiTarget && (sessionKanaPadOpen ?: initialKanaPadOpen())
     Input(type = InputType.Text, attrs = {
+        if (padOpen) attr("inputmode", "none")
         id(inputId)
         classes("practice-answer")
         attr("maxlength", "200")
@@ -249,10 +303,9 @@ internal fun JapaneseAnswerInput(
         value(draft)
         onInput {
             if (it.nativeEvent.asDynamic().isComposing == true) guard.compositionStarted()
-            val next = if (romajiEnabled && it.nativeEvent.asDynamic().isComposing != true) {
-                convertRomajiInput(it.value, script).take(200)
-            } else it.value
-            onDraft(next)
+            if (romajiEnabled && it.nativeEvent.asDynamic().isComposing != true) {
+                editField(inputId, onDraft, focus = false) { selection -> selection.convert(script) }
+            } else onDraft(it.value)
         }
         ref { input ->
             val started: (Event) -> Unit = { guard.compositionStarted() }
@@ -274,6 +327,7 @@ internal fun JapaneseAnswerInput(
             }
         }
     })
+    AnswerActions(inputId, padOpen, !hint.isRomajiTarget) { if (guard.canSubmit(false)) submit() }
     if (!hint.isRomajiTarget) {
         KanaInputAssistant(
             draft = draft,
@@ -287,6 +341,8 @@ internal fun JapaneseAnswerInput(
             },
             hint = hint,
             maxLength = 200,
+            inputId = inputId,
+            padOpen = padOpen,
         )
     }
 }
@@ -297,7 +353,9 @@ internal fun JapaneseResponseArea(draft: String, onDraft: (String) -> Unit, inpu
     val hint = LocalKanaInputHint.current.copy(allowKanjiSuggestions = true)
     var script by remember(hint.defaultScript) { mutableStateOf(hint.defaultScript) }
     val romajiEnabled = sessionRomajiTypingEnabled
+    val padOpen = sessionKanaPadOpen ?: initialKanaPadOpen()
     TextArea(value = draft, attrs = {
+        if (padOpen) attr("inputmode", "none")
         id(inputId)
         classes("practice-answer")
         attr("maxlength", "1000")
@@ -306,12 +364,12 @@ internal fun JapaneseResponseArea(draft: String, onDraft: (String) -> Unit, inpu
         attr("spellcheck", "false")
         if (!romajiEnabled) attr("lang", "ja")
         onInput {
-            val next = if (romajiEnabled && it.nativeEvent.asDynamic().isComposing != true) {
-                convertRomajiInput(it.value, script).take(1000)
-            } else it.value
-            onDraft(next)
+            if (romajiEnabled && it.nativeEvent.asDynamic().isComposing != true) {
+                editField(inputId, onDraft, focus = false) { selection -> selection.convert(script) }
+            } else onDraft(it.value)
         }
     })
+    AnswerActions(inputId, padOpen, allowPad = true)
     KanaInputAssistant(
         draft = draft,
         onDraft = { onDraft(it.take(1000)) },
@@ -324,5 +382,7 @@ internal fun JapaneseResponseArea(draft: String, onDraft: (String) -> Unit, inpu
         },
         hint = hint,
         maxLength = 1000,
+        inputId = inputId,
+        padOpen = padOpen,
     )
 }

@@ -48,9 +48,6 @@ fun GuidedConversation(lesson: Lesson, preferences: SavePreferences) {
                         JapaneseAnswerInput(draft, { draft = it }, guard, {
                             if (guard.canSubmit(false)) session = session?.answer(revision, PracticeAnswer.Text(draft))
                         }, inputId = "conversation-answer")
-                        PrimaryButton("Check response", onClick = {
-                            if (guard.canSubmit(false)) session = session?.answer(revision, PracticeAnswer.Text(draft))
-                        })
                         SecondaryButton("Reveal example and continue", onClick = { session = session?.reveal(revision) })
                     } else JapaneseStudyText(task.expectedCompletedExample, preferences)
                 }

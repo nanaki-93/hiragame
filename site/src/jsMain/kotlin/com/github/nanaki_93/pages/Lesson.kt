@@ -496,7 +496,8 @@ private fun LessonPrompt(
             })
         } }
         if (missingAssessment) P(attrs = { attr("role", "alert") }) { Text("Choose a self-assessment before submitting.") }
-        PrimaryButton(if (production) "Submit self-assessment" else "Check answer", onClick = { submit() })
+        if (production || exercise is ChoiceExercise)
+            PrimaryButton(if (production) "Submit self-assessment" else "Check answer", onClick = { submit() })
         SecondaryButton("Skip this prompt", onClick = {
             coordinator.dispatch(LessonCommand.Skip(id, revision))
         })

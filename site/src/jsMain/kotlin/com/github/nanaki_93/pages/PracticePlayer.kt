@@ -16,6 +16,7 @@ import com.github.nanaki_93.audio.browserAudio
 import com.github.nanaki_93.audio.browserAudioOwner
 import com.github.nanaki_93.components.widgets.AuthoredFeedbackContent
 import com.github.nanaki_93.components.widgets.FocusStudyHeading
+import com.github.nanaki_93.components.widgets.visibleHeight
 import com.github.nanaki_93.components.widgets.JapaneseAnswerInput
 import com.github.nanaki_93.components.widgets.JapanesePassage
 import com.github.nanaki_93.components.widgets.JapaneseResponseArea
@@ -211,7 +212,7 @@ private fun focusKeepingQuestionInView(elementId: String) {
     target.asDynamic().focus(js("({ preventScroll: true })"))
     val question = document.querySelector(".exercise-count") ?: document.getElementById("exercise-heading") ?: return
     val top = question.getBoundingClientRect().top
-    if (top < 80 || top > window.innerHeight * 0.5) question.asDynamic().scrollIntoView(js("({ block: 'start' })"))
+    if (top < 80 || top > visibleHeight() * 0.5) question.asDynamic().scrollIntoView(js("({ block: 'start' })"))
 }
 
 @Composable
@@ -483,7 +484,6 @@ private fun PracticePrompt(
     }
     if (missingAssessment) P(attrs = { attr("role", "alert") }) { Text("Choose how your answer compared before going on.") }
     Div(attrs = { classes("player-actions") }) {
-        if (typed) PlayerButton("Check", primary = true) { submitPrompt() }
         if (exercise is ProductionExercise && exampleRevealed) PlayerButton("Done", primary = true) { submitPrompt() }
         if (exercise !is ProductionExercise) PlayerButton("I don't know", primary = false) {
             send(PracticeCommand.Reveal(session.id, session.revision))
