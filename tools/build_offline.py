@@ -4,6 +4,7 @@ import argparse
 import hashlib
 import json
 from pathlib import Path
+from validate_content import DuplicateKey, unique_pairs
 
 ROOT = Path(__file__).resolve().parents[1]
 ROUTES = ['/hiragame', '/hiragame/topics', '/hiragame/lesson', '/hiragame/review', '/hiragame/pocket', '/hiragame/settings']
@@ -16,7 +17,13 @@ def study_documents(owned):
     for path in sorted(root.rglob('*.json')):
         if path.is_symlink() or not path.resolve().is_relative_to(root.resolve()):
             raise ValueError(f'Unsafe content path: {path}')
-        docs[path.relative_to(root).as_posix()] = path.read_bytes().decode('utf-8')
+        try:
+            document = json.loads(path.read_text(encoding='utf-8'), object_pairs_hook=unique_pairs)
+        except DuplicateKey as error:
+            raise ValueError(f'Invalid study document {path}: {error}') from error
+        # Strip formatting only. Preserve Japanese text, spacing inside strings and object order.
+        docs[path.relative_to(root).as_posix()] = json.dumps(
+            document, ensure_ascii=False, allow_nan=False, separators=(',', ':'))
     return docs
 
 

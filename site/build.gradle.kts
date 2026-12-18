@@ -117,6 +117,7 @@ tasks.register<Sync>("reorganizeOutput") {
     dependsOn("jsBrowserDistribution")
 
     inputs.file(rootProject.file("tools/build_offline.py"))
+    inputs.file(rootProject.file("tools/validate_content.py"))
     inputs.file("src/offline/service-worker.js")
     val productionDir = layout.buildDirectory.dir("dist/js/productionExecutable")
     into(productionDir.map { it.dir("public") })

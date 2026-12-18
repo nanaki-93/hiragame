@@ -25,7 +25,7 @@ internal class StudyContent(
             }
         }.also { pending = it }
         val result = task.await()
-        if (result.isFailure && pending === task) pending = null
+        if (result.getOrNull() !is CatalogLoad.Ready && pending === task) pending = null
         return result.getOrThrow()
     }
 }

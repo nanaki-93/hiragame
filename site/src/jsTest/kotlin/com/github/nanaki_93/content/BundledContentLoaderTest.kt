@@ -83,6 +83,17 @@ class BundledContentLoaderTest {
         assertEquals(1, requests)
     }
 
+    @Test fun emptyCatalogDoesNotDisableRetry() = runTest {
+        var loads = 0
+        val shared = StudyContent(this) {
+            if (++loads == 1) CatalogLoad.Empty(EmptyContentReason.EMPTY_CATALOG)
+            else BundledContentLoader(fake()).load()
+        }
+        assertIs<CatalogLoad.Empty>(shared.load())
+        assertIs<CatalogLoad.Ready>(shared.load())
+        assertEquals(2, loads)
+    }
+
     @Test fun invalidPacksFailClosedAndASecondLoadRetries() = runTest {
         var documents = fake(practiceDoc = practice(version = 2)).files
         val shared = StudyContent(this) {

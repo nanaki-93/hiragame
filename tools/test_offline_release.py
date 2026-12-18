@@ -29,6 +29,16 @@ class OfflineReleaseTests(unittest.TestCase):
         docs = json.loads((self.owned / 'study-pack.json').read_text())
         self.assertEqual({'lessons/nested.json': '{"fixture":true}'}, docs)
         self.assertEqual([], validate_release.validate(self.root, build_offline.ROOT / 'firebase.json'))
+    def test_pack_compacts_formatting_but_preserves_whitespace_in_text_and_rejects_duplicates(self):
+        source = self.owned / 'content/lessons/nested.json'
+        source.write_text('{\n  "word": "  あ  ア ", "id": 3\n}', encoding='utf-8')
+        self.build()
+        docs = json.loads((self.owned / 'study-pack.json').read_text(encoding='utf-8'))
+        self.assertEqual('{"word":"  あ  ア ","id":3}', docs['lessons/nested.json'])
+        source.write_text('{"id":1, "id":2}')
+        with self.assertRaisesRegex(ValueError, 'duplicate JSON key'):
+            self.build()
+
     def test_no_development_status_or_debug_maps_in_production(self):
         (self.owned / 'hiragame.js').write_text('new EventSource("/api/kobweb-status")\n//# sourceMappingURL=hiragame.js.map')
         (self.owned / 'hiragame.js.map').write_text('{}')
