@@ -6,7 +6,7 @@ The application needs no account, database, backend credentials or AI model. Kot
 
 ## Build and verify
 
-Prerequisites: JDK 21, Python 3.11+ and the checked-in Gradle wrapper. Gradle installs its pinned Node/Yarn runtime for compilation and Node tests. The Kotlin compiler daemon has a 2 GiB heap cap for clean production builds. The initial dependency download needs Internet; the built app has no JDK requirement.
+Use JDK 21, Python 3.11+ and the checked-in Gradle wrapper. Install [just](https://github.com/casey/just) to run the shortcuts below. Gradle installs its pinned Node/Yarn runtime for compilation and Node tests. The Kotlin compiler daemon has a 2 GiB heap cap for clean production builds. The initial dependency download needs Internet; the built app has no JDK requirement.
 
 From the repository root:
 
@@ -43,14 +43,14 @@ On a phone, also try the native Japanese keyboard and romaji conversion, confirm
 With JDK 21 selected, start development from the repository root:
 
 ```sh
-make run
+just run
 ```
 
-Open `http://localhost:8081/hiragame/`. This runs `./gradlew --no-daemon -PkobwebEnv=DEV :site:kobwebStart --continuous`, rebuilding when source files change. Use Ctrl+C to leave watch mode, then `make stop` to stop the managed development server. `make build` assembles the static production distribution, and `make help` lists the commands. The Makefile respects `JAVA_HOME`; use the JDK selection described above if your default Java is older.
+Open `http://localhost:8081/hiragame/`. This runs `./gradlew --no-daemon -PkobwebEnv=DEV :site:kobwebStart --continuous`, rebuilding when source files change. Use Ctrl+C to leave watch mode, then `just stop` to stop the managed development server. `just build` assembles the static production distribution, and `just help` lists the commands. The justfile respects `JAVA_HOME`; use the JDK selection described above if your default Java is older.
 
 The repository's `site/.kobweb/conf.yaml` sets port 8081 and base path `/hiragame`. Development does not load the production offline registration script. Use a distinct origin/port for production preview so an old worker cannot control development.
 
-For a browser smoke check, run `make run`, open `/hiragame/`, wait for “Today’s plan”, and follow the navigation to Lessons, a lesson, Review and Settings. Reload a nested route and check the browser console for errors. In a separate test browser profile or origin, change a preference and confirm it survives navigation and reload. Shared navigation belongs in the default `PageLayout`, where Kobweb supplies the page context required by its links; app-wide progress is initialized inside `SilkApp` after its startup hooks run.
+For a browser smoke check, run `just run`, open `/hiragame/`, wait for “Today’s plan”, and follow the navigation to Lessons, a lesson, Review and Settings. Reload a nested route and check the browser console for errors. In a separate test browser profile or origin, change a preference and confirm it survives navigation and reload. Shared navigation belongs in the default `PageLayout`, where Kobweb supplies the page context required by its links; app-wide progress is initialized inside `SilkApp` after its startup hooks run.
 
 After production assembly, this optional static preview serves the distribution without Internet:
 
