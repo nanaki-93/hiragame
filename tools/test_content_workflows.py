@@ -1,5 +1,6 @@
 """Static checks for content and in-job deployment gates (no CI YAML dependency)."""
 
+import json
 import re
 import unittest
 from pathlib import Path
@@ -92,7 +93,9 @@ class FirebaseDeployWorkflowTests(unittest.TestCase):
         self.assertIn("repoToken: '${{ secrets.GITHUB_TOKEN }}'", self.steps[-1])
         self.assertIn("firebaseServiceAccount: '${{ secrets.FIREBASE_TOKEN }}'", self.steps[-1])
         self.assertIn("channelId: live", self.steps[-1])
-        self.assertIn("projectId: hiragame", self.steps[-1])
+        project = json.loads((WORKFLOW.parents[2] / ".firebaserc").read_text(encoding="utf-8"))["projects"]["default"]
+        self.assertEqual("hiragame-f25ba", project)
+        self.assertEqual(re.findall(r"(?m)^          projectId: (.+)$", self.steps[-1]), [project])
 
     def test_no_permissive_gates_or_shell_failure_masking(self):
         self.assertNotRegex(self.job, r"(?m)^\s*(?:if|continue-on-error|needs|strategy):")
