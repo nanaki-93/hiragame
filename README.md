@@ -22,9 +22,21 @@ python3 tools/validate_release.py site/build/dist/js/productionExecutable/public
 
 On a Homebrew machine with an older default Java, prefix Gradle with `JAVA_HOME=/opt/homebrew/opt/openjdk@21/libexec/openjdk.jdk/Contents/Home` or select another installed JDK 21.
 
-`reorganizeOutput` depends on the installed Kobweb/webpack production distribution. It copies the generated shell and **all nested processed public assets**, then generates `/hiragame/index.html`, a manifest-linked production shell, hashed `precache.json` and `sw.js`. This is a client-rendered static application; no browser-driven prerender/export step is required. Output is `site/build/dist/js/productionExecutable/public`. Build output is ignored by Git.
+`reorganizeOutput` creates the static Hosting tree at `site/build/dist/js/productionExecutable/public`. It copies the generated shell and public assets, builds `/hiragame/study-pack.json` from the reviewed JSON documents and generates `precache.json` and `sw.js`. The generated output stays out of Git. Production uses `kobwebEnv=PROD`, excludes source maps and checks for stray debug references or development server connections before release.
 
-The commands above are the reproducible non-interactive release checks. [Feature evidence](content-source/review-notes/f14-validation.md) records the original release results and limits. Tests run through Node with domain/state machines and fake storage/audio/cache adapters; they do not mount the browser UI. Use the development smoke check below for startup and navigation changes. Accessibility, keyboard/IME, screen-reader, device-matrix and network-disabled walkthroughs are separate checks. Webpack size warnings are advisory.
+The checks above run without a browser. The Node suites exercise state machines and storage, audio and cache adapters. Webpack bundle size warnings are advisory. [Earlier feature evidence](content-source/review-notes/f14-validation.md) records the original release results and limits.
+
+### Optional phone checks
+
+With Playwright available to Node and its Chromium browser installed, run the following after building the production tree.
+
+```sh
+node tools/test_mobile.cjs
+```
+
+The test serves release assets on an ephemeral loopback port in fresh browser contexts. It checks the primary action at 360 × 740, a single shared study request across pages, local day rollover, lesson filters and scroll restoration, the optional companion link and kana input at 320, 360 and 390 pixels wide. It also installs the actual worker, confirms the first visit loads once, then reloads My path and opens Lessons with the network disabled. It does not contact Firebase or open the companion link.
+
+On a phone, also try the native Japanese keyboard and romaji conversion, confirm a candidate with Enter, switch to the kana pad, replace part of a word and return to the keyboard. Check that rotating the phone, backgrounding it and resuming still leave the prompt and draft accessible. Test the bottom navigation with the device safe area and a screen reader.
 
 ## Development and optional local preview
 
@@ -34,11 +46,11 @@ With JDK 21 selected, start development from the repository root:
 make run
 ```
 
-Open `http://localhost:8081/hiragame/`. This runs `./gradlew --no-daemon :site:kobwebStart --continuous`, rebuilding when source files change. Use Ctrl+C to leave watch mode, then `make stop` to stop the managed development server. `make build` assembles the static production distribution, and `make help` lists the commands. The Makefile respects `JAVA_HOME`; use the JDK selection described above if your default Java is older.
+Open `http://localhost:8081/hiragame/`. This runs `./gradlew --no-daemon -PkobwebEnv=DEV :site:kobwebStart --continuous`, rebuilding when source files change. Use Ctrl+C to leave watch mode, then `make stop` to stop the managed development server. `make build` assembles the static production distribution, and `make help` lists the commands. The Makefile respects `JAVA_HOME`; use the JDK selection described above if your default Java is older.
 
 The repository's `site/.kobweb/conf.yaml` sets port 8081 and base path `/hiragame`. Development does not load the production offline registration script. Use a distinct origin/port for production preview so an old worker cannot control development.
 
-For a browser smoke check, run `make run`, open `/hiragame/`, wait for “Your path to Japan”, and follow the navigation to Lessons, a lesson, Review and Settings. Reload a nested route and check the browser console for errors. In a separate test browser profile or origin, change a preference and confirm it survives navigation and reload. Shared navigation belongs in the default `PageLayout`, where Kobweb supplies the page context required by its links; app-wide progress is initialized inside `SilkApp` after its startup hooks run.
+For a browser smoke check, run `make run`, open `/hiragame/`, wait for “Today’s plan”, and follow the navigation to Lessons, a lesson, Review and Settings. Reload a nested route and check the browser console for errors. In a separate test browser profile or origin, change a preference and confirm it survives navigation and reload. Shared navigation belongs in the default `PageLayout`, where Kobweb supplies the page context required by its links; app-wide progress is initialized inside `SilkApp` after its startup hooks run.
 
 After production assembly, this optional static preview serves the distribution without Internet:
 
@@ -50,7 +62,9 @@ Open `/hiragame/` on that server. Python's simple server has no SPA route rewrit
 
 ## Study, review and sound
 
-- **Day by day.** My path opens on *Today's plan*: your day number, a short checklist (about 15–25 minutes) and your weekly rhythm. Reviews come first when cards are due or new; then the next units of the path, three kana sets a day in Stage 1, two grammar/kanji/word sets in Stage 2 and one lesson a day in Stages 3–4. An unfinished run is offered before anything new, and once the goal is met the next unit is offered as an optional extra. Any lesson, practice or review activity marks the local calendar day as studied (`studyDays` in the save; see the save contract), which drives the day number, streak and week strip. *Your first year, month by month* places the four stages on a realistic timeline (kana → N5 foundations → daily life → work) and says what to add outside the app.
+- **Day by day.** My path shows the next unit and estimated minutes. Resume an unfinished session first. A short review can precede new work. The usual goal is three kana sets per day in Stage 1, two foundations sets in Stage 2 and one lesson in Stages 3–4. After the goal, the next unit is optional. Open the roadmap, long-term plan, study desk or full practice catalog as needed. The weekly strip counts local study days. The date and due counts refresh on return to the app and at the next deadline.
+- **Reading and typing.** Lessons remembers the search, filters and list position in the open tab. A reload resets the browsing view. During a live prompt, switching apps retains the draft in memory. A closed or discarded tab can resume a saved checkpoint, but drafts are never part of a backup. On a phone, tap **Kana pad** to use the on-screen signs, **Keyboard** to return to native typing or **Close pad** to restore navigation. Tap a position or select text before inserting a sign. The arrow keys move the cursor, and Delete removes the selection or preceding character.
+- **Kontrol Learning.** In Settings, open **Kontrol Learning shortcut** and enter the HTTPS root address of your own verified, dedicated `.web.app` site. This optional shortcut starts disabled. The app checks the address format and rejects the Hiragame site, paths, account information, queries and fragments. Verify ownership in Firebase yourself. The shortcut appears in the study desk and opens in a separate tab without a referrer. Remove it in Settings. Its address stays on the device and is excluded from progress exports. Neither app shares accounts or progress.
 - **Beginner course (Stage 2).** Twelve *Grammar from zero* units (X は Y です, これ/それ/あれ and の, ます verbs, particles, question words, adjectives, あります/います, 〜たい/〜ませんか, the て-form, requests and permission, 〜ています, から/けど) and six *First kanji* sets (numbers, prices, days and times, people and work, station signs, engineering tickets) are interleaved with the earlier word sets. Each opens with *Learn first* notes (`grammarNotes` on a practice set: explanation plus furigana examples), shown before the first exercise and one click away afterwards. Evidence: `content-source/review-notes/beginner-course.md` (agent-reviewed, no native-speaker certification).
 - My path offers a recommended next activity, due reviews, the four-stage roadmap and a collapsible study desk. Lessons provides search, daily-life/work filters, optional topic filters, and nineteen lessons: the five workplace starters, a meeting-time mini-lesson, seven deeper workplace situations (including workplace etiquette/Keigo requests and written status handovers), and six Living in Japan survival lessons (transport, housing, appointments, administration, convenience store/dining, and clinic/pharmacy visits). Settings and backup controls are always reachable from the main navigation.
 - Lesson completion records traversal of the sequence, not mastery. Multiple-choice/constrained answers have reviewed variants; open role-play is self-assessed, with examples explicitly labelled as examples. Say a response aloud or type it. Hints and phrase banks can be hidden. Responses and conversation history stay session-local.
@@ -66,7 +80,7 @@ Backups contain preferences, stable lesson checkpoints/completion, compact revie
 
 ## Offline and updates
 
-The first uncached visit needs a connection. A complete production download caches the shell, catalog, lessons, styles, icons and any bundled recordings as one release, verified by SHA-256. Settings shows status and supports download/repair, update checks and asset removal. A browser may evict caches; repair reconnects to the same release and refuses mismatched files. If that release is no longer hosted, download/apply the new release instead.
+The first uncached visit needs a connection. Production reads the catalog, practice sets and lessons through one compact study pack. Pages share the validated result for the lifetime of the tab. Failed or empty loads can be retried. Development still reads the individual documents. The separate offline installation downloads up to four assets at once, checking each against the release SHA-256 digest. It keeps the previous complete release during a failed update. My path shows a notice while offline or when downloads need attention. Settings offers download, repair, update checks and asset removal. Browser storage can be evicted. If the original release is no longer hosted, apply the new release instead of repairing the old one.
 
 New releases wait until all open Hiragame tabs are saved and idle; a missing response also defers activation. No active lesson is forcibly reloaded. Updates and asset removal never clear learner storage. Cache removal is distinct from progress reset and requires reconnection before reloading. HTTPS (or a browser's localhost exception) is needed for workers; installation/Add to Home Screen availability depends on the browser. Unsupported workers and unavailable audio still permit text study. Real-browser offline/install behavior is not certified by the static and fake-adapter checks.
 
@@ -82,7 +96,7 @@ The preserved legacy CSV contains 4,946 source entries and is never shipped whol
 
 ## CI, hosting and legacy preservation
 
-Content CI and the Firebase deployment workflow run non-interactive validation, Node tests and static production checks before deployment. Firebase Hosting is the only retained deployment target; it serves static files, with revalidation headers for updates. No Firebase database/auth product is used. This implementation work did not deploy anything.
+The Firebase CLI default and the Hosting workflow both target `hiragame-f25ba`. Hiragame serves static files under `/hiragame/` and uses no Firebase database or authentication. Local builds and tests never publish. The existing deployment workflow can publish to the live channel on matching pushes to `main` after its validation steps pass.
 
 `backend/` is excluded from Gradle but temporarily retained because old personal-progress export requirements are unknown. Its deployment workflow and active frontend dependencies are removed. [F13 preservation report](content-source/review-notes/f13-retirement.md) records how to recover the historical toolchain for an export. Legacy quiz scores cannot be converted into phrase mastery. Cloud Run/database resources and unused CI secrets have **not** been retired; repository changes do not stop remote billing.
 
