@@ -97,6 +97,13 @@ class FirebaseDeployWorkflowTests(unittest.TestCase):
         self.assertEqual("hiragame-f25ba", project)
         self.assertEqual(re.findall(r"(?m)^          projectId: (.+)$", self.steps[-1]), [project])
 
+    def test_local_deploy_checks_release_and_only_publishes_the_same_hosting_project(self):
+        root = WORKFLOW.parents[2]
+        project = json.loads((root / ".firebaserc").read_text(encoding="utf-8"))["projects"]["default"]
+        recipes = (root / "justfile").read_text(encoding="utf-8")
+        self.assertIn("check: test build", recipes)
+        self.assertIn("deploy: check\n    {{ firebase_cli }} deploy --only hosting --project " + project + "\n", recipes)
+
     def test_no_permissive_gates_or_shell_failure_masking(self):
         self.assertNotRegex(self.job, r"(?m)^\s*(?:if|continue-on-error|needs|strategy):")
         self.assertNotRegex(self.job, r"(?m)^\s*(?:run|shell):\s*[|>]\s*$")

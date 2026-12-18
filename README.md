@@ -8,7 +8,9 @@ The application needs no account, database, backend credentials or AI model. Kot
 
 Use JDK 21, Python 3.11+ and the checked-in Gradle wrapper. Install [just](https://github.com/casey/just) to run the shortcuts below. Gradle installs its pinned Node/Yarn runtime for compilation and Node tests. The Kotlin compiler daemon has a 2 GiB heap cap for clean production builds. The initial dependency download needs Internet; the built app has no JDK requirement.
 
-From the repository root:
+From the repository root, run `just` for the command list, `just test` for the test suites or `just check` for the full local release checks. Use `just build` to assemble only the static site.
+
+The main checks can also be run directly.
 
 ```sh
 python3 -m unittest discover -s tools -p 'test_*.py'
@@ -93,6 +95,16 @@ Use `content-source/drafts/` for unreviewed work and `content-source/review-note
 Audio is optional and omitted unless its specific recording has confirmed redistribution permission and a matching reviewed transcript. Referenced recordings live under `content/audio/`, with a five-MiB per-file and twenty-five-MiB total cap. No third-party font/CDN is required: [design tokens](.mockups/design-system/tokens.css) define the paper, ink, vermilion and muted green palette with local font stacks. The Japanese landscape and navigation icons are original local SVG assets. Both themes, visible keyboard focus, reduced-motion support and responsive study layouts are included. See the [visual refresh and verification notes](docs/visual-refresh.md).
 
 The preserved legacy CSV contains 4,946 source entries and is never shipped wholesale or treated as reviewed content. Its SHA-256 is `582da5344a9fcc77d0639b0b562cd989ff55bf4244188495c9e09311dbb65754`.
+
+## Publish Hiragame
+
+Use Node.js 22 or 24 with npm and `npx`. The deployment recipes use a pinned version of the Firebase CLI. If you need to sign in, run `just login` once with an account that can publish to `hiragame-f25ba`.
+
+```sh
+just deploy
+```
+
+This runs `just check` and stops on any failure. If all checks pass, it publishes the current working tree’s production build to **live Firebase Hosting** for `hiragame-f25ba`. It targets Hosting only. Local edits are included even if they are uncommitted. To inspect the commands without running them, use `just --dry-run deploy`.
 
 ## CI, hosting and legacy preservation
 
