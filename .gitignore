@@ -30,3 +30,11 @@ kotlin-js-store
 .kotlin
 .idea/
 *.hprof
+
+# Local agent workflows
+/.agy/
+/.pi/
+
+# Firebase Hosting and Python caches
+/.firebase/
+__pycache__/
